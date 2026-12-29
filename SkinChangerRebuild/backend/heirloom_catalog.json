@@ -1,0 +1,174 @@
+{
+  "91000003": {
+    "name": "Fireborn",
+    "item_id": 2000000030,
+    "equip_id": 149,
+    "styles": {
+      "1:0": {
+        "label": "Padrão",
+        "theme": "Default"
+      },
+      "2:99": {
+        "label": "Vortex",
+        "theme": "Vortex"
+      },
+      "3:1": {
+        "label": "Nirvana",
+        "theme": "Nirvana"
+      },
+      "3:2": {
+        "label": "Aegis",
+        "theme": "Aegis"
+      },
+      "3:3": {
+        "label": "Mech",
+        "theme": "Mech"
+      },
+      "3:4": {
+        "label": "Vortex",
+        "theme": "Vortex"
+      },
+      "3:5": {
+        "label": "Energy",
+        "theme": "Energy"
+      },
+      "3:6": {
+        "label": "Gauss",
+        "theme": "Gauss"
+      },
+      "3:7": {
+        "label": "Padrão",
+        "theme": "Default"
+      }
+    }
+  },
+  "91000002": {
+    "name": "Nexus",
+    "item_id": 2000000020,
+    "equip_id": 147,
+    "styles": {
+      "1:0": {
+        "label": "Padrão",
+        "theme": "Default"
+      },
+      "2:99": {
+        "label": "Shadowless",
+        "theme": "Shadowless"
+      },
+      "3:1": {
+        "label": "Voltdrake",
+        "theme": "Voltdrake"
+      },
+      "3:2": {
+        "label": "Arcade",
+        "theme": "Arcade"
+      },
+      "3:3": {
+        "label": "Verdict",
+        "theme": "Verdict"
+      },
+      "3:4": {
+        "label": "Shadowless",
+        "theme": "Shadowless"
+      },
+      "3:5": {
+        "label": "Fangs",
+        "theme": "Fangs"
+      },
+      "3:6": {
+        "label": "Demon King",
+        "theme": "Demon King"
+      },
+      "3:7": {
+        "label": "Padrão",
+        "theme": "Default"
+      }
+    }
+  },
+  "91000001": {
+    "name": "Pivot",
+    "item_id": 2000000010,
+    "equip_id": 141,
+    "styles": {
+      "1:0": {
+        "label": "Padrão",
+        "theme": "Default"
+      },
+      "2:99": {
+        "label": "Holy Light",
+        "theme": "Holy Light"
+      },
+      "3:1": {
+        "label": "Crystal",
+        "theme": "Crystal"
+      },
+      "3:2": {
+        "label": "Void",
+        "theme": "Void"
+      },
+      "3:3": {
+        "label": "Holy Light",
+        "theme": "Holy Light"
+      },
+      "3:4": {
+        "label": "Frost",
+        "theme": "Frost"
+      },
+      "3:5": {
+        "label": "Phantom",
+        "theme": "Phantom"
+      },
+      "3:6": {
+        "label": "Molten",
+        "theme": "Molten"
+      },
+      "3:7": {
+        "label": "Padrão",
+        "theme": "Default"
+      }
+    }
+  },
+  "91000004": {
+    "name": "RAZE",
+    "item_id": 2000000050,
+    "equip_id": 151,
+    "styles": {
+      "1:0": {
+        "label": "Padrão",
+        "theme": "Default"
+      },
+      "2:99": {
+        "label": "Comet",
+        "theme": "Comet"
+      },
+      "3:1": {
+        "label": "Desync",
+        "theme": "Desync"
+      },
+      "3:2": {
+        "label": "Astrolabe",
+        "theme": "Astrolabe"
+      },
+      "3:3": {
+        "label": "Comet",
+        "theme": "Comet"
+      },
+      "3:4": {
+        "label": "Arcspine",
+        "theme": "Arcspine"
+      },
+      "3:5": {
+        "label": "Briar",
+        "theme": "Briar"
+      },
+      "3:6": {
+        "label": "Cyclops",
+        "theme": "Cyclops"
+      },
+      "3:7": {
+        "label": "Padrão",
+        "theme": "Default"
+      }
+    }
+  }
+}

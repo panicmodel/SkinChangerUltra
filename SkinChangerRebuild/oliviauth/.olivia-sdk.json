@@ -1,0 +1,39 @@
+{
+  "schema": "olivia-sdk-manifest/1",
+  "generator": "OliviaAuth Studio olivia-sdk 0.1.0",
+  "app_name": "Skin Changer Ultra",
+  "digest": "ff32e1cbf6a12fbe58b28992ffb8691d6ddedbe383e92089156239f74b8dafd4",
+  "installed_at": "2026-11-24T23:08:27Z",
+  "server_url": "https://api.oliviauth.xyz",
+  "ssl_sha256": "a122a7bb665c209a598f7d1369ce8213b3c3c2618b218ee70c8966f1c432c264",
+  "files": [
+    [
+      "README.md",
+      "d1fd8aabda58e8f1d8d89d9949aa059b9e6ac2dcf40ab35477978a18c1bee146"
+    ],
+    [
+      "bin/x64/OliviaAuth.dll",
+      "69093489fe8cc4654e9d57ec8befa4d429244732454d7267e4e94d89f563c097"
+    ],
+    [
+      "examples/quick_start.cpp",
+      "b732efeda1cdf634d71820ff08b7fab9408f4a16d3fa7f49392cb09a5dd9f21f"
+    ],
+    [
+      "examples/quick_start.vcxproj",
+      "1a7d46293ed65ce0a5d9c919a7da23e43fdeda8482f9cfbe5ae515af2219f8cd"
+    ],
+    [
+      "include/oliviauth.h",
+      "5d050117014f291f00ece981ddd02a9b62ea592067f34df576c8d23d902db7f6"
+    ],
+    [
+      "include/xor.h",
+      "750eaff2c927acedb22fa0c3e37db00dcb46652b2fe1f19820b577e610733bff"
+    ],
+    [
+      "lib/x64/OliviaAuth.lib",
+      "5bd9aa83a6687315d4827cb5c1696cc123787c69c4dbcb5f0742a8b2fc18e2ba"
+    ]
+  ]
+}

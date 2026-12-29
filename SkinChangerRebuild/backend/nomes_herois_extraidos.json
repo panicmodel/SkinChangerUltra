@@ -1,0 +1,2513 @@
+{
+  "fonte": "C:\\Users\\azr\\Downloads\\Nova pasta (2)\\WUDFHost.exe",
+  "herois": {
+    "101": "ETHAN",
+    "102": "JET",
+    "103": "NOVA",
+    "104": "VAL",
+    "105": "HANK",
+    "106": "SPIKE",
+    "107": "E.M.T.",
+    "108": "KRAKEN",
+    "110": "RAN",
+    "111": "NACHO",
+    "112": "BLAST",
+    "113": "ZERO",
+    "114": "VOLT",
+    "115": "EMMA",
+    "116": "KAINDA",
+    "117": "KATYA",
+    "119": "JACK",
+    "122": "LUCIAN",
+    "124": "ALONDRA"
+  },
+  "skins": {
+    "3000010000": "Caçador Cibernético",
+    "3000010100": "Decodificador",
+    "3000010101": "Tsunami",
+    "3000010102": "Dourado",
+    "3000010103": "8-Bit",
+    "3000010104": "Andarilho Sombrio",
+    "3000010105": "Executor Vermelho",
+    "3000010106": "Attack on Titan",
+    "3000010108": "Andarilho Alienígena",
+    "3000010109": "Divisão Reconhecimento Eren",
+    "3000010114": "Cinzas",
+    "3000010115": "Elite",
+    "3001010020": "Fliperama Fashion",
+    "3001010021": "EVA-01",
+    "3001010024": "BIT STRIKE",
+    "3001010026": "Bandido",
+    "3001010028": "Byakuya Kuchiki",
+    "3001010029": "Pulso",
+    "3001010030": "EVA-01 v2",
+    "3001010032": "Máscara de Incursão",
+    "3001010035": "Hacker Espacial",
+    "3001010038": "Caçador Cibernético v2",
+    "3001010042": "Enzo Estrela Ascendente",
+    "3001010039": "Mumen Rider",
+    "3001010431": "PITCH STRIKE",
+    "3100000010": "Cabeça de Abóbora",
+    "3000010112": "Andarilho Alienígena",
+    "3000010113": "Divisão de Reconhecimento - Eren",
+    "3100000210": "Chapéu de Caubói",
+    "3000010040": "Cosmonauta",
+    "3000010110": "Flamejante",
+    "3001020002": "Berilo",
+    "3001020004": "Alerta",
+    "3001020005": "Marinho",
+    "3001020006": "Escarlate",
+    "3001020007": "Oni Samurai",
+    "3001020008": "8-Bit",
+    "3001020009": "Maldição Gélida",
+    "3001020011": "Bombardeiro Sombras",
+    "3001020012": "Carmesim Queimado",
+    "3001020013": "Elite",
+    "3001020016": "BIT STRIKE",
+    "3001020018": "Cometa",
+    "3001020020": "Cometa v2",
+    "3001020022": "Flamejante v2",
+    "3001020023": "Tempestade Campo",
+    "3001020241": "PITCH STRIKE",
+    "3100000020": "Cabeça de Abóbora",
+    "3100000220": "JET Chapéu de Caubói",
+    "3001030001": "Caça-recompensas",
+    "3001030002": "Violeta Escuro",
+    "3001030003": "8-Bit",
+    "3001030004": "Rainha Escarlate",
+    "3001030005": "Gelo Celeste",
+    "3001030006": "Prisma",
+    "3001030007": "Laranja Amarela",
+    "3001030008": "Executor Verde",
+    "3001030009": "Dançarina Explosiva",
+    "3001030010": "Elite",
+    "3001030011": "Pesadelo",
+    "3001030015": "Arranjo Vermelho",
+    "3001030016": "BIT STRIKE",
+    "3001030019": "Moda Rebelde",
+    "3001030020": "Cristal Escarlate",
+    "3001030021": "Rosa Espinhosa",
+    "3001030023": "Impacto Carmesim",
+    "3001030281": "PITCH STRIKE",
+    "3100000030": "Cabeça de Abóbora",
+    "3001030012": "Nova – Pesadelo",
+    "3001030025": "Rosa Espinhosa",
+    "3100000230": "NOVA Chapéu de Caubói",
+    "3000010050": "S.W.A.T",
+    "3001040002": "8-Bit",
+    "3001040003": "Jogo Sobrevivência",
+    "3001040005": "Rubi",
+    "3001040007": "Violeta Escuro",
+    "3001040008": "Elite",
+    "3001040011": "BIT STRIKE",
+    "3001040013": "Sakura Rosa",
+    "3001040201": "PITCH STRIKE",
+    "3100000040": "Cabeça de Abóbora",
+    "3100000240": "Chapéu de Caubói",
+    "3110000040": "Bandido",
+    "3000010501": "Festa na Praia",
+    "3001050001": "Névoa",
+    "3001050002": "Brilho Escarlate",
+    "3001050003": "8-Bit",
+    "3001050004": "Caçador da Neve",
+    "3001050005": "Assassino Dourado",
+    "3001050006": "Platina",
+    "3001050007": "Ouro Negro",
+    "3001050008": "Caubói",
+    "3001050009": "Elite",
+    "3001050012": "BIT STRIKE",
+    "3001050014": "Sakura Púrpura",
+    "3001050015": "Chefão do Crime",
+    "3001050018": "Sorriso Malandro",
+    "3001050020": "Corsário",
+    "3001050021": "Guerreiro Dunas",
+    "3001050022": "Condenação",
+    "3001050251": "PITCH STRIKE",
+    "3100000050": "Cabeça de Abóbora",
+    "3001050023": "Condenação",
+    "3001050024": "Condenação",
+    "3001050026": "Assassino Dourado",
+    "3100000250": "HANK Chapéu de Caubói",
+    "3001060001": "8-Bit",
+    "3001060002": "Elite",
+    "3001060004": "BIT STRIKE",
+    "3001060006": "Pirata",
+    "3001060007": "Barão Crepúsculo",
+    "3001060009": "Respingo",
+    "3001060010": "Toshiro Hitsugaya",
+    "3001060121": "PITCH STRIKE",
+    "3100000060": "Cabeça de Abóbora",
+    "3001060013": "Barão do Crepúsculo",
+    "3100000260": "Chapéu de Caubói",
+    "3001070001": "8-Bit",
+    "3001070002": "Elite",
+    "3001070003": "Rei Ayanami",
+    "3001070004": "Lutador Gélido",
+    "3001070006": "BIT STRIKE",
+    "3001070009": "Dama Fantasma",
+    "3001070421": "PITCH STRIKE",
+    "3001070005": "Visual Rei",
+    "3100000270": "E.M.T. Chapéu de Caubói",
+    "3001080001": "8-Bit",
+    "3001080003": "Mecha de Liga",
+    "3001080004": "Elite",
+    "3001080006": "BIT STRIKE",
+    "3001080007": "Executor 8-Bit",
+    "3001080010": "Manto do Vazio",
+    "3001080014": "Relâmpago Púrpura",
+    "3001080015": "Impacto Carmesim",
+    "3001080016": "Enzo Linha Frente",
+    "3001080171": "PITCH STRIKE",
+    "3001080011": "Manto do Vazio",
+    "3001080012": "Manto do Vazio",
+    "3100000280": "KRAKEN Chapéu de Caubói",
+    "3000010020": "Rave",
+    "3000020010": "Preto Dourado",
+    "3000020011": "Elite",
+    "3000020012": "Donzela Cair Noite",
+    "3001100001": "Rosa",
+    "3001100002": "Invernal",
+    "3001100003": "Velocidade Graciosa",
+    "3001100004": "8-Bit",
+    "3001100005": "Nanquim",
+    "3001100016": "BIT STRIKE",
+    "3001100018": "Rukia Kuchiki",
+    "3001100019": "Coração Carmesim",
+    "3001100021": "Espírito Gamo",
+    "3001100023": "Nascido Anoitecer",
+    "3001100026": "Conto Felpudo",
+    "3001100027": "Rave v2",
+    "3001100281": "PITCH STRIKE",
+    "3001100008": "Amarelo Outonal",
+    "3001100009": "Chama Gélida",
+    "3001100028": "Espírito do Gamo",
+    "3100000300": "RAN Chapéu de Caubói",
+    "3110000110": "Bandido",
+    "3110000239": "Visual do Dia dos Mortos",
+    "3000010030": "Música Eletrônica",
+    "3001110001": "Elegante",
+    "3001110002": "Verde Folha",
+    "3001110003": "Vermelho Flamejante",
+    "3001110004": "Azul Oceano",
+    "3001110005": "8-Bit",
+    "3001110007": "Executor Púrpura",
+    "3001110008": "Carmesim Queimado",
+    "3001110009": "Elite",
+    "3001110012": "BIT STRIKE",
+    "3001110251": "PITCH STRIKE",
+    "3110000261": "Manjiro Sano: Halloween Sangrento",
+    "3110000262": "Manjiro Sano: Halloween Sangrento v2",
+    "3110000263": "Enzo: Coroação",
+    "3110000264": "Música Eletrônica Nova",
+    "3110000265": "Manjiro Sano: Halloween v3",
+    "3110000266": "Genos: Quebra de Limite",
+    "3110000267": "Genos: Quebra de Limite v2",
+    "3110000269": "Enzo: Coroação v2",
+    "3110000270": "Enzo: Coroação v3",
+    "3110000272": "Genos: Quebra de Limite v3",
+    "3100000310": "NACHO Chapéu de Caubói",
+    "3110000120": "Bandido",
+    "3110000240": "Visual do Dia dos Mortos",
+    "3000020000": "Lava",
+    "3000020001": "8-Bit",
+    "3000020002": "Rebeldia",
+    "3000020003": "Platina",
+    "3000020004": "Elite",
+    "3001120008": "BIT STRIKE",
+    "3001120010": "CHAINZ",
+    "3001120131": "PITCH STRIKE",
+    "3100000290": "Chapéu de Caubói",
+    "3110000100": "Bandido",
+    "3000010010": "Agente Zero",
+    "3000020020": "Kintsugi",
+    "3001130001": "Cheio de Drip",
+    "3001130002": "Escarlate",
+    "3001130003": "Outonal",
+    "3001130004": "Oni Samurai",
+    "3001130005": "8-Bit",
+    "3001130006": "Manchado Sangue",
+    "3001130007": "Levi Reconhecimento",
+    "3001130010": "Trovão",
+    "3001130011": "Névoa Violeta",
+    "3001130012": "Elite",
+    "3001130013": "Anulador",
+    "3001130020": "Demônio Sombrio",
+    "3001130027": "Ichigo Kurosaki",
+    "3001130028": "Lâmina Nula",
+    "3001130029": "Mestre Ouro",
+    "3001130341": "BIT STRIKE",
+    "3001130014": "Carmesim Queimado",
+    "3001130021": "Demônio Sombrio",
+    "3001130022": "Demônio Sombrio",
+    "3001130030": "Agente Zero",
+    "3001130031": "Anulador",
+    "3100000320": "Chapéu de Cowboy ZERO",
+    "3110000130": "Bandido",
+    "3000010080": "Ceifador Ocaso",
+    "3000010090": "Soberania",
+    "3001140001": "Terno Negócios",
+    "3001140002": "Marinho",
+    "3001140003": "Conde Escarlate",
+    "3001140004": "8-Bit",
+    "3001140005": "Magnata",
+    "3001140006": "Platina",
+    "3001140010": "GARRA MORTE",
+    "3001140011": "Elite",
+    "3001140015": "Carmesim Queimado",
+    "3001140017": "BIT STRIKE",
+    "3001140019": "Bandido",
+    "3001140030": "Pesadelo Halloween",
+    "3001140032": "Senhor Cinzas",
+    "3001140034": "Izana Kurokawa",
+    "3001140041": "Vanguarda Campo",
+    "3001140311": "PITCH STRIKE",
+    "3001140012": "GARRA DA MORTE",
+    "3001140013": "GARRA DA MORTE",
+    "3100000330": "Chapéu de Cowboy VOLT",
+    "3000010060": "Nyan",
+    "3000010070": "Ébano",
+    "3001150001": "Escarlate",
+    "3001150002": "Leopardo",
+    "3001150003": "Hexa",
+    "3001150004": "8-Bit",
+    "3001150005": "Nevasca",
+    "3001150006": "Fantasma",
+    "3001150007": "Executor Amarelo",
+    "3001150008": "Platina",
+    "3001150009": "Florescer Energético",
+    "3001150010": "Pijama Urso",
+    "3001150011": "Elite",
+    "3001150015": "BIT STRIKE",
+    "3001150017": "Bandido",
+    "3001150019": "Pulso",
+    "3001150020": "Maldição Carmesim",
+    "3001150032": "Elizabeth",
+    "3001150033": "Real",
+    "3001150035": "Cara Tímida",
+    "3001150039": "Nave Estelar",
+    "3001150041": "Luxie",
+    "3001150053": "Estima Campo",
+    "3001150054": "PITCH STRIKE",
+    "3001150036": "Real",
+    "3001150038": "Real",
+    "3001150042": "Luxie",
+    "3001150043": "Luxie",
+    "3100000340": "Chapéu de Cowboy",
+    "3110000226": "Visual do Dia dos Mortos",
+    "3001160001": "Selva",
+    "3001160002": "Âmbar",
+    "3001160003": "8-Bit",
+    "3001160004": "MISS ÁRTICO",
+    "3001160005": "Elite",
+    "3001160007": "Arranjo Amarelo",
+    "3001160008": "BIT STRIKE",
+    "3001160011": "Corredor Apex",
+    "3001160012": "Borda Néon",
+    "3001160151": "PITCH STRIKE",
+    "3100000350": "Chapéu de Cowboy KAINDA",
+    "3110000160": "Bandido",
+    "3110000228": "Visual do Dia dos Mortos",
+    "3001170001": "Asuka",
+    "3001170002": "Equipamento Gueixa",
+    "3001170003": "EVA-02",
+    "3001170004": "Elite",
+    "3001170005": "VEXX",
+    "3001170006": "Coração Carmesim",
+    "3001170009": "Grafflux",
+    "3001170012": "Fulgor",
+    "3001170017": "PITCH STRIKE",
+    "3001170013": "Fulgor",
+    "3001170014": "Fulgor",
+    "3001170016": "VEXX",
+    "3110000230": "Visual do Dia dos Mortos",
+    "3001190001": "Elite",
+    "3001190002": "BIT STRIKE",
+    "3001190004": "Guardião Deserto",
+    "3001190006": "Rei do Ouro",
+    "3001190008": "Pirata",
+    "3001190009": "Nave Estelar",
+    "3001190010": "Takemichi Hanagaki",
+    "3001190011": "Herói Mais Forte",
+    "3001190121": "PITCH STRIKE",
+    "3100000360": "Chapéu de Caubói",
+    "3110000233": "Visual do Dia dos Mortos",
+    "3001220001": "Elite",
+    "3001220003": "BIT STRIKE",
+    "3001220006": "O Libertado",
+    "3001220007": "Estrela Inverno",
+    "3001220008": "Cristal Escarlate",
+    "3001220010": "Meliodas",
+    "3001220013": "Keisuke Baji",
+    "3001220181": "PITCH STRIKE",
+    "3001220012": "LUCIAN- 占位-梅利奥达斯-无剑版（入场用）",
+    "3110000220": "Bandido",
+    "3110000236": "Visual do Dia dos Mortos",
+    "3001260010": "Elite",
+    "3001240012": "Arco-Saltadora",
+    "3001260011": "Borda Néon",
+    "3001240051": "PITCH STRIKE",
+    "3001240014": "Arco-Saltadora"
+  },
+  "evidencias": [
+    {
+      "id": 101,
+      "nome": "ETHAN",
+      "instrucao_va": "0x1400013e9",
+      "nome_offset": "0xd23e4"
+    },
+    {
+      "id": 3000010000,
+      "nome": "Caçador Cibernético",
+      "instrucao_va": "0x140001427",
+      "nome_offset": "0xd23f0"
+    },
+    {
+      "id": 3000010100,
+      "nome": "Decodificador",
+      "instrucao_va": "0x140001466",
+      "nome_offset": "0xd2408"
+    },
+    {
+      "id": 3000010101,
+      "nome": "Tsunami",
+      "instrucao_va": "0x1400014a0",
+      "nome_offset": "0xd2418"
+    },
+    {
+      "id": 3000010102,
+      "nome": "Dourado",
+      "instrucao_va": "0x1400014dd",
+      "nome_offset": "0xd2420"
+    },
+    {
+      "id": 3000010103,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140001517",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3000010104,
+      "nome": "Andarilho Sombrio",
+      "instrucao_va": "0x140001554",
+      "nome_offset": "0xd2430"
+    },
+    {
+      "id": 3000010105,
+      "nome": "Executor Vermelho",
+      "instrucao_va": "0x14000158e",
+      "nome_offset": "0xd2448"
+    },
+    {
+      "id": 3000010106,
+      "nome": "Attack on Titan",
+      "instrucao_va": "0x1400015cb",
+      "nome_offset": "0xd2460"
+    },
+    {
+      "id": 3000010108,
+      "nome": "Andarilho Alienígena",
+      "instrucao_va": "0x140001605",
+      "nome_offset": "0xd2470"
+    },
+    {
+      "id": 3000010109,
+      "nome": "Divisão Reconhecimento Eren",
+      "instrucao_va": "0x140001642",
+      "nome_offset": "0xd2488"
+    },
+    {
+      "id": 3000010114,
+      "nome": "Cinzas",
+      "instrucao_va": "0x14000167c",
+      "nome_offset": "0xd24a8"
+    },
+    {
+      "id": 3000010115,
+      "nome": "Elite",
+      "instrucao_va": "0x1400016b9",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001010020,
+      "nome": "Fliperama Fashion",
+      "instrucao_va": "0x1400016f3",
+      "nome_offset": "0xd24b8"
+    },
+    {
+      "id": 3001010021,
+      "nome": "EVA-01",
+      "instrucao_va": "0x140001730",
+      "nome_offset": "0xd24cc"
+    },
+    {
+      "id": 3001010024,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x14000176a",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001010026,
+      "nome": "Bandido",
+      "instrucao_va": "0x1400017a7",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 3001010028,
+      "nome": "Byakuya Kuchiki",
+      "instrucao_va": "0x1400017e1",
+      "nome_offset": "0xd24f0"
+    },
+    {
+      "id": 3001010029,
+      "nome": "Pulso",
+      "instrucao_va": "0x14000181e",
+      "nome_offset": "0xd2500"
+    },
+    {
+      "id": 3001010030,
+      "nome": "EVA-01 v2",
+      "instrucao_va": "0x140001858",
+      "nome_offset": "0xd2508"
+    },
+    {
+      "id": 3001010032,
+      "nome": "Máscara de Incursão",
+      "instrucao_va": "0x140001895",
+      "nome_offset": "0xd2518"
+    },
+    {
+      "id": 3001010035,
+      "nome": "Hacker Espacial",
+      "instrucao_va": "0x1400018cf",
+      "nome_offset": "0xd2530"
+    },
+    {
+      "id": 3001010038,
+      "nome": "Caçador Cibernético v2",
+      "instrucao_va": "0x14000190c",
+      "nome_offset": "0xd2540"
+    },
+    {
+      "id": 3001010042,
+      "nome": "Enzo Estrela Ascendente",
+      "instrucao_va": "0x140001946",
+      "nome_offset": "0xd2560"
+    },
+    {
+      "id": 3001010039,
+      "nome": "Mumen Rider",
+      "instrucao_va": "0x140001983",
+      "nome_offset": "0xd2578"
+    },
+    {
+      "id": 3001010431,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x1400019bd",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3100000010,
+      "nome": "Cabeça de Abóbora",
+      "instrucao_va": "0x1400019fa",
+      "nome_offset": "0xd2598"
+    },
+    {
+      "id": 3000000010,
+      "nome": "ETHAN",
+      "instrucao_va": "0x140001a34",
+      "nome_offset": "0xd23e4"
+    },
+    {
+      "id": 3000010112,
+      "nome": "Andarilho Alienígena",
+      "instrucao_va": "0x140001a71",
+      "nome_offset": "0xd2470"
+    },
+    {
+      "id": 3000010113,
+      "nome": "Divisão de Reconhecimento - Eren",
+      "instrucao_va": "0x140001aab",
+      "nome_offset": "0xd25b0"
+    },
+    {
+      "id": 3100000210,
+      "nome": "Chapéu de Caubói",
+      "instrucao_va": "0x140001ae8",
+      "nome_offset": "0xd25d8"
+    },
+    {
+      "id": 102,
+      "nome": "JET",
+      "instrucao_va": "0x140001bb2",
+      "nome_offset": "0xd25ec"
+    },
+    {
+      "id": 3000010040,
+      "nome": "Cosmonauta",
+      "instrucao_va": "0x140001bf0",
+      "nome_offset": "0xd25f0"
+    },
+    {
+      "id": 3000010110,
+      "nome": "Flamejante",
+      "instrucao_va": "0x140001c2d",
+      "nome_offset": "0xd2600"
+    },
+    {
+      "id": 3001020002,
+      "nome": "Berilo",
+      "instrucao_va": "0x140001c67",
+      "nome_offset": "0xd260c"
+    },
+    {
+      "id": 3001020004,
+      "nome": "Alerta",
+      "instrucao_va": "0x140001ca4",
+      "nome_offset": "0xd2614"
+    },
+    {
+      "id": 3001020005,
+      "nome": "Marinho",
+      "instrucao_va": "0x140001cde",
+      "nome_offset": "0xd2620"
+    },
+    {
+      "id": 3001020006,
+      "nome": "Escarlate",
+      "instrucao_va": "0x140001d1b",
+      "nome_offset": "0xd2628"
+    },
+    {
+      "id": 3001020007,
+      "nome": "Oni Samurai",
+      "instrucao_va": "0x140001d55",
+      "nome_offset": "0xd2638"
+    },
+    {
+      "id": 3001020008,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140001d92",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001020009,
+      "nome": "Maldição Gélida",
+      "instrucao_va": "0x140001dcc",
+      "nome_offset": "0xd2648"
+    },
+    {
+      "id": 3001020011,
+      "nome": "Bombardeiro Sombras",
+      "instrucao_va": "0x140001e09",
+      "nome_offset": "0xd2660"
+    },
+    {
+      "id": 3001020012,
+      "nome": "Carmesim Queimado",
+      "instrucao_va": "0x140001e43",
+      "nome_offset": "0xd2678"
+    },
+    {
+      "id": 3001020013,
+      "nome": "Elite",
+      "instrucao_va": "0x140001e80",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001020016,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140001eba",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001020018,
+      "nome": "Cometa",
+      "instrucao_va": "0x140001ef7",
+      "nome_offset": "0xd268c"
+    },
+    {
+      "id": 3001020020,
+      "nome": "Cometa v2",
+      "instrucao_va": "0x140001f31",
+      "nome_offset": "0xd2698"
+    },
+    {
+      "id": 3001020022,
+      "nome": "Flamejante v2",
+      "instrucao_va": "0x140001f6e",
+      "nome_offset": "0xd26a8"
+    },
+    {
+      "id": 3001020023,
+      "nome": "Tempestade Campo",
+      "instrucao_va": "0x140001fa8",
+      "nome_offset": "0xd26b8"
+    },
+    {
+      "id": 3001020241,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140001fe5",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3100000020,
+      "nome": "Cabeça de Abóbora",
+      "instrucao_va": "0x14000201f",
+      "nome_offset": "0xd2598"
+    },
+    {
+      "id": 3000000020,
+      "nome": "JET",
+      "instrucao_va": "0x14000205c",
+      "nome_offset": "0xd25ec"
+    },
+    {
+      "id": 3100000220,
+      "nome": "JET Chapéu de Caubói",
+      "instrucao_va": "0x140002096",
+      "nome_offset": "0xd26d0"
+    },
+    {
+      "id": 103,
+      "nome": "NOVA",
+      "instrucao_va": "0x140002162",
+      "nome_offset": "0xd26e8"
+    },
+    {
+      "id": 3001030001,
+      "nome": "Caça-recompensas",
+      "instrucao_va": "0x1400021a0",
+      "nome_offset": "0xd26f0"
+    },
+    {
+      "id": 3001030002,
+      "nome": "Violeta Escuro",
+      "instrucao_va": "0x1400021dd",
+      "nome_offset": "0xd2708"
+    },
+    {
+      "id": 3001030003,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140002217",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001030004,
+      "nome": "Rainha Escarlate",
+      "instrucao_va": "0x140002254",
+      "nome_offset": "0xd2718"
+    },
+    {
+      "id": 3001030005,
+      "nome": "Gelo Celeste",
+      "instrucao_va": "0x14000228e",
+      "nome_offset": "0xd2730"
+    },
+    {
+      "id": 3001030006,
+      "nome": "Prisma",
+      "instrucao_va": "0x1400022cb",
+      "nome_offset": "0xd2740"
+    },
+    {
+      "id": 3001030007,
+      "nome": "Laranja Amarela",
+      "instrucao_va": "0x140002305",
+      "nome_offset": "0xd2748"
+    },
+    {
+      "id": 3001030008,
+      "nome": "Executor Verde",
+      "instrucao_va": "0x140002342",
+      "nome_offset": "0xd2758"
+    },
+    {
+      "id": 3001030009,
+      "nome": "Dançarina Explosiva",
+      "instrucao_va": "0x14000237c",
+      "nome_offset": "0xd2768"
+    },
+    {
+      "id": 3001030010,
+      "nome": "Elite",
+      "instrucao_va": "0x1400023b9",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001030011,
+      "nome": "Pesadelo",
+      "instrucao_va": "0x1400023f3",
+      "nome_offset": "0xd2780"
+    },
+    {
+      "id": 3001030015,
+      "nome": "Arranjo Vermelho",
+      "instrucao_va": "0x140002430",
+      "nome_offset": "0xd2790"
+    },
+    {
+      "id": 3001030016,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x14000246a",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001030019,
+      "nome": "Moda Rebelde",
+      "instrucao_va": "0x1400024a7",
+      "nome_offset": "0xd27a8"
+    },
+    {
+      "id": 3001030020,
+      "nome": "Cristal Escarlate",
+      "instrucao_va": "0x1400024e1",
+      "nome_offset": "0xd27b8"
+    },
+    {
+      "id": 3001030021,
+      "nome": "Rosa Espinhosa",
+      "instrucao_va": "0x14000251e",
+      "nome_offset": "0xd27d0"
+    },
+    {
+      "id": 3001030023,
+      "nome": "Impacto Carmesim",
+      "instrucao_va": "0x140002558",
+      "nome_offset": "0xd27e0"
+    },
+    {
+      "id": 3001030281,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140002595",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3100000030,
+      "nome": "Cabeça de Abóbora",
+      "instrucao_va": "0x1400025cf",
+      "nome_offset": "0xd2598"
+    },
+    {
+      "id": 3001030012,
+      "nome": "Nova – Pesadelo",
+      "instrucao_va": "0x14000260c",
+      "nome_offset": "0xd27f8"
+    },
+    {
+      "id": 3001030018,
+      "nome": "Nova – Pesadelo",
+      "instrucao_va": "0x140002646",
+      "nome_offset": "0xd27f8"
+    },
+    {
+      "id": 3001030025,
+      "nome": "Rosa Espinhosa",
+      "instrucao_va": "0x140002683",
+      "nome_offset": "0xd27d0"
+    },
+    {
+      "id": 3100000230,
+      "nome": "NOVA Chapéu de Caubói",
+      "instrucao_va": "0x1400026bd",
+      "nome_offset": "0xd2810"
+    },
+    {
+      "id": 104,
+      "nome": "VAL",
+      "instrucao_va": "0x140002783",
+      "nome_offset": "0xd2828"
+    },
+    {
+      "id": 3000010050,
+      "nome": "S.W.A.T",
+      "instrucao_va": "0x1400027bb",
+      "nome_offset": "0xd2830"
+    },
+    {
+      "id": 3001040002,
+      "nome": "8-Bit",
+      "instrucao_va": "0x14000281b",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001040003,
+      "nome": "Jogo Sobrevivência",
+      "instrucao_va": "0x140002849",
+      "nome_offset": "0xd2848"
+    },
+    {
+      "id": 3001040005,
+      "nome": "Rubi",
+      "instrucao_va": "0x140002877",
+      "nome_offset": "0xd285c"
+    },
+    {
+      "id": 3001040007,
+      "nome": "Violeta Escuro",
+      "instrucao_va": "0x1400028a5",
+      "nome_offset": "0xd2708"
+    },
+    {
+      "id": 3001040008,
+      "nome": "Elite",
+      "instrucao_va": "0x1400028d3",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001040011,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140002901",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001040013,
+      "nome": "Sakura Rosa",
+      "instrucao_va": "0x140002938",
+      "nome_offset": "0xd2868"
+    },
+    {
+      "id": 3001040201,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140002975",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3100000040,
+      "nome": "Cabeça de Abóbora",
+      "instrucao_va": "0x1400029af",
+      "nome_offset": "0xd2598"
+    },
+    {
+      "id": 3000000040,
+      "nome": "VAL",
+      "instrucao_va": "0x1400029ec",
+      "nome_offset": "0xd2828"
+    },
+    {
+      "id": 3100000240,
+      "nome": "Chapéu de Caubói",
+      "instrucao_va": "0x140002a26",
+      "nome_offset": "0xd25d8"
+    },
+    {
+      "id": 3110000040,
+      "nome": "Bandido",
+      "instrucao_va": "0x140002a63",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 105,
+      "nome": "HANK",
+      "instrucao_va": "0x140002b27",
+      "nome_offset": "0xd2874"
+    },
+    {
+      "id": 3000010501,
+      "nome": "Festa na Praia",
+      "instrucao_va": "0x140002b65",
+      "nome_offset": "0xd2880"
+    },
+    {
+      "id": 3001050001,
+      "nome": "Névoa",
+      "instrucao_va": "0x140002ba2",
+      "nome_offset": "0xd2890"
+    },
+    {
+      "id": 3001050002,
+      "nome": "Brilho Escarlate",
+      "instrucao_va": "0x140002bdc",
+      "nome_offset": "0xd2898"
+    },
+    {
+      "id": 3001050003,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140002c19",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001050004,
+      "nome": "Caçador da Neve",
+      "instrucao_va": "0x140002c53",
+      "nome_offset": "0xd28b0"
+    },
+    {
+      "id": 3001050005,
+      "nome": "Assassino Dourado",
+      "instrucao_va": "0x140002c90",
+      "nome_offset": "0xd28c8"
+    },
+    {
+      "id": 3001050006,
+      "nome": "Platina",
+      "instrucao_va": "0x140002cca",
+      "nome_offset": "0xd28e0"
+    },
+    {
+      "id": 3001050007,
+      "nome": "Ouro Negro",
+      "instrucao_va": "0x140002d07",
+      "nome_offset": "0xd28e8"
+    },
+    {
+      "id": 3001050008,
+      "nome": "Caubói",
+      "instrucao_va": "0x140002d41",
+      "nome_offset": "0xd28f8"
+    },
+    {
+      "id": 3001050009,
+      "nome": "Elite",
+      "instrucao_va": "0x140002d7e",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001050012,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140002db8",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001050014,
+      "nome": "Sakura Púrpura",
+      "instrucao_va": "0x140002df5",
+      "nome_offset": "0xd2900"
+    },
+    {
+      "id": 3001050015,
+      "nome": "Chefão do Crime",
+      "instrucao_va": "0x140002e2f",
+      "nome_offset": "0xd2910"
+    },
+    {
+      "id": 3001050018,
+      "nome": "Sorriso Malandro",
+      "instrucao_va": "0x140002e6c",
+      "nome_offset": "0xd2928"
+    },
+    {
+      "id": 3001050020,
+      "nome": "Corsário",
+      "instrucao_va": "0x140002ea6",
+      "nome_offset": "0xd2940"
+    },
+    {
+      "id": 3001050021,
+      "nome": "Guerreiro Dunas",
+      "instrucao_va": "0x140002ee3",
+      "nome_offset": "0xd2950"
+    },
+    {
+      "id": 3001050022,
+      "nome": "Condenação",
+      "instrucao_va": "0x140002f1d",
+      "nome_offset": "0xd2960"
+    },
+    {
+      "id": 3001050251,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140002f5a",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3100000050,
+      "nome": "Cabeça de Abóbora",
+      "instrucao_va": "0x140002f94",
+      "nome_offset": "0xd2598"
+    },
+    {
+      "id": 3001050023,
+      "nome": "Condenação",
+      "instrucao_va": "0x140002fd1",
+      "nome_offset": "0xd2960"
+    },
+    {
+      "id": 3001050024,
+      "nome": "Condenação",
+      "instrucao_va": "0x14000300b",
+      "nome_offset": "0xd2960"
+    },
+    {
+      "id": 3001050026,
+      "nome": "Assassino Dourado",
+      "instrucao_va": "0x140003048",
+      "nome_offset": "0xd28c8"
+    },
+    {
+      "id": 3100000250,
+      "nome": "HANK Chapéu de Caubói",
+      "instrucao_va": "0x140003082",
+      "nome_offset": "0xd2970"
+    },
+    {
+      "id": 106,
+      "nome": "SPIKE",
+      "instrucao_va": "0x140003152",
+      "nome_offset": "0xd2988"
+    },
+    {
+      "id": 3001060001,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140003190",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001060002,
+      "nome": "Elite",
+      "instrucao_va": "0x1400031cd",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001060004,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140003207",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001060006,
+      "nome": "Pirata",
+      "instrucao_va": "0x140003244",
+      "nome_offset": "0xd2990"
+    },
+    {
+      "id": 3001060007,
+      "nome": "Barão Crepúsculo",
+      "instrucao_va": "0x14000327e",
+      "nome_offset": "0xd2998"
+    },
+    {
+      "id": 3001060009,
+      "nome": "Respingo",
+      "instrucao_va": "0x1400032bb",
+      "nome_offset": "0xd29b0"
+    },
+    {
+      "id": 3001060010,
+      "nome": "Toshiro Hitsugaya",
+      "instrucao_va": "0x1400032f5",
+      "nome_offset": "0xd29c0"
+    },
+    {
+      "id": 3001060121,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140003332",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3100000060,
+      "nome": "Cabeça de Abóbora",
+      "instrucao_va": "0x140003363",
+      "nome_offset": "0xd2598"
+    },
+    {
+      "id": 3001060013,
+      "nome": "Barão do Crepúsculo",
+      "instrucao_va": "0x140003382",
+      "nome_offset": "0xd29d8"
+    },
+    {
+      "id": 3100000260,
+      "nome": "Chapéu de Caubói",
+      "instrucao_va": "0x1400033a1",
+      "nome_offset": "0xd25d8"
+    },
+    {
+      "id": 107,
+      "nome": "E.M.T.",
+      "instrucao_va": "0x1400033e6",
+      "nome_offset": "0xd29f0"
+    },
+    {
+      "id": 3001070001,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140003409",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001070002,
+      "nome": "Elite",
+      "instrucao_va": "0x140003428",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001070003,
+      "nome": "Rei Ayanami",
+      "instrucao_va": "0x140003447",
+      "nome_offset": "0xd29f8"
+    },
+    {
+      "id": 3001070004,
+      "nome": "Lutador Gélido",
+      "instrucao_va": "0x140003466",
+      "nome_offset": "0xd2a08"
+    },
+    {
+      "id": 3001070006,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140003485",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001070009,
+      "nome": "Dama Fantasma",
+      "instrucao_va": "0x1400034a4",
+      "nome_offset": "0xd2a18"
+    },
+    {
+      "id": 3001070421,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x1400034c3",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3000000070,
+      "nome": "E.M.T.",
+      "instrucao_va": "0x1400034e2",
+      "nome_offset": "0xd29f0"
+    },
+    {
+      "id": 3000000230,
+      "nome": "E.M.T.",
+      "instrucao_va": "0x140003501",
+      "nome_offset": "0xd29f0"
+    },
+    {
+      "id": 3001070005,
+      "nome": "Visual Rei",
+      "instrucao_va": "0x140003520",
+      "nome_offset": "0xd2a28"
+    },
+    {
+      "id": 3100000270,
+      "nome": "E.M.T. Chapéu de Caubói",
+      "instrucao_va": "0x14000353f",
+      "nome_offset": "0xd2a38"
+    },
+    {
+      "id": 108,
+      "nome": "KRAKEN",
+      "instrucao_va": "0x140003584",
+      "nome_offset": "0xd2a54"
+    },
+    {
+      "id": 3001080001,
+      "nome": "8-Bit",
+      "instrucao_va": "0x1400035a7",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001080003,
+      "nome": "Mecha de Liga",
+      "instrucao_va": "0x1400035c6",
+      "nome_offset": "0xd2a60"
+    },
+    {
+      "id": 3001080004,
+      "nome": "Elite",
+      "instrucao_va": "0x1400035e5",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001080006,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140003604",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001080007,
+      "nome": "Executor 8-Bit",
+      "instrucao_va": "0x140003623",
+      "nome_offset": "0xd2a70"
+    },
+    {
+      "id": 3001080010,
+      "nome": "Manto do Vazio",
+      "instrucao_va": "0x140003642",
+      "nome_offset": "0xd2a80"
+    },
+    {
+      "id": 3001080014,
+      "nome": "Relâmpago Púrpura",
+      "instrucao_va": "0x140003661",
+      "nome_offset": "0xd2a90"
+    },
+    {
+      "id": 3001080015,
+      "nome": "Impacto Carmesim",
+      "instrucao_va": "0x140003680",
+      "nome_offset": "0xd27e0"
+    },
+    {
+      "id": 3001080016,
+      "nome": "Enzo Linha Frente",
+      "instrucao_va": "0x14000369f",
+      "nome_offset": "0xd2aa8"
+    },
+    {
+      "id": 3001080171,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x1400036be",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3001080011,
+      "nome": "Manto do Vazio",
+      "instrucao_va": "0x1400036dd",
+      "nome_offset": "0xd2a80"
+    },
+    {
+      "id": 3001080012,
+      "nome": "Manto do Vazio",
+      "instrucao_va": "0x1400036fc",
+      "nome_offset": "0xd2a80"
+    },
+    {
+      "id": 3100000280,
+      "nome": "KRAKEN Chapéu de Caubói",
+      "instrucao_va": "0x14000371b",
+      "nome_offset": "0xd2ac0"
+    },
+    {
+      "id": 110,
+      "nome": "RAN",
+      "instrucao_va": "0x140003760",
+      "nome_offset": "0xd2adc"
+    },
+    {
+      "id": 3000010020,
+      "nome": "Rave",
+      "instrucao_va": "0x140003783",
+      "nome_offset": "0xd2ae0"
+    },
+    {
+      "id": 3000020010,
+      "nome": "Preto Dourado",
+      "instrucao_va": "0x1400037a2",
+      "nome_offset": "0xd2ae8"
+    },
+    {
+      "id": 3000020011,
+      "nome": "Elite",
+      "instrucao_va": "0x1400037c1",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3000020012,
+      "nome": "Donzela Cair Noite",
+      "instrucao_va": "0x1400037e0",
+      "nome_offset": "0xd2af8"
+    },
+    {
+      "id": 3001100001,
+      "nome": "Rosa",
+      "instrucao_va": "0x1400037ff",
+      "nome_offset": "0xd2b0c"
+    },
+    {
+      "id": 3001100002,
+      "nome": "Invernal",
+      "instrucao_va": "0x14000381e",
+      "nome_offset": "0xd2b18"
+    },
+    {
+      "id": 3001100003,
+      "nome": "Velocidade Graciosa",
+      "instrucao_va": "0x14000383d",
+      "nome_offset": "0xd2b28"
+    },
+    {
+      "id": 3001100004,
+      "nome": "8-Bit",
+      "instrucao_va": "0x14000385c",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001100005,
+      "nome": "Nanquim",
+      "instrucao_va": "0x14000387b",
+      "nome_offset": "0xd2b40"
+    },
+    {
+      "id": 3001100016,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x14000389a",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001100018,
+      "nome": "Rukia Kuchiki",
+      "instrucao_va": "0x1400038b9",
+      "nome_offset": "0xd2b48"
+    },
+    {
+      "id": 3001100019,
+      "nome": "Coração Carmesim",
+      "instrucao_va": "0x1400038d8",
+      "nome_offset": "0xd2b58"
+    },
+    {
+      "id": 3001100021,
+      "nome": "Espírito Gamo",
+      "instrucao_va": "0x1400038f7",
+      "nome_offset": "0xd2b70"
+    },
+    {
+      "id": 3001100023,
+      "nome": "Nascido Anoitecer",
+      "instrucao_va": "0x140003916",
+      "nome_offset": "0xd2b80"
+    },
+    {
+      "id": 3001100026,
+      "nome": "Conto Felpudo",
+      "instrucao_va": "0x140003935",
+      "nome_offset": "0xd2b98"
+    },
+    {
+      "id": 3001100027,
+      "nome": "Rave v2",
+      "instrucao_va": "0x140003954",
+      "nome_offset": "0xd2ba8"
+    },
+    {
+      "id": 3001100281,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140003973",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3000000110,
+      "nome": "RAN",
+      "instrucao_va": "0x140003992",
+      "nome_offset": "0xd2adc"
+    },
+    {
+      "id": 3001100008,
+      "nome": "Amarelo Outonal",
+      "instrucao_va": "0x1400039b1",
+      "nome_offset": "0xd2bb0"
+    },
+    {
+      "id": 3001100009,
+      "nome": "Chama Gélida",
+      "instrucao_va": "0x1400039d0",
+      "nome_offset": "0xd2bc0"
+    },
+    {
+      "id": 3001100028,
+      "nome": "Espírito do Gamo",
+      "instrucao_va": "0x1400039ef",
+      "nome_offset": "0xd2bd0"
+    },
+    {
+      "id": 3100000300,
+      "nome": "RAN Chapéu de Caubói",
+      "instrucao_va": "0x140003a0e",
+      "nome_offset": "0xd2be8"
+    },
+    {
+      "id": 3110000110,
+      "nome": "Bandido",
+      "instrucao_va": "0x140003a2d",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 3110000239,
+      "nome": "Visual do Dia dos Mortos",
+      "instrucao_va": "0x140003a4c",
+      "nome_offset": "0xd2c00"
+    },
+    {
+      "id": 111,
+      "nome": "NACHO",
+      "instrucao_va": "0x140003a91",
+      "nome_offset": "0xd2c1c"
+    },
+    {
+      "id": 3000010030,
+      "nome": "Música Eletrônica",
+      "instrucao_va": "0x140003ab4",
+      "nome_offset": "0xd2c28"
+    },
+    {
+      "id": 3001110001,
+      "nome": "Elegante",
+      "instrucao_va": "0x140003ad3",
+      "nome_offset": "0xd2c40"
+    },
+    {
+      "id": 3001110002,
+      "nome": "Verde Folha",
+      "instrucao_va": "0x140003af2",
+      "nome_offset": "0xd2c50"
+    },
+    {
+      "id": 3001110003,
+      "nome": "Vermelho Flamejante",
+      "instrucao_va": "0x140003b11",
+      "nome_offset": "0xd2c60"
+    },
+    {
+      "id": 3001110004,
+      "nome": "Azul Oceano",
+      "instrucao_va": "0x140003b30",
+      "nome_offset": "0xd2c78"
+    },
+    {
+      "id": 3001110005,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140003b4f",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001110007,
+      "nome": "Executor Púrpura",
+      "instrucao_va": "0x140003b6e",
+      "nome_offset": "0xd2c88"
+    },
+    {
+      "id": 3001110008,
+      "nome": "Carmesim Queimado",
+      "instrucao_va": "0x140003b8d",
+      "nome_offset": "0xd2678"
+    },
+    {
+      "id": 3001110009,
+      "nome": "Elite",
+      "instrucao_va": "0x140003bac",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001110012,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140003bcb",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001110251,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140003bea",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3110000252,
+      "nome": "Visual Dia dos Mortos",
+      "instrucao_va": "0x140003c09",
+      "nome_offset": "0xd2ca0"
+    },
+    {
+      "id": 3110000261,
+      "nome": "Manjiro Sano: Halloween Sangrento",
+      "instrucao_va": "0x140003c28",
+      "nome_offset": "0xd2cb8"
+    },
+    {
+      "id": 3110000262,
+      "nome": "Manjiro Sano: Halloween Sangrento v2",
+      "instrucao_va": "0x140003c47",
+      "nome_offset": "0xd2ce0"
+    },
+    {
+      "id": 3110000263,
+      "nome": "Enzo: Coroação",
+      "instrucao_va": "0x140003c66",
+      "nome_offset": "0xd2d08"
+    },
+    {
+      "id": 3110000264,
+      "nome": "Música Eletrônica Nova",
+      "instrucao_va": "0x140003c85",
+      "nome_offset": "0xd2d20"
+    },
+    {
+      "id": 3110000265,
+      "nome": "Manjiro Sano: Halloween v3",
+      "instrucao_va": "0x140003ca4",
+      "nome_offset": "0xd2d40"
+    },
+    {
+      "id": 3110000266,
+      "nome": "Genos: Quebra de Limite",
+      "instrucao_va": "0x140003cc3",
+      "nome_offset": "0xd2d60"
+    },
+    {
+      "id": 3110000267,
+      "nome": "Genos: Quebra de Limite v2",
+      "instrucao_va": "0x140003ce2",
+      "nome_offset": "0xd2d78"
+    },
+    {
+      "id": 3110000269,
+      "nome": "Enzo: Coroação v2",
+      "instrucao_va": "0x140003d01",
+      "nome_offset": "0xd2d98"
+    },
+    {
+      "id": 3110000270,
+      "nome": "Enzo: Coroação v3",
+      "instrucao_va": "0x140003d20",
+      "nome_offset": "0xd2db0"
+    },
+    {
+      "id": 3110000272,
+      "nome": "Genos: Quebra de Limite v3",
+      "instrucao_va": "0x140003d3f",
+      "nome_offset": "0xd2dc8"
+    },
+    {
+      "id": 3000000120,
+      "nome": "NACHO",
+      "instrucao_va": "0x140003d5e",
+      "nome_offset": "0xd2c1c"
+    },
+    {
+      "id": 3100000310,
+      "nome": "NACHO Chapéu de Caubói",
+      "instrucao_va": "0x140003d7d",
+      "nome_offset": "0xd2de8"
+    },
+    {
+      "id": 3110000120,
+      "nome": "Bandido",
+      "instrucao_va": "0x140003d9c",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 3110000240,
+      "nome": "Visual do Dia dos Mortos",
+      "instrucao_va": "0x140003dbb",
+      "nome_offset": "0xd2c00"
+    },
+    {
+      "id": 112,
+      "nome": "BLAST",
+      "instrucao_va": "0x140003e00",
+      "nome_offset": "0xd2e04"
+    },
+    {
+      "id": 3000020000,
+      "nome": "Lava",
+      "instrucao_va": "0x140003e23",
+      "nome_offset": "0xd2e0c"
+    },
+    {
+      "id": 3000020001,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140003e42",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3000020002,
+      "nome": "Rebeldia",
+      "instrucao_va": "0x140003e61",
+      "nome_offset": "0xd2e18"
+    },
+    {
+      "id": 3000020003,
+      "nome": "Platina",
+      "instrucao_va": "0x140003e80",
+      "nome_offset": "0xd28e0"
+    },
+    {
+      "id": 3000020004,
+      "nome": "Elite",
+      "instrucao_va": "0x140003e9f",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001120008,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140003ebe",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001120010,
+      "nome": "CHAINZ",
+      "instrucao_va": "0x140003edd",
+      "nome_offset": "0xd2e24"
+    },
+    {
+      "id": 3001120131,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140003efc",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3000000100,
+      "nome": "BLAST",
+      "instrucao_va": "0x140003f1b",
+      "nome_offset": "0xd2e04"
+    },
+    {
+      "id": 3100000290,
+      "nome": "Chapéu de Caubói",
+      "instrucao_va": "0x140003f3a",
+      "nome_offset": "0xd25d8"
+    },
+    {
+      "id": 3110000100,
+      "nome": "Bandido",
+      "instrucao_va": "0x140003f59",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 113,
+      "nome": "ZERO",
+      "instrucao_va": "0x140003f9e",
+      "nome_offset": "0xd2e2c"
+    },
+    {
+      "id": 3000010010,
+      "nome": "Agente Zero",
+      "instrucao_va": "0x140003fc1",
+      "nome_offset": "0xd2e38"
+    },
+    {
+      "id": 3000020020,
+      "nome": "Kintsugi",
+      "instrucao_va": "0x140003fe0",
+      "nome_offset": "0xd2e48"
+    },
+    {
+      "id": 3001130001,
+      "nome": "Cheio de Drip",
+      "instrucao_va": "0x140003fff",
+      "nome_offset": "0xd2e58"
+    },
+    {
+      "id": 3001130002,
+      "nome": "Escarlate",
+      "instrucao_va": "0x14000401e",
+      "nome_offset": "0xd2628"
+    },
+    {
+      "id": 3001130003,
+      "nome": "Outonal",
+      "instrucao_va": "0x14000403d",
+      "nome_offset": "0xd2e68"
+    },
+    {
+      "id": 3001130004,
+      "nome": "Oni Samurai",
+      "instrucao_va": "0x14000405c",
+      "nome_offset": "0xd2638"
+    },
+    {
+      "id": 3001130005,
+      "nome": "8-Bit",
+      "instrucao_va": "0x14000407b",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001130006,
+      "nome": "Manchado Sangue",
+      "instrucao_va": "0x14000409a",
+      "nome_offset": "0xd2e70"
+    },
+    {
+      "id": 3001130007,
+      "nome": "Levi Reconhecimento",
+      "instrucao_va": "0x1400040b9",
+      "nome_offset": "0xd2e80"
+    },
+    {
+      "id": 3001130010,
+      "nome": "Trovão",
+      "instrucao_va": "0x1400040d8",
+      "nome_offset": "0xd2e98"
+    },
+    {
+      "id": 3001130011,
+      "nome": "Névoa Violeta",
+      "instrucao_va": "0x1400040f7",
+      "nome_offset": "0xd2ea0"
+    },
+    {
+      "id": 3001130012,
+      "nome": "Elite",
+      "instrucao_va": "0x140004116",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001130013,
+      "nome": "Anulador",
+      "instrucao_va": "0x140004135",
+      "nome_offset": "0xd2eb0"
+    },
+    {
+      "id": 3001130020,
+      "nome": "Demônio Sombrio",
+      "instrucao_va": "0x140004154",
+      "nome_offset": "0xd2ec0"
+    },
+    {
+      "id": 3001130027,
+      "nome": "Ichigo Kurosaki",
+      "instrucao_va": "0x140004173",
+      "nome_offset": "0xd2ed8"
+    },
+    {
+      "id": 3001130028,
+      "nome": "Lâmina Nula",
+      "instrucao_va": "0x140004192",
+      "nome_offset": "0xd2ee8"
+    },
+    {
+      "id": 3001130029,
+      "nome": "Mestre Ouro",
+      "instrucao_va": "0x1400041b1",
+      "nome_offset": "0xd2ef8"
+    },
+    {
+      "id": 3001130341,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x1400041d0",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3000000130,
+      "nome": "ZERO",
+      "instrucao_va": "0x1400041ef",
+      "nome_offset": "0xd2e2c"
+    },
+    {
+      "id": 3001130014,
+      "nome": "Carmesim Queimado",
+      "instrucao_va": "0x14000420e",
+      "nome_offset": "0xd2678"
+    },
+    {
+      "id": 3001130021,
+      "nome": "Demônio Sombrio",
+      "instrucao_va": "0x14000422d",
+      "nome_offset": "0xd2ec0"
+    },
+    {
+      "id": 3001130022,
+      "nome": "Demônio Sombrio",
+      "instrucao_va": "0x14000424c",
+      "nome_offset": "0xd2ec0"
+    },
+    {
+      "id": 3001130030,
+      "nome": "Agente Zero",
+      "instrucao_va": "0x14000426b",
+      "nome_offset": "0xd2e38"
+    },
+    {
+      "id": 3001130031,
+      "nome": "Anulador",
+      "instrucao_va": "0x14000428a",
+      "nome_offset": "0xd2eb0"
+    },
+    {
+      "id": 3100000320,
+      "nome": "Chapéu de Cowboy ZERO",
+      "instrucao_va": "0x1400042a9",
+      "nome_offset": "0xd2f08"
+    },
+    {
+      "id": 3110000130,
+      "nome": "Bandido",
+      "instrucao_va": "0x1400042c8",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 114,
+      "nome": "VOLT",
+      "instrucao_va": "0x14000430d",
+      "nome_offset": "0xd2f20"
+    },
+    {
+      "id": 3000010080,
+      "nome": "Ceifador Ocaso",
+      "instrucao_va": "0x140004330",
+      "nome_offset": "0xd2f28"
+    },
+    {
+      "id": 3000010090,
+      "nome": "Soberania",
+      "instrucao_va": "0x14000434f",
+      "nome_offset": "0xd2f38"
+    },
+    {
+      "id": 3001140001,
+      "nome": "Terno Negócios",
+      "instrucao_va": "0x14000436e",
+      "nome_offset": "0xd2f48"
+    },
+    {
+      "id": 3001140002,
+      "nome": "Marinho",
+      "instrucao_va": "0x14000438d",
+      "nome_offset": "0xd2620"
+    },
+    {
+      "id": 3001140003,
+      "nome": "Conde Escarlate",
+      "instrucao_va": "0x1400043ac",
+      "nome_offset": "0xd2f58"
+    },
+    {
+      "id": 3001140004,
+      "nome": "8-Bit",
+      "instrucao_va": "0x1400043cb",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001140005,
+      "nome": "Magnata",
+      "instrucao_va": "0x1400043ea",
+      "nome_offset": "0xd2f68"
+    },
+    {
+      "id": 3001140006,
+      "nome": "Platina",
+      "instrucao_va": "0x140004409",
+      "nome_offset": "0xd28e0"
+    },
+    {
+      "id": 3001140010,
+      "nome": "GARRA MORTE",
+      "instrucao_va": "0x140004428",
+      "nome_offset": "0xd2f70"
+    },
+    {
+      "id": 3001140011,
+      "nome": "Elite",
+      "instrucao_va": "0x140004447",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001140015,
+      "nome": "Carmesim Queimado",
+      "instrucao_va": "0x140004466",
+      "nome_offset": "0xd2678"
+    },
+    {
+      "id": 3001140017,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140004485",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001140019,
+      "nome": "Bandido",
+      "instrucao_va": "0x1400044a4",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 3001140030,
+      "nome": "Pesadelo Halloween",
+      "instrucao_va": "0x1400044c3",
+      "nome_offset": "0xd2f80"
+    },
+    {
+      "id": 3001140032,
+      "nome": "Senhor Cinzas",
+      "instrucao_va": "0x1400044e2",
+      "nome_offset": "0xd2f98"
+    },
+    {
+      "id": 3001140034,
+      "nome": "Izana Kurokawa",
+      "instrucao_va": "0x140004501",
+      "nome_offset": "0xd2fa8"
+    },
+    {
+      "id": 3001140041,
+      "nome": "Vanguarda Campo",
+      "instrucao_va": "0x140004520",
+      "nome_offset": "0xd2fb8"
+    },
+    {
+      "id": 3001140311,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x14000453f",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3000000140,
+      "nome": "VOLT",
+      "instrucao_va": "0x14000455e",
+      "nome_offset": "0xd2f20"
+    },
+    {
+      "id": 3001140012,
+      "nome": "GARRA DA MORTE",
+      "instrucao_va": "0x14000457d",
+      "nome_offset": "0xd2fc8"
+    },
+    {
+      "id": 3001140013,
+      "nome": "GARRA DA MORTE",
+      "instrucao_va": "0x14000459c",
+      "nome_offset": "0xd2fc8"
+    },
+    {
+      "id": 3100000330,
+      "nome": "Chapéu de Cowboy VOLT",
+      "instrucao_va": "0x1400045bb",
+      "nome_offset": "0xd2fd8"
+    },
+    {
+      "id": 115,
+      "nome": "EMMA",
+      "instrucao_va": "0x140004600",
+      "nome_offset": "0xd2ff0"
+    },
+    {
+      "id": 3000010060,
+      "nome": "Nyan",
+      "instrucao_va": "0x140004623",
+      "nome_offset": "0xd2ff8"
+    },
+    {
+      "id": 3000010070,
+      "nome": "Ébano",
+      "instrucao_va": "0x140004642",
+      "nome_offset": "0xd3000"
+    },
+    {
+      "id": 3001150001,
+      "nome": "Escarlate",
+      "instrucao_va": "0x140004661",
+      "nome_offset": "0xd2628"
+    },
+    {
+      "id": 3001150002,
+      "nome": "Leopardo",
+      "instrucao_va": "0x140004680",
+      "nome_offset": "0xd3008"
+    },
+    {
+      "id": 3001150003,
+      "nome": "Hexa",
+      "instrucao_va": "0x14000469f",
+      "nome_offset": "0xd3014"
+    },
+    {
+      "id": 3001150004,
+      "nome": "8-Bit",
+      "instrucao_va": "0x1400046be",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001150005,
+      "nome": "Nevasca",
+      "instrucao_va": "0x1400046dd",
+      "nome_offset": "0xd3020"
+    },
+    {
+      "id": 3001150006,
+      "nome": "Fantasma",
+      "instrucao_va": "0x1400046fc",
+      "nome_offset": "0xd3028"
+    },
+    {
+      "id": 3001150007,
+      "nome": "Executor Amarelo",
+      "instrucao_va": "0x14000471b",
+      "nome_offset": "0xd3038"
+    },
+    {
+      "id": 3001150008,
+      "nome": "Platina",
+      "instrucao_va": "0x14000473a",
+      "nome_offset": "0xd28e0"
+    },
+    {
+      "id": 3001150009,
+      "nome": "Florescer Energético",
+      "instrucao_va": "0x140004759",
+      "nome_offset": "0xd3050"
+    },
+    {
+      "id": 3001150010,
+      "nome": "Pijama Urso",
+      "instrucao_va": "0x140004778",
+      "nome_offset": "0xd3068"
+    },
+    {
+      "id": 3001150011,
+      "nome": "Elite",
+      "instrucao_va": "0x140004797",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001150015,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x1400047b6",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001150017,
+      "nome": "Bandido",
+      "instrucao_va": "0x1400047d5",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 3001150019,
+      "nome": "Pulso",
+      "instrucao_va": "0x1400047f4",
+      "nome_offset": "0xd2500"
+    },
+    {
+      "id": 3001150020,
+      "nome": "Maldição Carmesim",
+      "instrucao_va": "0x140004813",
+      "nome_offset": "0xd3078"
+    },
+    {
+      "id": 3001150032,
+      "nome": "Elizabeth",
+      "instrucao_va": "0x140004832",
+      "nome_offset": "0xd3090"
+    },
+    {
+      "id": 3001150033,
+      "nome": "Real",
+      "instrucao_va": "0x140004851",
+      "nome_offset": "0xd309c"
+    },
+    {
+      "id": 3001150035,
+      "nome": "Cara Tímida",
+      "instrucao_va": "0x140004870",
+      "nome_offset": "0xd30a8"
+    },
+    {
+      "id": 3001150039,
+      "nome": "Nave Estelar",
+      "instrucao_va": "0x14000488f",
+      "nome_offset": "0xd30b8"
+    },
+    {
+      "id": 3001150041,
+      "nome": "Luxie",
+      "instrucao_va": "0x1400048ae",
+      "nome_offset": "0xd30c8"
+    },
+    {
+      "id": 3001150053,
+      "nome": "Estima Campo",
+      "instrucao_va": "0x1400048cd",
+      "nome_offset": "0xd30d0"
+    },
+    {
+      "id": 3001150054,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x1400048ec",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3000000150,
+      "nome": "EMMA",
+      "instrucao_va": "0x14000490b",
+      "nome_offset": "0xd2ff0"
+    },
+    {
+      "id": 3001150036,
+      "nome": "Real",
+      "instrucao_va": "0x14000492a",
+      "nome_offset": "0xd309c"
+    },
+    {
+      "id": 3001150038,
+      "nome": "Real",
+      "instrucao_va": "0x140004949",
+      "nome_offset": "0xd309c"
+    },
+    {
+      "id": 3001150042,
+      "nome": "Luxie",
+      "instrucao_va": "0x140004968",
+      "nome_offset": "0xd30c8"
+    },
+    {
+      "id": 3001150043,
+      "nome": "Luxie",
+      "instrucao_va": "0x140004987",
+      "nome_offset": "0xd30c8"
+    },
+    {
+      "id": 3100000340,
+      "nome": "Chapéu de Cowboy",
+      "instrucao_va": "0x1400049a6",
+      "nome_offset": "0xd30e0"
+    },
+    {
+      "id": 3110000226,
+      "nome": "Visual do Dia dos Mortos",
+      "instrucao_va": "0x1400049c5",
+      "nome_offset": "0xd2c00"
+    },
+    {
+      "id": 116,
+      "nome": "KAINDA",
+      "instrucao_va": "0x140004a0a",
+      "nome_offset": "0xd30f4"
+    },
+    {
+      "id": 3001160001,
+      "nome": "Selva",
+      "instrucao_va": "0x140004a2d",
+      "nome_offset": "0xd30fc"
+    },
+    {
+      "id": 3001160002,
+      "nome": "Âmbar",
+      "instrucao_va": "0x140004a4c",
+      "nome_offset": "0xd3104"
+    },
+    {
+      "id": 3001160003,
+      "nome": "8-Bit",
+      "instrucao_va": "0x140004a6b",
+      "nome_offset": "0xd2428"
+    },
+    {
+      "id": 3001160004,
+      "nome": "MISS ÁRTICO",
+      "instrucao_va": "0x140004a8a",
+      "nome_offset": "0xd3110"
+    },
+    {
+      "id": 3001160005,
+      "nome": "Elite",
+      "instrucao_va": "0x140004aa9",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001160007,
+      "nome": "Arranjo Amarelo",
+      "instrucao_va": "0x140004ac8",
+      "nome_offset": "0xd3120"
+    },
+    {
+      "id": 3001160008,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140004ae7",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001160011,
+      "nome": "Corredor Apex",
+      "instrucao_va": "0x140004b06",
+      "nome_offset": "0xd3130"
+    },
+    {
+      "id": 3001160012,
+      "nome": "Borda Néon",
+      "instrucao_va": "0x140004b25",
+      "nome_offset": "0xd3140"
+    },
+    {
+      "id": 3001160151,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140004b44",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3000000160,
+      "nome": "KAINDA",
+      "instrucao_va": "0x140004b63",
+      "nome_offset": "0xd30f4"
+    },
+    {
+      "id": 3100000350,
+      "nome": "Chapéu de Cowboy KAINDA",
+      "instrucao_va": "0x140004b82",
+      "nome_offset": "0xd3150"
+    },
+    {
+      "id": 3110000160,
+      "nome": "Bandido",
+      "instrucao_va": "0x140004ba1",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 3110000228,
+      "nome": "Visual do Dia dos Mortos",
+      "instrucao_va": "0x140004bc0",
+      "nome_offset": "0xd2c00"
+    },
+    {
+      "id": 117,
+      "nome": "KATYA",
+      "instrucao_va": "0x140004c05",
+      "nome_offset": "0xd316c"
+    },
+    {
+      "id": 3001170001,
+      "nome": "Asuka",
+      "instrucao_va": "0x140004c28",
+      "nome_offset": "0xd3174"
+    },
+    {
+      "id": 3001170002,
+      "nome": "Equipamento Gueixa",
+      "instrucao_va": "0x140004c47",
+      "nome_offset": "0xd3180"
+    },
+    {
+      "id": 3001170003,
+      "nome": "EVA-02",
+      "instrucao_va": "0x140004c66",
+      "nome_offset": "0xd3194"
+    },
+    {
+      "id": 3001170004,
+      "nome": "Elite",
+      "instrucao_va": "0x140004c85",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001170005,
+      "nome": "VEXX",
+      "instrucao_va": "0x140004ca4",
+      "nome_offset": "0xd319c"
+    },
+    {
+      "id": 3001170006,
+      "nome": "Coração Carmesim",
+      "instrucao_va": "0x140004cc3",
+      "nome_offset": "0xd2b58"
+    },
+    {
+      "id": 3001170009,
+      "nome": "Grafflux",
+      "instrucao_va": "0x140004ce2",
+      "nome_offset": "0xd31a8"
+    },
+    {
+      "id": 3001170012,
+      "nome": "Fulgor",
+      "instrucao_va": "0x140004d01",
+      "nome_offset": "0xd31b4"
+    },
+    {
+      "id": 3001170017,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140004d20",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3001170013,
+      "nome": "Fulgor",
+      "instrucao_va": "0x140004d3f",
+      "nome_offset": "0xd31b4"
+    },
+    {
+      "id": 3001170014,
+      "nome": "Fulgor",
+      "instrucao_va": "0x140004d5e",
+      "nome_offset": "0xd31b4"
+    },
+    {
+      "id": 3001170016,
+      "nome": "VEXX",
+      "instrucao_va": "0x140004d7d",
+      "nome_offset": "0xd319c"
+    },
+    {
+      "id": 3110000230,
+      "nome": "Visual do Dia dos Mortos",
+      "instrucao_va": "0x140004d9c",
+      "nome_offset": "0xd2c00"
+    },
+    {
+      "id": 119,
+      "nome": "JACK",
+      "instrucao_va": "0x140004de1",
+      "nome_offset": "0xd31bc"
+    },
+    {
+      "id": 3001190001,
+      "nome": "Elite",
+      "instrucao_va": "0x140004e04",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001190002,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140004e23",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001190004,
+      "nome": "Guardião Deserto",
+      "instrucao_va": "0x140004e42",
+      "nome_offset": "0xd31c8"
+    },
+    {
+      "id": 3001190006,
+      "nome": "Rei do Ouro",
+      "instrucao_va": "0x140004e61",
+      "nome_offset": "0xd31e0"
+    },
+    {
+      "id": 3001190008,
+      "nome": "Pirata",
+      "instrucao_va": "0x140004e80",
+      "nome_offset": "0xd2990"
+    },
+    {
+      "id": 3001190009,
+      "nome": "Nave Estelar",
+      "instrucao_va": "0x140004e9f",
+      "nome_offset": "0xd30b8"
+    },
+    {
+      "id": 3001190010,
+      "nome": "Takemichi Hanagaki",
+      "instrucao_va": "0x140004ebe",
+      "nome_offset": "0xd31f0"
+    },
+    {
+      "id": 3001190011,
+      "nome": "Herói Mais Forte",
+      "instrucao_va": "0x140004edd",
+      "nome_offset": "0xd3208"
+    },
+    {
+      "id": 3001190121,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x140004efc",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3000000190,
+      "nome": "JACK",
+      "instrucao_va": "0x140004f1b",
+      "nome_offset": "0xd31bc"
+    },
+    {
+      "id": 3100000360,
+      "nome": "Chapéu de Caubói",
+      "instrucao_va": "0x140004f3a",
+      "nome_offset": "0xd25d8"
+    },
+    {
+      "id": 3110000233,
+      "nome": "Visual do Dia dos Mortos",
+      "instrucao_va": "0x140004f59",
+      "nome_offset": "0xd2c00"
+    },
+    {
+      "id": 122,
+      "nome": "LUCIAN",
+      "instrucao_va": "0x140004f9e",
+      "nome_offset": "0xd321c"
+    },
+    {
+      "id": 3001220001,
+      "nome": "Elite",
+      "instrucao_va": "0x140004fc1",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001220003,
+      "nome": "BIT STRIKE",
+      "instrucao_va": "0x140004fe0",
+      "nome_offset": "0xd24d8"
+    },
+    {
+      "id": 3001220006,
+      "nome": "O Libertado",
+      "instrucao_va": "0x140004fff",
+      "nome_offset": "0xd3228"
+    },
+    {
+      "id": 3001220007,
+      "nome": "Estrela Inverno",
+      "instrucao_va": "0x14000501e",
+      "nome_offset": "0xd3238"
+    },
+    {
+      "id": 3001220008,
+      "nome": "Cristal Escarlate",
+      "instrucao_va": "0x14000503d",
+      "nome_offset": "0xd27b8"
+    },
+    {
+      "id": 3001220010,
+      "nome": "Meliodas",
+      "instrucao_va": "0x14000505c",
+      "nome_offset": "0xd3248"
+    },
+    {
+      "id": 3001220013,
+      "nome": "Keisuke Baji",
+      "instrucao_va": "0x14000507b",
+      "nome_offset": "0xd3258"
+    },
+    {
+      "id": 3001220181,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x14000509a",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3000000220,
+      "nome": "LUCIAN",
+      "instrucao_va": "0x1400050b9",
+      "nome_offset": "0xd321c"
+    },
+    {
+      "id": 3001220012,
+      "nome": "LUCIAN- 占位-梅利奥达斯-无剑版（入场用）",
+      "instrucao_va": "0x1400050d8",
+      "nome_offset": "0xd3268"
+    },
+    {
+      "id": 3110000220,
+      "nome": "Bandido",
+      "instrucao_va": "0x1400050f7",
+      "nome_offset": "0xd24e8"
+    },
+    {
+      "id": 3110000236,
+      "nome": "Visual do Dia dos Mortos",
+      "instrucao_va": "0x140005116",
+      "nome_offset": "0xd2c00"
+    },
+    {
+      "id": 124,
+      "nome": "ALONDRA",
+      "instrucao_va": "0x14000515b",
+      "nome_offset": "0xd32a0"
+    },
+    {
+      "id": 3001260010,
+      "nome": "Elite",
+      "instrucao_va": "0x14000517e",
+      "nome_offset": "0xd24b0"
+    },
+    {
+      "id": 3001240012,
+      "nome": "Arco-Saltadora",
+      "instrucao_va": "0x14000519d",
+      "nome_offset": "0xd32a8"
+    },
+    {
+      "id": 3001260011,
+      "nome": "Borda Néon",
+      "instrucao_va": "0x1400051bc",
+      "nome_offset": "0xd3140"
+    },
+    {
+      "id": 3001240051,
+      "nome": "PITCH STRIKE",
+      "instrucao_va": "0x1400051db",
+      "nome_offset": "0xd2588"
+    },
+    {
+      "id": 3001240014,
+      "nome": "Arco-Saltadora",
+      "instrucao_va": "0x1400051fa",
+      "nome_offset": "0xd32a8"
+    }
+  ]
+}

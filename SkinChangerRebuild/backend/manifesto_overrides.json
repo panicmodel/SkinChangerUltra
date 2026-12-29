@@ -1,0 +1,22 @@
+[
+  {
+    "arquivo": "catalog_dump_runtime.py",
+    "sha256": "addd844dbc54960cd95280dd84e1d82fe6bfa41817968c2c5ba611708d967cc8"
+  },
+  {
+    "arquivo": "catalog_update.py",
+    "sha256": "002aa1f54ecfcc2797d5ecc797a5e33500eb0155d859de6fb9d7cad5c98eb4f6"
+  },
+  {
+    "arquivo": "hero_runtime.py",
+    "sha256": "81ee2824540b75445aeeec5520ad37d5d3e463b8af5c625bdd95ba16a36e4805"
+  },
+  {
+    "arquivo": "skin_runtime.py",
+    "sha256": "dfb1c3acb12c57e4c686e723c585c24a364445e9574293603e5e2b53f78df7e6"
+  },
+  {
+    "arquivo": "imgui_menu/ponte.py",
+    "sha256": "def64a2d744dbac67148acefa7c2b9250335982e7c189ebe8b32e0a65d4e42ae"
+  }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "name": "app/application.bin",
+  "size": 33208832,
+  "sha": "689179e03f442365d6a9e69edfcd94c7e66ef43c5e150437c64e1e8d8b20e81d",
+  "offset": 1723967,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\app\\application.bin"
+ },
+ {
+  "name": "assets/catalog/catalog.bin",
+  "size": 29641730,
+  "sha": "00fe6b4510ae12ed44023db81371bc4201cdf2e414dc7973e99d4163b5337d8a",
+  "offset": 34932799,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\assets\\catalog\\catalog.bin"
+ },
+ {
+  "name": "assets/catalog/photos.bin",
+  "size": 162889463,
+  "sha": "b4995aedb1e69ba33ec578f91137fe1ecd08a750c46228149ac8f53c070e1589",
+  "offset": 64574529,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\assets\\catalog\\photos.bin"
+ },
+ {
+  "name": "concrt140.dll",
+  "size": 374200,
+  "sha": "54716f0738af891f283d213b5c8d11b25896bb8ee3097d301eae718560cf974e",
+  "offset": 227463992,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\concrt140.dll"
+ },
+ {
+  "name": "msvcp140.dll",
+  "size": 643512,
+  "sha": "7c26614e1d733892c2deac7e245ce115504b1d80592dd0a01b08e3e5a55f89ca",
+  "offset": 227838192,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\msvcp140.dll"
+ },
+ {
+  "name": "msvcp140_1.dll",
+  "size": 35768,
+  "sha": "206c931bf90fdad8816de3b5e2ef80b2bcaa9406c89ecc05fe6fddffe251e982",
+  "offset": 228481704,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\msvcp140_1.dll"
+ },
+ {
+  "name": "msvcp140_2.dll",
+  "size": 274872,
+  "sha": "d50d7883f20d1dc6191768d3746f52dd9cac89c346ffaed5be1f110c2f34a838",
+  "offset": 228517472,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\msvcp140_2.dll"
+ },
+ {
+  "name": "msvcp140_atomic_wait.dll",
+  "size": 57792,
+  "sha": "3d0cbfaa1bf3eecf5a3f4491d2960ee803cb994f30292c6adc4a07c498f60e2b",
+  "offset": 228792344,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\msvcp140_atomic_wait.dll"
+ },
+ {
+  "name": "msvcp140_codecvt_ids.dll",
+  "size": 31160,
+  "sha": "8a65c7596ef2e6938731f5a1058e7e40145b6d97967cc649231a076b9a608d78",
+  "offset": 228850136,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\msvcp140_codecvt_ids.dll"
+ },
+ {
+  "name": "shared/dumper/data/SkinNovas.txt",
+  "size": 10408,
+  "sha": "263b931794d51dcb3f17e3686d5fa47c1b3d5975d019af136a4767408ab81bf6",
+  "offset": 228881296,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\SkinNovas.txt"
+ },
+ {
+  "name": "shared/dumper/data/SkinsArmaFaca.txt",
+  "size": 172673,
+  "sha": "16965e0dd639ba9402d32700915422f0752c29fbe926c8bbaaa80ebfe62eb04e",
+  "offset": 228891704,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\SkinsArmaFaca.txt"
+ },
+ {
+  "name": "shared/dumper/data/personagens_lista.txt",
+  "size": 14859,
+  "sha": "b7ae17bbfe4f3d4faeba37de9f7bbd5ab7391e5320eafdb469e3c810f6b8d137",
+  "offset": 229064377,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\personagens_lista.txt"
+ },
+ {
+  "name": "shared/dumper/data/skindump_variantes.txt",
+  "size": 172673,
+  "sha": "16965e0dd639ba9402d32700915422f0752c29fbe926c8bbaaa80ebfe62eb04e",
+  "offset": 229079236,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\skindump_variantes.txt"
+ },
+ {
+  "name": "shared/dumper/data/skins_armas_novas.csv",
+  "size": 15813,
+  "sha": "085b2a0dfccbe3343891a2a215782e7efee9dc9b6e7dc7e8acd9d99905aa0e50",
+  "offset": 229251909,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\skins_armas_novas.csv"
+ },
+ {
+  "name": "shared/dumper/data/skins_buracos.csv",
+  "size": 883,
+  "sha": "b9e5ca0770d90f1c2b32b2145e2fdcd13295c12b03888382b74e7cb8eff52fc3",
+  "offset": 229267722,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\skins_buracos.csv"
+ },
+ {
+  "name": "shared/dumper/data/skins_catalogo.csv",
+  "size": 1076702,
+  "sha": "e7a8ec1a3967fca82eb5e9d686cdb80a54c5ad8f2541c9c7cebf0736eda7ecec",
+  "offset": 229268605,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\skins_catalogo.csv"
+ },
+ {
+  "name": "shared/dumper/data/skins_dump.txt",
+  "size": 2419910,
+  "sha": "fcd81e6b06c0c3b71f3d00aee3b3d0fdd755dc15c54f60ea2d7d685c04735388",
+  "offset": 230345307,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\skins_dump.txt"
+ },
+ {
+  "name": "shared/dumper/data/skins_lista.csv",
+  "size": 137715,
+  "sha": "d2b440e46ab3428320775278f626929fa89eb9a0777b7c706a5f655fe8eaea50",
+  "offset": 232765217,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\skins_lista.csv"
+ },
+ {
+  "name": "shared/dumper/data/skins_resumo.txt",
+  "size": 3824799,
+  "sha": "3c4c4a5d515e2c209585d7ac2f8145f7c175d3dda42b30a02ad39d136b9fdc40",
+  "offset": 232902932,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\data\\skins_resumo.txt"
+ },
+ {
+  "name": "shared/dumper/tools/arrumar_pasta.py",
+  "size": 3267,
+  "sha": "d4bcdf7fdc5f9e57bcb59291e5df5387ac9b3ac21bce9ebfe78297e7611068cc",
+  "offset": 236727731,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\tools\\arrumar_pasta.py"
+ },
+ {
+  "name": "shared/dumper/tools/baixar_icones_cdn.py",
+  "size": 2480,
+  "sha": "c87858f4d12addb9c823194ffe510056af24a7e7f7fc74895f85717c786c332a",
+  "offset": 236730998,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\tools\\baixar_icones_cdn.py"
+ },
+ {
+  "name": "shared/dumper/tools/coleta_pos.py",
+  "size": 16423,
+  "sha": "5a05efa3ac023b728dcec8d12ed5fcf1abd3e462ba66cca4593af2b9ba08dbc9",
+  "offset": 236733478,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\tools\\coleta_pos.py"
+ },
+ {
+  "name": "shared/dumper/tools/decode_icons.py",
+  "size": 3088,
+  "sha": "f8b28c5ce0882e2ac8e8cfc5817738b464ac240c2bde21e1586acfa22dde22e7",
+  "offset": 236749901,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\tools\\decode_icons.py"
+ },
+ {
+  "name": "shared/dumper/tools/requirements.txt",
+  "size": 11,
+  "sha": "4a3df49bc93751cdf300aaaa51e05dfcfb4018e7cdd6acad8de75675c4c2a9a1",
+  "offset": 236752989,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\tools\\requirements.txt"
+ },
+ {
+  "name": "shared/dumper/tools/safe_tools.py",
+  "size": 12556,
+  "sha": "3d3126da5ec4defeae6b4f355f4bf9e6a50f08f2a84310176ed60ee86069ca15",
+  "offset": 236753000,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\shared\\dumper\\tools\\safe_tools.py"
+ },
+ {
+  "name": "skins_catalogo.csv",
+  "size": 1076702,
+  "sha": "e7a8ec1a3967fca82eb5e9d686cdb80a54c5ad8f2541c9c7cebf0736eda7ecec",
+  "offset": 236765556,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\skins_catalogo.csv"
+ },
+ {
+  "name": "vccorlib140.dll",
+  "size": 350648,
+  "sha": "09f93d5ff96ae09767f3e1af3cdd43a5a58f2598654fc63089429bb6f9f4737f",
+  "offset": 237842258,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\vccorlib140.dll"
+ },
+ {
+  "name": "vcruntime140.dll",
+  "size": 178616,
+  "sha": "d1f4225df2cd877dbf130d5668a021dce3f94118455ff5ec952061c30afc9ce7",
+  "offset": 238192906,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\vcruntime140.dll"
+ },
+ {
+  "name": "vcruntime140_1.dll",
+  "size": 50112,
+  "sha": "a7146c08f89fe5b04541ab507cdb59ff7b44534d4ba3c668a426c6450a03434e",
+  "offset": 238371522,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\vcruntime140_1.dll"
+ },
+ {
+  "name": "vcruntime140_threads.dll",
+  "size": 38840,
+  "sha": "40f39e8cee5f5a531b4010e18b807e8fe265b908dc58f959ecb7ebc6ea6cb11a",
+  "offset": 238421634,
+  "sha_ok": true,
+  "path": "C:\\Users\\azr\\Downloads\\SkinChangerSource\\_unpacked\\vcruntime140_threads.dll"
+ }
+]

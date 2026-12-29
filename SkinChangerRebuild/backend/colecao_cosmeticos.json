@@ -1,0 +1,306 @@
+[
+  {
+    "id": 6600000001,
+    "category": "kits_medicos",
+    "name": "Bandage",
+    "group": "Bandage",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6600000007,
+    "category": "kits_medicos",
+    "name": "Bandage - Crystal Moth",
+    "group": "Bandage",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6600000005,
+    "category": "kits_medicos",
+    "name": "Bandage - Leech",
+    "group": "Bandage",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6600000003,
+    "category": "kits_medicos",
+    "name": "Bandage - Orange Healing",
+    "group": "Bandage",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6600000000,
+    "category": "kits_medicos",
+    "name": "Bandage - Pixel Fruit",
+    "group": "Bandage",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 66000002001,
+    "category": "kits_medicos",
+    "name": "Inhaler",
+    "group": "Inhaler",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 66000002000,
+    "category": "kits_medicos",
+    "name": "Inhaler - Pixel Potion",
+    "group": "Inhaler",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 66000001001,
+    "category": "kits_medicos",
+    "name": "Medic Pack",
+    "group": "Medic Pack",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 66000001000,
+    "category": "kits_medicos",
+    "name": "Medic Pack - Pixel Drumstick",
+    "group": "Medic Pack",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000041,
+    "category": "ceus",
+    "name": "Aurelian Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000081,
+    "category": "ceus",
+    "name": "Bloodlock Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000011,
+    "category": "ceus",
+    "name": "Bone Stellar - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000120,
+    "category": "ceus",
+    "name": "Dark Matter - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000060,
+    "category": "ceus",
+    "name": "Destroyer - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000021,
+    "category": "ceus",
+    "name": "Eternal Oracle Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000061,
+    "category": "ceus",
+    "name": "Executor - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000048,
+    "category": "ceus",
+    "name": "Forsaken - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000050,
+    "category": "ceus",
+    "name": "Freeze - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000044,
+    "category": "ceus",
+    "name": "Guard - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000042,
+    "category": "ceus",
+    "name": "Hellride: Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000043,
+    "category": "ceus",
+    "name": "Hellride: Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000030,
+    "category": "ceus",
+    "name": "Matrix Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000110,
+    "category": "ceus",
+    "name": "Nine Tails Ablaze - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000070,
+    "category": "ceus",
+    "name": "Penetrator - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000090,
+    "category": "ceus",
+    "name": "Polarity - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000091,
+    "category": "ceus",
+    "name": "Polarity - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000040,
+    "category": "ceus",
+    "name": "Reaper Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000051,
+    "category": "ceus",
+    "name": "Reign - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000049,
+    "category": "ceus",
+    "name": "Revenant - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000046,
+    "category": "ceus",
+    "name": "Riptide - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000047,
+    "category": "ceus",
+    "name": "Roar - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000071,
+    "category": "ceus",
+    "name": "Rosso Corsa - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000100,
+    "category": "ceus",
+    "name": "Shuriken - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000010,
+    "category": "ceus",
+    "name": "Stellar - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000020,
+    "category": "ceus",
+    "name": "Tiadraco Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000045,
+    "category": "ceus",
+    "name": "Traitor - Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000031,
+    "category": "ceus",
+    "name": "Verdicube Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  },
+  {
+    "id": 6160000080,
+    "category": "ceus",
+    "name": "Warlock Holographic Dome",
+    "group": "Céu",
+    "target": "",
+    "unavailable_reason": ""
+  }
+]

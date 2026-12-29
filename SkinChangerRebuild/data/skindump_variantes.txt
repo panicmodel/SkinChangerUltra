@@ -1,0 +1,3599 @@
+# Derived from supplied skins_catalogo.csv; gun=0 means parent metadata unavailable.
+[SKINS]
+ID=11199001 | gun=0 | name=M4A1 - Lava
+ID=11199001 | gun=0 | name=M4A1 - Lava
+ID=11199001 | gun=0 | name=M4A1 - Lava
+ID=11199003 | gun=0 | name=M4A1 - Radioactive
+ID=11199003 | gun=0 | name=M4A1 - Radioactive
+ID=11199003 | gun=0 | name=M4A1 - Radioactive
+ID=11199003 | gun=0 | name=M4A1 - Radioactive
+ID=11199003 | gun=0 | name=M4A1 - Radioactive
+ID=11199004 | gun=0 | name=M4A1 - Supersonic
+ID=11199004 | gun=0 | name=M4A1 - Supersonic
+ID=11199004 | gun=0 | name=M4A1 - Supersonic
+ID=11199004 | gun=0 | name=M4A1 - Supersonic
+ID=11199004 | gun=0 | name=M4A1 - Supersonic
+ID=11199006 | gun=0 | name=M4A1 - Turbocharge
+ID=11199006 | gun=0 | name=M4A1 - Turbocharge
+ID=11199006 | gun=0 | name=M4A1 - Turbocharge
+ID=11199006 | gun=0 | name=M4A1 - Turbocharge
+ID=11199006 | gun=0 | name=M4A1 - Turbocharge
+ID=11199007 | gun=0 | name=M4A1 - Ruins
+ID=11199007 | gun=0 | name=M4A1 - Ruins
+ID=11199007 | gun=0 | name=M4A1 - Ruins
+ID=11199008 | gun=0 | name=M4A1 - Pendulum of Fate
+ID=11199008 | gun=0 | name=M4A1 - Pendulum of Fate
+ID=11199008 | gun=0 | name=M4A1 - Pendulum of Fate
+ID=11199009 | gun=0 | name=M4A1 - Dreamy Ocean
+ID=11199010 | gun=0 | name=M4A1 - Glory
+ID=111990110 | gun=0 | name=M4A1 - Tiadraco
+ID=111990110 | gun=0 | name=M4A1 - Tiadraco
+ID=111990111 | gun=0 | name=M4A1 - Tiadraco
+ID=111990112 | gun=0 | name=M4A1 - Tiadraco
+ID=11199011 | gun=0 | name=M4A1 - Tiadraco
+ID=11199011 | gun=0 | name=M4A1 - Tiadraco
+ID=11199011 | gun=0 | name=M4A1 - Tiadraco
+ID=11199012 | gun=0 | name=M4A1 - 龙与地下城（占位） - 雷
+ID=11199013 | gun=0 | name=M4A1 - 龙与地下城（占位） - 光
+ID=11199014 | gun=0 | name=M4A1 - 龙与地下城（占位） - 冰
+ID=11199015 | gun=0 | name=M4A1 - 龙与地下城（占位） - 土
+ID=11199016 | gun=0 | name=M4A1 - 龙与地下城（占位） - 黄金
+ID=11199017 | gun=0 | name=M4A1 - 龙与地下城（占位） - 黑曜
+ID=11199018 | gun=0 | name=M4A1 - 龙与地下城（占位） - 绿铜
+ID=11199019 | gun=0 | name=M4A1 - 龙与地下城（占位） - 白银
+ID=111990200 | gun=0 | name=M4A1 - Eternal Oracle
+ID=111990200 | gun=0 | name=M4A1 - Eternal Oracle
+ID=111990201 | gun=0 | name=M4A1 - Eternal Oracle
+ID=111990202 | gun=0 | name=M4A1 - Eternal Oracle
+ID=11199020 | gun=0 | name=M4A1 - Eternal Oracle
+ID=11199020 | gun=0 | name=M4A1 - Eternal Oracle
+ID=11199020 | gun=0 | name=M4A1 - Eternal Oracle
+ID=11199021 | gun=0 | name=M4A1 - Ironsurgency
+ID=11199021 | gun=0 | name=M4A1 - Ironsurgency
+ID=11199021 | gun=0 | name=M4A1 - Ironsurgency
+ID=11199021 | gun=0 | name=M4A1 - Ironsurgency
+ID=11199021 | gun=0 | name=M4A1 - Ironsurgency
+ID=11199022 | gun=0 | name=M4A1 - Extinction
+ID=11199022 | gun=0 | name=M4A1 - Extinction
+ID=11199022 | gun=0 | name=M4A1 - Extinction
+ID=11199023 | gun=0 | name=M4A1 - Endbringer
+ID=11199023 | gun=0 | name=M4A1 - Endbringer
+ID=11199023 | gun=0 | name=M4A1 - Endbringer
+ID=11199024 | gun=0 | name=M4A1 - Dreadbind
+ID=11199024 | gun=0 | name=M4A1 - Dreadbind
+ID=11199024 | gun=0 | name=M4A1 - Dreadbind
+ID=11199024 | gun=0 | name=M4A1 - Dreadbind
+ID=11199024 | gun=0 | name=M4A1 - Dreadbind
+ID=11199025 | gun=0 | name=M4A1 - Sea Wraith
+ID=11199025 | gun=0 | name=M4A1 - Sea Wraith
+ID=11199025 | gun=0 | name=M4A1 - Sea Wraith
+ID=11199025 | gun=0 | name=M4A1 - Sea Wraith
+ID=11199025 | gun=0 | name=M4A1 - Sea Wraith
+ID=11199026 | gun=0 | name=M4A1 - Demon
+ID=11199026 | gun=0 | name=M4A1 - Demon
+ID=111990260 | gun=0 | name=M4A1 - Demon
+ID=111990261 | gun=0 | name=M4A1 - Demon
+ID=111990262 | gun=0 | name=M4A1 - Demon
+ID=11199027 | gun=0 | name=M4A1 - Royal
+ID=11199027 | gun=0 | name=M4A1 - Royal
+ID=111990270 | gun=0 | name=M4A1 - Royal
+ID=111990271 | gun=0 | name=M4A1 - Royal
+ID=111990272 | gun=0 | name=M4A1 - Royal
+ID=111990272 | gun=0 | name=M4A1 - Royal
+ID=11199029 | gun=0 | name=M4A1 - Garou
+ID=11199029 | gun=0 | name=M4A1 - Garou
+ID=111990290 | gun=0 | name=M4A1 - Garou
+ID=111990291 | gun=0 | name=M4A1 - Garou
+ID=11199032 | gun=0 | name=M4A1 - Battle of Faith
+ID=11199032 | gun=0 | name=M4A1 - Battle of Faith
+ID=111990320 | gun=0 | name=M4A1 - Battle of Faith
+ID=111990321 | gun=0 | name=M4A1 - Battle of Faith
+ID=111990322 | gun=0 | name=M4A1 - Battle of Faith
+ID=21199001 | gun=0 | name=MP5 - Tide
+ID=21199001 | gun=0 | name=MP5 - Tide
+ID=21199001 | gun=0 | name=MP5 - Tide
+ID=21199002 | gun=0 | name=MP5 - Sleek
+ID=21199002 | gun=0 | name=MP5 - Sleek
+ID=21199002 | gun=0 | name=MP5 - Sleek
+ID=21199003 | gun=0 | name=MP5 - Lionheart
+ID=21199004 | gun=0 | name=MP5 - Mythical Beast
+ID=21199004 | gun=0 | name=MP5 - Mythical Beast
+ID=21199004 | gun=0 | name=MP5 - Mythical Beast
+ID=21100009 | gun=0 | name=MP5 - Bloodrift
+ID=21100009 | gun=0 | name=MP5 - Bloodrift
+ID=21100012 | gun=0 | name=MP5 - Bloodrift
+ID=21100010 | gun=0 | name=MP5 - Bloodrift
+ID=21199005 | gun=0 | name=MP5 - Bloodrift
+ID=21199005 | gun=0 | name=MP5 - Bloodrift
+ID=21199006 | gun=0 | name=MP5 - Glory
+ID=21199007 | gun=0 | name=MP5 - Blood Vengeance
+ID=21199007 | gun=0 | name=MP5 - Blood Vengeance
+ID=21199007 | gun=0 | name=MP5 - Blood Vengeance
+ID=21199008 | gun=0 | name=MP5 - Pendulum of Fate
+ID=21199008 | gun=0 | name=MP5 - Pendulum of Fate
+ID=21199008 | gun=0 | name=MP5 - Pendulum of Fate
+ID=21199009 | gun=0 | name=MP5 - Empyrean
+ID=211990091 | gun=0 | name=MP5 - Empyrean
+ID=211990092 | gun=0 | name=MP5 - Empyrean
+ID=211990093 | gun=0 | name=MP5 - Empyrean
+ID=211990094 | gun=0 | name=MP5 - Empyrean
+ID=211990095 | gun=0 | name=MP5 - Empyrean
+ID=21199010 | gun=0 | name=MP5 - Extinction
+ID=21199010 | gun=0 | name=MP5 - Extinction
+ID=21199010 | gun=0 | name=MP5 - Extinction
+ID=21199011 | gun=0 | name=MP5 - Midnight Terror
+ID=21199011 | gun=0 | name=MP5 - Midnight Terror
+ID=21199011 | gun=0 | name=MP5 - Midnight Terror
+ID=21199011 | gun=0 | name=MP5 - Midnight Terror
+ID=21199011 | gun=0 | name=MP5 - Midnight Terror
+ID=21199012 | gun=0 | name=MP5 - Hellhound
+ID=21199012 | gun=0 | name=MP5 - Hellhound
+ID=21199012 | gun=0 | name=MP5 - Hellhound
+ID=21199013 | gun=0 | name=MP5 - EVA-01
+ID=211990132 | gun=0 | name=MP5 - EVA-01
+ID=211990133 | gun=0 | name=MP5 - EVA-01
+ID=211990134 | gun=0 | name=MP5 - EVA-01
+ID=211990135 | gun=0 | name=MP5 - EVA-01
+ID=21199014 | gun=0 | name=MP5 - Blight's Embrace
+ID=21199014 | gun=0 | name=MP5 - Blight's Embrace
+ID=21199014 | gun=0 | name=MP5 - Blight's Embrace
+ID=21199015 | gun=0 | name=MP5 - Dominator
+ID=211990152 | gun=0 | name=MP5 - Dominator
+ID=211990153 | gun=0 | name=MP5 - Dominator
+ID=211990154 | gun=0 | name=MP5 - Dominator
+ID=211990155 | gun=0 | name=MP5 - Dominator
+ID=211990156 | gun=0 | name=MP5 - Dominator
+ID=21199016 | gun=0 | name=MP5 - Fallux
+ID=21199016 | gun=0 | name=MP5 - Fallux
+ID=21199016 | gun=0 | name=MP5 - Fallux
+ID=21199016 | gun=0 | name=MP5 - Fallux
+ID=21199016 | gun=0 | name=MP5 - Fallux
+ID=21199017 | gun=0 | name=MP5 - Hakka no Togame
+ID=21199017 | gun=0 | name=MP5 - Hakka no Togame
+ID=211990170 | gun=0 | name=MP5 - Hakka no Togame
+ID=211990171 | gun=0 | name=MP5 - Hakka no Togame
+ID=211990172 | gun=0 | name=MP5 - Hakka no Togame
+ID=21199018 | gun=0 | name=MP5 - Sunrise
+ID=21199018 | gun=0 | name=MP5 - Sunrise
+ID=21199018 | gun=0 | name=MP5 - Sunrise
+ID=21199019 | gun=0 | name=MP5 - Guard
+ID=211990190 | gun=0 | name=MP5 - Guard
+ID=211990191 | gun=0 | name=MP5 - Guard
+ID=211990192 | gun=0 | name=MP5 - Guard
+ID=211990193 | gun=0 | name=MP5 - Guard
+ID=211990193 | gun=0 | name=MP5 - Guard
+ID=211990193 | gun=0 | name=MP5 - Guard
+ID=21199020 | gun=0 | name=MP5 - Void Delirium
+ID=211990200 | gun=0 | name=MP5 - Void Delirium
+ID=211990201 | gun=0 | name=MP5 - Void Delirium
+ID=211990202 | gun=0 | name=MP5 - Void Delirium
+ID=211990203 | gun=0 | name=MP5 - Void Delirium
+ID=211990203 | gun=0 | name=MP5 - Void Delirium
+ID=211990203 | gun=0 | name=MP5 - Void Delirium
+ID=21199021 | gun=0 | name=MP5 - Ruins
+ID=21199021 | gun=0 | name=MP5 - Ruins
+ID=21199021 | gun=0 | name=MP5 - Ruins
+ID=21199022 | gun=0 | name=MP5 - Saitama Vanguard Edition
+ID=21199022 | gun=0 | name=MP5 - Saitama Vanguard Edition
+ID=211990220 | gun=0 | name=MP5 - Saitama Vanguard Edition
+ID=211990221 | gun=0 | name=MP5 - Saitama Vanguard Edition
+ID=211990222 | gun=0 | name=MP5 - Saitama Vanguard Edition
+ID=21199023 | gun=0 | name=MP5 - Explorer
+ID=21199023 | gun=0 | name=MP5 - Explorer
+ID=21199023 | gun=0 | name=MP5 - Explorer
+ID=21199024 | gun=0 | name=MP5 - Heatwave
+ID=21199024 | gun=0 | name=MP5 - Heatwave
+ID=21199024 | gun=0 | name=MP5 - Heatwave
+ID=21199024 | gun=0 | name=MP5 - Heatwave
+ID=21199024 | gun=0 | name=MP5 - Heatwave
+ID=21199025 | gun=0 | name=MP5 - Vicious Beast
+ID=21199025 | gun=0 | name=MP5 - Vicious Beast
+ID=21199025 | gun=0 | name=MP5 - Vicious Beast
+ID=81199001 | gun=0 | name=Vector - Glacier
+ID=81199001 | gun=0 | name=Vector - Glacier
+ID=81199001 | gun=0 | name=Vector - Glacier
+ID=81199002 | gun=0 | name=Vector - Venom
+ID=81199002 | gun=0 | name=Vector - Venom
+ID=81199002 | gun=0 | name=Vector - Venom
+ID=81199003 | gun=0 | name=Vector - Illusionist
+ID=81199003 | gun=0 | name=Vector - Illusionist
+ID=81199003 | gun=0 | name=Vector - Illusionist
+ID=81199004 | gun=0 | name=Vector - Undercurrent
+ID=81199004 | gun=0 | name=Vector - Undercurrent
+ID=81199004 | gun=0 | name=Vector - Undercurrent
+ID=81199005 | gun=0 | name=Vector - Demonwrath
+ID=81199005 | gun=0 | name=Vector - Demonwrath
+ID=81199005 | gun=0 | name=Vector - Demonwrath
+ID=81199005 | gun=0 | name=Vector - Demonwrath
+ID=81199005 | gun=0 | name=Vector - Demonwrath
+ID=81199008 | gun=0 | name=Vector - Blood Vengeance
+ID=81199008 | gun=0 | name=Vector - Blood Vengeance
+ID=81199008 | gun=0 | name=Vector - Blood Vengeance
+ID=81100017 | gun=0 | name=Vector - Frost Oblivion
+ID=81100017 | gun=0 | name=Vector - Frost Oblivion
+ID=81100017 | gun=0 | name=Vector - Frost Oblivion
+ID=81100017 | gun=0 | name=Vector - Frost Oblivion
+ID=81199009 | gun=0 | name=Vector - Frost Oblivion
+ID=81199009 | gun=0 | name=Vector - Frost Oblivion
+ID=81199010 | gun=0 | name=Vector - Twilight
+ID=81199010 | gun=0 | name=Vector - Twilight
+ID=81199010 | gun=0 | name=Vector - Twilight
+ID=81199011 | gun=0 | name=Vector - Ruins
+ID=81199011 | gun=0 | name=Vector - Ruins
+ID=81199011 | gun=0 | name=Vector - Ruins
+ID=81199012 | gun=0 | name=Vector - Quantum Grid
+ID=81199012 | gun=0 | name=Vector - Quantum Grid
+ID=81199012 | gun=0 | name=Vector - Quantum Grid
+ID=81199013 | gun=0 | name=Vector - Warp Neon
+ID=81199013 | gun=0 | name=Vector - Warp Neon
+ID=81199013 | gun=0 | name=Vector - Warp Neon
+ID=81199013 | gun=0 | name=Vector - Warp Neon
+ID=81199013 | gun=0 | name=Vector - Warp Neon
+ID=81199014 | gun=0 | name=Vector - Sunrise
+ID=81199014 | gun=0 | name=Vector - Sunrise
+ID=81199014 | gun=0 | name=Vector - Sunrise
+ID=81199015 | gun=0 | name=Vector - Crimson Storm
+ID=81199015 | gun=0 | name=Vector - Crimson Storm
+ID=81199015 | gun=0 | name=Vector - Crimson Storm
+ID=81199015 | gun=0 | name=Vector - Crimson Storm
+ID=81199015 | gun=0 | name=Vector - Crimson Storm
+ID=81199016 | gun=0 | name=Vector - Celestial
+ID=81199016 | gun=0 | name=Vector - Celestial
+ID=81199016 | gun=0 | name=Vector - Celestial
+ID=81199017 | gun=0 | name=Vector - Flame Fox
+ID=81199017 | gun=0 | name=Vector - Flame Fox
+ID=81199017 | gun=0 | name=Vector - Flame Fox
+ID=81199017 | gun=0 | name=Vector - Flame Fox
+ID=81199017 | gun=0 | name=Vector - Flame Fox
+ID=81199018 | gun=0 | name=Vector - Abyss
+ID=81199018 | gun=0 | name=Vector - Abyss
+ID=81199018 | gun=0 | name=Vector - Abyss
+ID=81199019 | gun=0 | name=Vector - Hellhound
+ID=81199019 | gun=0 | name=Vector - Hellhound
+ID=81199019 | gun=0 | name=Vector - Hellhound
+ID=81199020 | gun=0 | name=Vector - Polarity
+ID=811990200 | gun=0 | name=Vector - Polarity
+ID=811990201 | gun=0 | name=Vector - Polarity
+ID=811990202 | gun=0 | name=Vector - Polarity
+ID=811990203 | gun=0 | name=Vector - Polarity
+ID=811990203 | gun=0 | name=Vector - Polarity
+ID=811990203 | gun=0 | name=Vector - Polarity
+ID=81199021 | gun=0 | name=Vector - 幽灵船（占位） - 至臻
+ID=811990210 | gun=0 | name=Vector - 幽灵船（占位） - 至臻
+ID=811990211 | gun=0 | name=Vector - 幽灵船（占位） - 至臻
+ID=811990212 | gun=0 | name=Vector - 幽灵船（占位） - 至臻
+ID=811990213 | gun=0 | name=Vector - 幽灵船（占位） - 至臻
+ID=811990213 | gun=0 | name=Vector - 幽灵船（占位） - 至臻
+ID=811990213 | gun=0 | name=Vector - 幽灵船（占位） - 至臻
+ID=81199022 | gun=0 | name=Vector - Pride
+ID=81199022 | gun=0 | name=Vector - Pride
+ID=81199022 | gun=0 | name=Vector - Pride
+ID=61199001 | gun=0 | name=Origin-12 - Haunted
+ID=61199001 | gun=0 | name=Origin-12 - Haunted
+ID=61199001 | gun=0 | name=Origin-12 - Haunted
+ID=61199002 | gun=0 | name=Origin-12 - Prism
+ID=61199002 | gun=0 | name=Origin-12 - Prism
+ID=61199002 | gun=0 | name=Origin-12 - Prism
+ID=61199003 | gun=0 | name=Origin-12 - Celestial
+ID=61199003 | gun=0 | name=Origin-12 - Celestial
+ID=61199003 | gun=0 | name=Origin-12 - Celestial
+ID=61199004 | gun=0 | name=Origin-12 - Blood Vengeance
+ID=61199004 | gun=0 | name=Origin-12 - Blood Vengeance
+ID=61199004 | gun=0 | name=Origin-12 - Blood Vengeance
+ID=61199005 | gun=0 | name=Origin-12 - Glory
+ID=61199006 | gun=0 | name=Origin-12 - Hellhound
+ID=61199006 | gun=0 | name=Origin-12 - Hellhound
+ID=61199006 | gun=0 | name=Origin-12 - Hellhound
+ID=61199007 | gun=0 | name=Origin-12 - Radioactive
+ID=61199007 | gun=0 | name=Origin-12 - Radioactive
+ID=61199007 | gun=0 | name=Origin-12 - Radioactive
+ID=61199009 | gun=0 | name=Origin-12 - Warrior
+ID=61199009 | gun=0 | name=Origin-12 - Warrior
+ID=61199009 | gun=0 | name=Origin-12 - Warrior
+ID=61199009 | gun=0 | name=Origin-12 - Warrior
+ID=61199009 | gun=0 | name=Origin-12 - Warrior
+ID=61199010 | gun=0 | name=Origin-12 - Explorer
+ID=61199010 | gun=0 | name=Origin-12 - Explorer
+ID=61199010 | gun=0 | name=Origin-12 - Explorer
+ID=61199011 | gun=0 | name=Origin-12 - Abyss Tentacle
+ID=61199012 | gun=0 | name=Origin-12 - Playmaker
+ID=61199012 | gun=0 | name=Origin-12 - Playmaker
+ID=61199012 | gun=0 | name=Origin-12 - Playmaker
+ID=61199012 | gun=0 | name=Origin-12 - Playmaker
+ID=61199012 | gun=0 | name=Origin-12 - Playmaker
+ID=61199013 | gun=0 | name=Origin-12 - Hellbound
+ID=61199013 | gun=0 | name=Origin-12 - Hellbound
+ID=61199013 | gun=0 | name=Origin-12 - Hellbound
+ID=61199013 | gun=0 | name=Origin-12 - Hellbound
+ID=61199013 | gun=0 | name=Origin-12 - Hellbound
+ID=41199001 | gun=0 | name=Glock - Tide
+ID=41199001 | gun=0 | name=Glock - Tide
+ID=41199001 | gun=0 | name=Glock - Tide
+ID=41199002 | gun=0 | name=Glock - Neo Mirage
+ID=41199002 | gun=0 | name=Glock - Neo Mirage
+ID=41199002 | gun=0 | name=Glock - Neo Mirage
+ID=41199002 | gun=0 | name=Glock - Neo Mirage
+ID=41199002 | gun=0 | name=Glock - Neo Mirage
+ID=41199003 | gun=0 | name=Glock - Hellhound
+ID=41199003 | gun=0 | name=Glock - Hellhound
+ID=41199003 | gun=0 | name=Glock - Hellhound
+ID=41199004 | gun=0 | name=Glock - Abyss
+ID=41199004 | gun=0 | name=Glock - Abyss
+ID=41199004 | gun=0 | name=Glock - Abyss
+ID=41199005 | gun=0 | name=Glock - Molten Core
+ID=41199005 | gun=0 | name=Glock - Molten Core
+ID=41199005 | gun=0 | name=Glock - Molten Core
+ID=41199005 | gun=0 | name=Glock - Molten Core
+ID=41199005 | gun=0 | name=Glock - Molten Core
+ID=41199006 | gun=0 | name=Glock - Money Shot
+ID=41199006 | gun=0 | name=Glock - Money Shot
+ID=41199006 | gun=0 | name=Glock - Money Shot
+ID=41199006 | gun=0 | name=Glock - Money Shot
+ID=41199006 | gun=0 | name=Glock - Money Shot
+ID=11100001 | gun=0 | name=M4A1 - Sakura
+ID=11100003 | gun=0 | name=M4A1 - Floral
+ID=101100002 | gun=0 | name=AK47 - Geometry
+ID=141100001 | gun=0 | name=KAG-6 - Cordon
+ID=101100003 | gun=0 | name=AK47 - War Tide
+ID=101100001 | gun=0 | name=AK47 - Shark Rush
+ID=231100001 | gun=0 | name=SCAR - Graffiti
+ID=141100002 | gun=0 | name=KAG-6 - Graffiti
+ID=11100004 | gun=0 | name=M4A1 - Hacker
+ID=101100004 | gun=0 | name=AK47 - Hawk Wing
+ID=231100002 | gun=0 | name=SCAR - Leopard
+ID=141100003 | gun=0 | name=KAG-6 - Viper
+ID=11100005 | gun=0 | name=M4A1 - Emerald Shadow
+ID=11100006 | gun=0 | name=M4A1 - Lava
+ID=141100004 | gun=0 | name=KAG-6 - Glacier
+ID=231100003 | gun=0 | name=SCAR - Snowflake
+ID=141100006 | gun=0 | name=KAG-6 - Macabre Delight
+ID=231100004 | gun=0 | name=SCAR - Rock and Roll Spirit
+ID=101100007 | gun=0 | name=AK47 - Misty Horizon
+ID=11100007 | gun=0 | name=M4A1 - Violet Wraith
+ID=101100005 | gun=0 | name=AK47 - Violet Wraith
+ID=141100005 | gun=0 | name=KAG-6 - Violet Wraith
+ID=101100006 | gun=0 | name=AK47 - Hellbound
+ID=101100006 | gun=0 | name=AK47 - Hellbound
+ID=101100006 | gun=0 | name=AK47 - Hellbound
+ID=101100006 | gun=0 | name=AK47 - Hellbound
+ID=101100006 | gun=0 | name=AK47 - Hellbound
+ID=231100005 | gun=0 | name=SCAR - Venom
+ID=231100005 | gun=0 | name=SCAR - Venom
+ID=231100005 | gun=0 | name=SCAR - Venom
+ID=11100008 | gun=0 | name=M4A1 - Tropical Forest
+ID=101100008 | gun=0 | name=AK47 - Holiday Spirit
+ID=11100009 | gun=0 | name=M4A1 - Crimson
+ID=141100007 | gun=0 | name=KAG-6 - Crimson
+ID=231100006 | gun=0 | name=SCAR - Aquarium
+ID=11100010 | gun=0 | name=M4A1 - Moonlit City
+ID=11100011 | gun=0 | name=M4A1 - Year of the Dragon
+ID=11100011 | gun=0 | name=M4A1 - Year of the Dragon
+ID=11100011 | gun=0 | name=M4A1 - Year of the Dragon
+ID=11100011 | gun=0 | name=M4A1 - Year of the Dragon
+ID=11100011 | gun=0 | name=M4A1 - Year of the Dragon
+ID=11100012 | gun=0 | name=M4A1 - Dragon Dance
+ID=231100007 | gun=0 | name=SCAR - Bushido
+ID=101100009 | gun=0 | name=AK47 - Bolt
+ID=141100008 | gun=0 | name=KAG-6 - Dragon Scale
+ID=101100010 | gun=0 | name=AK47 - Midnight Terror
+ID=141100004 | gun=0 | name=KAG-6 - Glacier
+ID=141100004 | gun=0 | name=KAG-6 - Glacier
+ID=271100001 | gun=0 | name=AR97 - Neon
+ID=101100010 | gun=0 | name=AK47 - Midnight Terror
+ID=101100010 | gun=0 | name=AK47 - Midnight Terror
+ID=101100010 | gun=0 | name=AK47 - Midnight Terror
+ID=101100010 | gun=0 | name=AK47 - Midnight Terror
+ID=251100003 | gun=0 | name=VSS - Dreamscape
+ID=271100001 | gun=0 | name=AR97 - Neon
+ID=271100001 | gun=0 | name=AR97 - Neon
+ID=141100011 | gun=0 | name=KAG-6 - Dynamite
+ID=11100014 | gun=0 | name=M4A1 - Viridian Dream
+ID=231100010 | gun=0 | name=SCAR - Force of Nature
+ID=251100004 | gun=0 | name=VSS - Spring Blossoms
+ID=231100010 | gun=0 | name=SCAR - Force of Nature
+ID=231100010 | gun=0 | name=SCAR - Force of Nature
+ID=231100010 | gun=0 | name=SCAR - Force of Nature
+ID=231100010 | gun=0 | name=SCAR - Force of Nature
+ID=11100014 | gun=0 | name=M4A1 - Viridian Dream
+ID=11100014 | gun=0 | name=M4A1 - Viridian Dream
+ID=251100005 | gun=0 | name=VSS - Quantum Hive
+ID=141100010 | gun=0 | name=KAG-6 - Dynamite
+ID=141100010 | gun=0 | name=KAG-6 - Dynamite
+ID=141100010 | gun=0 | name=KAG-6 - Dynamite
+ID=141100009 | gun=0 | name=KAG-6 - Dynamite
+ID=141100009 | gun=0 | name=KAG-6 - Dynamite
+ID=11100016 | gun=0 | name=M4A1 - Apocalypse
+ID=11100016 | gun=0 | name=M4A1 - Apocalypse
+ID=11100016 | gun=0 | name=M4A1 - Apocalypse
+ID=11100016 | gun=0 | name=M4A1 - Apocalypse
+ID=11100016 | gun=0 | name=M4A1 - Apocalypse
+ID=271100002 | gun=0 | name=AR97 - Lava
+ID=251100006 | gun=0 | name=VSS - Futuristic
+ID=251100007 | gun=0 | name=VSS - Black & Gold
+ID=11100017 | gun=0 | name=M4A1 - Blight's Embrace
+ID=11100017 | gun=0 | name=M4A1 - Blight's Embrace
+ID=11100017 | gun=0 | name=M4A1 - Blight's Embrace
+ID=11100021 | gun=0 | name=M4A1 - Blight's Embrace
+ID=11100018 | gun=0 | name=M4A1 - Blight's Embrace
+ID=11100018 | gun=0 | name=M4A1 - Blight's Embrace
+ID=11100019 | gun=0 | name=M4A1 - Venom
+ID=101100011 | gun=0 | name=AK47 - Specterstrike
+ID=101100011 | gun=0 | name=AK47 - Specterstrike
+ID=101100011 | gun=0 | name=AK47 - Specterstrike
+ID=271100004 | gun=0 | name=AR97 - Clouds
+ID=231100011 | gun=0 | name=SCAR - Glory
+ID=251100008 | gun=0 | name=VSS - Blight's Embrace
+ID=101100013 | gun=0 | name=AK47 - Lightning Coil
+ID=101100013 | gun=0 | name=AK47 - Lightning Coil
+ID=101100013 | gun=0 | name=AK47 - Lightning Coil
+ID=251100008 | gun=0 | name=VSS - Blight's Embrace
+ID=251100008 | gun=0 | name=VSS - Blight's Embrace
+ID=231100012 | gun=0 | name=SCAR - Blood Vengeance
+ID=231100012 | gun=0 | name=SCAR - Blood Vengeance
+ID=231100012 | gun=0 | name=SCAR - Blood Vengeance
+ID=11100020 | gun=0 | name=M4A1 - Sacred Embrace
+ID=11100022 | gun=0 | name=M4A1 - Vicious Beast
+ID=11100022 | gun=0 | name=M4A1 - Vicious Beast
+ID=11100022 | gun=0 | name=M4A1 - Vicious Beast
+ID=231100013 | gun=0 | name=SCAR - Quantum Grid
+ID=231100013 | gun=0 | name=SCAR - Quantum Grid
+ID=231100013 | gun=0 | name=SCAR - Quantum Grid
+ID=11100023 | gun=0 | name=M4A1 - Reaper
+ID=11100023 | gun=0 | name=M4A1 - Reaper
+ID=11100023 | gun=0 | name=M4A1 - Reaper
+ID=251100009 | gun=0 | name=VSS - Lava
+ID=251100009 | gun=0 | name=VSS - Lava
+ID=251100009 | gun=0 | name=VSS - Lava
+ID=231100014 | gun=0 | name=SCAR - Dominator
+ID=231100014 | gun=0 | name=SCAR - Dominator
+ID=231100021 | gun=0 | name=SCAR - Dominator
+ID=231100015 | gun=0 | name=SCAR - Dominator
+ID=231100016 | gun=0 | name=SCAR - Dominator
+ID=231100016 | gun=0 | name=SCAR - Dominator
+ID=11100024 | gun=0 | name=M4A1 - Glacier
+ID=11100024 | gun=0 | name=M4A1 - Glacier
+ID=11100024 | gun=0 | name=M4A1 - Glacier
+ID=11100020 | gun=0 | name=M4A1 - Sacred Embrace
+ID=101100014 | gun=0 | name=AK47 - Hellhound
+ID=101100014 | gun=0 | name=AK47 - Hellhound
+ID=101100014 | gun=0 | name=AK47 - Hellhound
+ID=251100010 | gun=0 | name=VSS - Undercurrent
+ID=251100010 | gun=0 | name=VSS - Undercurrent
+ID=251100010 | gun=0 | name=VSS - Undercurrent
+ID=251100011 | gun=0 | name=VSS - Glacier
+ID=251100011 | gun=0 | name=VSS - Glacier
+ID=251100011 | gun=0 | name=VSS - Glacier
+ID=101100015 | gun=0 | name=AK47 - Lava
+ID=101100015 | gun=0 | name=AK47 - Lava
+ID=101100015 | gun=0 | name=AK47 - Lava
+ID=271100006 | gun=0 | name=AR97 - Venom
+ID=271100006 | gun=0 | name=AR97 - Venom
+ID=271100006 | gun=0 | name=AR97 - Venom
+ID=231100018 | gun=0 | name=SCAR - Frostbite
+ID=231100018 | gun=0 | name=SCAR - Frostbite
+ID=231100018 | gun=0 | name=SCAR - Frostbite
+ID=251100013 | gun=0 | name=VSS - Singularity
+ID=251100013 | gun=0 | name=VSS - Singularity
+ID=251100013 | gun=0 | name=VSS - Singularity
+ID=251100012 | gun=0 | name=VSS - Explorer
+ID=251100012 | gun=0 | name=VSS - Explorer
+ID=251100012 | gun=0 | name=VSS - Explorer
+ID=141100013 | gun=0 | name=KAG-6 - Explorer
+ID=141100013 | gun=0 | name=KAG-6 - Explorer
+ID=141100013 | gun=0 | name=KAG-6 - Explorer
+ID=11100020 | gun=0 | name=M4A1 - Sacred Embrace
+ID=101100016 | gun=0 | name=AK47 - Void
+ID=101100016 | gun=0 | name=AK47 - Void
+ID=101100016 | gun=0 | name=AK47 - Void
+ID=101100016 | gun=0 | name=AK47 - Void
+ID=101100016 | gun=0 | name=AK47 - Void
+ID=291100002 | gun=0 | name=AUG - Lapis Lazuli
+ID=291100002 | gun=0 | name=AUG - Lapis Lazuli
+ID=291100002 | gun=0 | name=AUG - Lapis Lazuli
+ID=101100017 | gun=0 | name=AK47 - Venom
+ID=101100017 | gun=0 | name=AK47 - Venom
+ID=101100017 | gun=0 | name=AK47 - Venom
+ID=251100014 | gun=0 | name=VSS - Venom
+ID=251100014 | gun=0 | name=VSS - Venom
+ID=251100014 | gun=0 | name=VSS - Venom
+ID=291100003 | gun=0 | name=AUG - Beast
+ID=231100019 | gun=0 | name=SCAR - Molten Core
+ID=231100019 | gun=0 | name=SCAR - Molten Core
+ID=231100019 | gun=0 | name=SCAR - Molten Core
+ID=231100019 | gun=0 | name=SCAR - Molten Core
+ID=231100019 | gun=0 | name=SCAR - Molten Core
+ID=101100018 | gun=0 | name=AK47 - Pendulum of Fate
+ID=101100018 | gun=0 | name=AK47 - Pendulum of Fate
+ID=101100018 | gun=0 | name=AK47 - Pendulum of Fate
+ID=231100020 | gun=0 | name=SCAR - Lava
+ID=231100020 | gun=0 | name=SCAR - Lava
+ID=231100020 | gun=0 | name=SCAR - Lava
+ID=251100015 | gun=0 | name=VSS - Iron Blood
+ID=251100015 | gun=0 | name=VSS - Iron Blood
+ID=251100015 | gun=0 | name=VSS - Iron Blood
+ID=251100015 | gun=0 | name=VSS - Iron Blood
+ID=251100015 | gun=0 | name=VSS - Iron Blood
+ID=11100020 | gun=0 | name=M4A1 - Sacred Embrace
+ID=101100019 | gun=0 | name=AK47 - Phoenix
+ID=101100019 | gun=0 | name=AK47 - Phoenix
+ID=101100019 | gun=0 | name=AK47 - Phoenix
+ID=101100019 | gun=0 | name=AK47 - Phoenix
+ID=101100019 | gun=0 | name=AK47 - Phoenix
+ID=291100004 | gun=0 | name=AUG - Gunslinger of Terror
+ID=291100004 | gun=0 | name=AUG - Gunslinger of Terror
+ID=291100004 | gun=0 | name=AUG - Gunslinger of Terror
+ID=311100001 | gun=0 | name=MCX - Hellhound
+ID=311100001 | gun=0 | name=MCX - Hellhound
+ID=311100001 | gun=0 | name=MCX - Hellhound
+ID=101100020 | gun=0 | name=AK47 - Glacier
+ID=101100020 | gun=0 | name=AK47 - Glacier
+ID=101100020 | gun=0 | name=AK47 - Glacier
+ID=271100007 | gun=0 | name=AR97 - Undercurrent
+ID=271100007 | gun=0 | name=AR97 - Undercurrent
+ID=271100007 | gun=0 | name=AR97 - Undercurrent
+ID=11100025 | gun=0 | name=M4A1 - Twilight
+ID=11100025 | gun=0 | name=M4A1 - Twilight
+ID=11100025 | gun=0 | name=M4A1 - Twilight
+ID=11100026 | gun=0 | name=M4A1 - Blood Vengeance
+ID=11100026 | gun=0 | name=M4A1 - Blood Vengeance
+ID=11100026 | gun=0 | name=M4A1 - Blood Vengeance
+ID=291100005 | gun=0 | name=AUG - REQUIEM
+ID=291100005 | gun=0 | name=AUG - REQUIEM
+ID=291100011 | gun=0 | name=AUG - REQUIEM
+ID=291100009 | gun=0 | name=AUG - REQUIEM
+ID=291100006 | gun=0 | name=AUG - REQUIEM
+ID=291100006 | gun=0 | name=AUG - REQUIEM
+ID=251100016 | gun=0 | name=VSS - Ghost Blade
+ID=251100016 | gun=0 | name=VSS - Ghost Blade
+ID=251100016 | gun=0 | name=VSS - Ghost Blade
+ID=251100016 | gun=0 | name=VSS - Ghost Blade
+ID=251100016 | gun=0 | name=VSS - Ghost Blade
+ID=11100020 | gun=0 | name=M4A1 - Sacred Embrace
+ID=101100026 | gun=0 | name=AK47 - Chiaroscuro - Light
+ID=101100026 | gun=0 | name=AK47 - Chiaroscuro - Light
+ID=101100025 | gun=0 | name=AK47 - Chiaroscuro - Light
+ID=101100024 | gun=0 | name=AK47 - Chiaroscuro - Light
+ID=101100021 | gun=0 | name=AK47 - Chiaroscuro - Light
+ID=101100021 | gun=0 | name=AK47 - Chiaroscuro - Light
+ID=101100029 | gun=0 | name=AK47 - Chiaroscuro
+ID=101100029 | gun=0 | name=AK47 - Chiaroscuro
+ID=101100028 | gun=0 | name=AK47 - Chiaroscuro
+ID=101100027 | gun=0 | name=AK47 - Chiaroscuro
+ID=101100022 | gun=0 | name=AK47 - Chiaroscuro
+ID=101100022 | gun=0 | name=AK47 - Chiaroscuro
+ID=291100007 | gun=0 | name=AUG - Sunburst
+ID=291100007 | gun=0 | name=AUG - Sunburst
+ID=291100007 | gun=0 | name=AUG - Sunburst
+ID=291100010 | gun=0 | name=AUG - Sunburst
+ID=291100008 | gun=0 | name=AUG - Sunburst
+ID=291100008 | gun=0 | name=AUG - Sunburst
+ID=11100028 | gun=0 | name=M4A1 - Colossus Titan
+ID=11100028 | gun=0 | name=M4A1 - Colossus Titan
+ID=11100028 | gun=0 | name=M4A1 - Colossus Titan
+ID=11100028 | gun=0 | name=M4A1 - Colossus Titan
+ID=11100030 | gun=0 | name=M4A1 - Colossus Titan
+ID=101100033 | gun=0 | name=AK47 - Power of Hardening
+ID=101100033 | gun=0 | name=AK47 - Power of Hardening
+ID=101100033 | gun=0 | name=AK47 - Power of Hardening
+ID=101100031 | gun=0 | name=AK47 - Power of Hardening
+ID=101100030 | gun=0 | name=AK47 - Power of Hardening
+ID=141100015 | gun=0 | name=KAG-6 - Beast Titan
+ID=141100015 | gun=0 | name=KAG-6 - Beast Titan
+ID=141100015 | gun=0 | name=KAG-6 - Beast Titan
+ID=141100015 | gun=0 | name=KAG-6 - Beast Titan
+ID=141100015 | gun=0 | name=KAG-6 - Beast Titan
+ID=321100001 | gun=0 | name=FAL - Beast Titan
+ID=321100001 | gun=0 | name=FAL - Beast Titan
+ID=321100001 | gun=0 | name=FAL - Beast Titan
+ID=321100001 | gun=0 | name=FAL - Beast Titan
+ID=321100001 | gun=0 | name=FAL - Beast Titan
+ID=11100020 | gun=0 | name=M4A1 - Sacred Embrace
+ID=231100017 | gun=0 | name=SCAR - Liberator
+ID=231100017 | gun=0 | name=SCAR - Liberator
+ID=231100017 | gun=0 | name=SCAR - Liberator
+ID=231100022 | gun=0 | name=SCAR - Liberator
+ID=231100022 | gun=0 | name=SCAR - Liberator
+ID=231100022 | gun=0 | name=SCAR - Liberator
+ID=141100012 | gun=0 | name=KAG-6 - Icicle
+ID=141100012 | gun=0 | name=KAG-6 - Icicle
+ID=141100012 | gun=0 | name=KAG-6 - Icicle
+ID=141100012 | gun=0 | name=KAG-6 - Icicle
+ID=141100012 | gun=0 | name=KAG-6 - Icicle
+ID=271100005 | gun=0 | name=AR97 - Bounty Hunter
+ID=271100005 | gun=0 | name=AR97 - Bounty Hunter
+ID=271100005 | gun=0 | name=AR97 - Bounty Hunter
+ID=291100001 | gun=0 | name=AUG - Bounty Hunter
+ID=291100001 | gun=0 | name=AUG - Bounty Hunter
+ID=291100001 | gun=0 | name=AUG - Bounty Hunter
+ID=101199001 | gun=0 | name=AK47 - Blood Vengeance
+ID=101199001 | gun=0 | name=AK47 - Blood Vengeance
+ID=101199001 | gun=0 | name=AK47 - Blood Vengeance
+ID=101100034 | gun=0 | name=AK47 - Power of Hardening - Crystal
+ID=101100034 | gun=0 | name=AK47 - Power of Hardening - Crystal
+ID=101100034 | gun=0 | name=AK47 - Power of Hardening - Crystal
+ID=101100032 | gun=0 | name=AK47 - Power of Hardening - Crystal
+ID=101199002 | gun=0 | name=AK47 - Power of Hardening - Crystal
+ID=101199004 | gun=0 | name=AK47 - Undercurrent
+ID=101199004 | gun=0 | name=AK47 - Undercurrent
+ID=101199004 | gun=0 | name=AK47 - Undercurrent
+ID=101199005 | gun=0 | name=AK47 - Ruins
+ID=101199005 | gun=0 | name=AK47 - Ruins
+ID=101199005 | gun=0 | name=AK47 - Ruins
+ID=101199006 | gun=0 | name=AK47 - Twilight
+ID=101199006 | gun=0 | name=AK47 - Twilight
+ID=101199006 | gun=0 | name=AK47 - Twilight
+ID=101199007 | gun=0 | name=AK47 - Force of Nature
+ID=101199007 | gun=0 | name=AK47 - Force of Nature
+ID=101199007 | gun=0 | name=AK47 - Force of Nature
+ID=101199007 | gun=0 | name=AK47 - Force of Nature
+ID=101199007 | gun=0 | name=AK47 - Force of Nature
+ID=101199008 | gun=0 | name=AK47 - Glory
+ID=101199009 | gun=0 | name=AK47 - Orange Storm
+ID=1011990100 | gun=0 | name=AK47 - Overload
+ID=1011990100 | gun=0 | name=AK47 - Overload
+ID=1011990101 | gun=0 | name=AK47 - Overload
+ID=1011990102 | gun=0 | name=AK47 - Overload
+ID=101199010 | gun=0 | name=AK47 - Overload
+ID=101199010 | gun=0 | name=AK47 - Overload
+ID=1011990110 | gun=0 | name=AK47 - Prismatic Mirage
+ID=1011990110 | gun=0 | name=AK47 - Prismatic Mirage
+ID=1011990111 | gun=0 | name=AK47 - Prismatic Mirage
+ID=1011990112 | gun=0 | name=AK47 - Prismatic Mirage
+ID=101199011 | gun=0 | name=AK47 - Prismatic Mirage
+ID=101199011 | gun=0 | name=AK47 - Prismatic Mirage
+ID=101199012 | gun=0 | name=AK47 - Asuka
+ID=1011990122 | gun=0 | name=AK47 - Asuka
+ID=1011990123 | gun=0 | name=AK47 - Asuka
+ID=1011990124 | gun=0 | name=AK47 - Asuka
+ID=1011990125 | gun=0 | name=AK47 - Asuka
+ID=101199013 | gun=0 | name=AK47 - Infernal
+ID=101199013 | gun=0 | name=AK47 - Infernal
+ID=101199013 | gun=0 | name=AK47 - Infernal
+ID=101199014 | gun=0 | name=AK47 - Abyss
+ID=101199014 | gun=0 | name=AK47 - Abyss
+ID=101199014 | gun=0 | name=AK47 - Abyss
+ID=101199015 | gun=0 | name=AK47 - Hellride
+ID=1011990152 | gun=0 | name=AK47 - Hellride
+ID=1011990153 | gun=0 | name=AK47 - Hellride
+ID=1011990154 | gun=0 | name=AK47 - Hellride
+ID=1011990155 | gun=0 | name=AK47 - Hellride
+ID=1011990155 | gun=0 | name=AK47 - Hellride
+ID=1011990155 | gun=0 | name=AK47 - Hellride
+ID=101199016 | gun=0 | name=AK47 - Hellride
+ID=1011990162 | gun=0 | name=AK47 - Hellride
+ID=1011990163 | gun=0 | name=AK47 - Hellride
+ID=1011990164 | gun=0 | name=AK47 - Hellride
+ID=1011990165 | gun=0 | name=AK47 - Hellride
+ID=1011990165 | gun=0 | name=AK47 - Hellride
+ID=1011990165 | gun=0 | name=AK47 - Hellride
+ID=101199017 | gun=0 | name=AK47 - Abyss Tentacle
+ID=101199018 | gun=0 | name=AK47 - Sacred Axe Rhitta
+ID=1011990182 | gun=0 | name=AK47 - Sacred Axe Rhitta
+ID=1011990183 | gun=0 | name=AK47 - Sacred Axe Rhitta
+ID=1011990184 | gun=0 | name=AK47 - Sacred Axe Rhitta
+ID=101199019 | gun=0 | name=AK47 - Sunrise
+ID=101199019 | gun=0 | name=AK47 - Sunrise
+ID=101199019 | gun=0 | name=AK47 - Sunrise
+ID=101199020 | gun=0 | name=AK47 - Chroma Surge
+ID=101199020 | gun=0 | name=AK47 - Chroma Surge
+ID=101199020 | gun=0 | name=AK47 - Chroma Surge
+ID=101199020 | gun=0 | name=AK47 - Chroma Surge
+ID=101199020 | gun=0 | name=AK47 - Chroma Surge
+ID=101199021 | gun=0 | name=AK47 - REAL AK
+ID=101199024 | gun=0 | name=AK47 - Green Blaze
+ID=101199024 | gun=0 | name=AK47 - Green Blaze
+ID=101199024 | gun=0 | name=AK47 - Green Blaze
+ID=101199026 | gun=0 | name=AK47 - Dark Matter
+ID=1011990260 | gun=0 | name=AK47 - Dark Matter
+ID=1011990261 | gun=0 | name=AK47 - Dark Matter
+ID=1011990262 | gun=0 | name=AK47 - Dark Matter
+ID=1011990263 | gun=0 | name=AK47 - Dark Matter
+ID=1011990263 | gun=0 | name=AK47 - Dark Matter
+ID=1011990263 | gun=0 | name=AK47 - Dark Matter
+ID=1011990263 | gun=0 | name=AK47 - Dark Matter
+ID=101199027 | gun=0 | name=AK47 - 毒液2占位
+ID=1011990270 | gun=0 | name=AK47 - 毒液2占位
+ID=1011990271 | gun=0 | name=AK47 - 毒液2占位
+ID=1011990272 | gun=0 | name=AK47 - 毒液2占位
+ID=1011990273 | gun=0 | name=AK47 - 毒液2占位
+ID=1011990273 | gun=0 | name=AK47 - 毒液2占位
+ID=1011990273 | gun=0 | name=AK47 - 毒液2占位
+ID=1011990273 | gun=0 | name=AK47 - 毒液2占位
+ID=101199028 | gun=0 | name=AK47 - 毒液3占位
+ID=1011990280 | gun=0 | name=AK47 - 毒液3占位
+ID=1011990281 | gun=0 | name=AK47 - 毒液3占位
+ID=1011990282 | gun=0 | name=AK47 - 毒液3占位
+ID=1011990283 | gun=0 | name=AK47 - 毒液3占位
+ID=1011990283 | gun=0 | name=AK47 - 毒液3占位
+ID=1011990283 | gun=0 | name=AK47 - 毒液3占位
+ID=1011990283 | gun=0 | name=AK47 - 毒液3占位
+ID=101199029 | gun=0 | name=AK47 - 毒液4占位
+ID=1011990290 | gun=0 | name=AK47 - 毒液4占位
+ID=1011990291 | gun=0 | name=AK47 - 毒液4占位
+ID=1011990292 | gun=0 | name=AK47 - 毒液4占位
+ID=1011990293 | gun=0 | name=AK47 - 毒液4占位
+ID=1011990293 | gun=0 | name=AK47 - 毒液4占位
+ID=1011990293 | gun=0 | name=AK47 - 毒液4占位
+ID=1011990293 | gun=0 | name=AK47 - 毒液4占位
+ID=141199001 | gun=0 | name=KAG-6 - Ruins
+ID=141199001 | gun=0 | name=KAG-6 - Ruins
+ID=141199001 | gun=0 | name=KAG-6 - Ruins
+ID=141199002 | gun=0 | name=KAG-6 - Venom
+ID=141199002 | gun=0 | name=KAG-6 - Venom
+ID=141199002 | gun=0 | name=KAG-6 - Venom
+ID=141199003 | gun=0 | name=KAG-6 - Blood Vengeance
+ID=141199003 | gun=0 | name=KAG-6 - Blood Vengeance
+ID=141199003 | gun=0 | name=KAG-6 - Blood Vengeance
+ID=141199005 | gun=0 | name=KAG-6 - Lava
+ID=141199005 | gun=0 | name=KAG-6 - Lava
+ID=141199005 | gun=0 | name=KAG-6 - Lava
+ID=141199006 | gun=0 | name=KAG-6 - Specterstrike
+ID=141199006 | gun=0 | name=KAG-6 - Specterstrike
+ID=141199006 | gun=0 | name=KAG-6 - Specterstrike
+ID=141199007 | gun=0 | name=KAG-6 - Twilight
+ID=141199007 | gun=0 | name=KAG-6 - Twilight
+ID=141199007 | gun=0 | name=KAG-6 - Twilight
+ID=141199008 | gun=0 | name=KAG-6 - Pendulum of Fate
+ID=141199008 | gun=0 | name=KAG-6 - Pendulum of Fate
+ID=141199008 | gun=0 | name=KAG-6 - Pendulum of Fate
+ID=141199009 | gun=0 | name=KAG-6 - Summer Waves
+ID=141199009 | gun=0 | name=KAG-6 - Summer Waves
+ID=141199009 | gun=0 | name=KAG-6 - Summer Waves
+ID=141199009 | gun=0 | name=KAG-6 - Summer Waves
+ID=141199009 | gun=0 | name=KAG-6 - Summer Waves
+ID=141199010 | gun=0 | name=KAG-6 - Glory
+ID=1411990110 | gun=0 | name=KAG-6 - Inkforge
+ID=1411990110 | gun=0 | name=KAG-6 - Inkforge
+ID=1411990111 | gun=0 | name=KAG-6 - Inkforge
+ID=1411990112 | gun=0 | name=KAG-6 - Inkforge
+ID=141199011 | gun=0 | name=KAG-6 - Inkforge
+ID=141199011 | gun=0 | name=KAG-6 - Inkforge
+ID=1411990120 | gun=0 | name=KAG-6 - Divine Machine
+ID=1411990120 | gun=0 | name=KAG-6 - Divine Machine
+ID=1411990121 | gun=0 | name=KAG-6 - Divine Machine
+ID=1411990122 | gun=0 | name=KAG-6 - Divine Machine
+ID=141199012 | gun=0 | name=KAG-6 - Divine Machine
+ID=141199012 | gun=0 | name=KAG-6 - Divine Machine
+ID=141199013 | gun=0 | name=KAG-6 - Abyss
+ID=141199013 | gun=0 | name=KAG-6 - Abyss
+ID=141199013 | gun=0 | name=KAG-6 - Abyss
+ID=141199015 | gun=0 | name=KAG-6 - Dreamy Ocean
+ID=141199017 | gun=0 | name=KAG-6 - Voltique
+ID=141199017 | gun=0 | name=KAG-6 - Voltique
+ID=141199017 | gun=0 | name=KAG-6 - Voltique
+ID=141199017 | gun=0 | name=KAG-6 - Voltique
+ID=141199017 | gun=0 | name=KAG-6 - Voltique
+ID=141199018 | gun=0 | name=KAG-6 - Lostvayne
+ID=141199018 | gun=0 | name=KAG-6 - Lostvayne
+ID=141199018 | gun=0 | name=KAG-6 - Lostvayne
+ID=141199018 | gun=0 | name=KAG-6 - Lostvayne
+ID=141199019 | gun=0 | name=KAG-6 - Extinction
+ID=141199019 | gun=0 | name=KAG-6 - Extinction
+ID=141199019 | gun=0 | name=KAG-6 - Extinction
+ID=141199020 | gun=0 | name=KAG-6 - Star Chaser
+ID=141199020 | gun=0 | name=KAG-6 - Star Chaser
+ID=1411990200 | gun=0 | name=KAG-6 - Star Chaser
+ID=1411990201 | gun=0 | name=KAG-6 - Star Chaser
+ID=1411990202 | gun=0 | name=KAG-6 - Star Chaser
+ID=1411990202 | gun=0 | name=KAG-6 - Star Chaser
+ID=141199021 | gun=0 | name=KAG-6 - Comandante
+ID=141199021 | gun=0 | name=KAG-6 - Comandante
+ID=1411990210 | gun=0 | name=KAG-6 - Comandante
+ID=1411990211 | gun=0 | name=KAG-6 - Comandante
+ID=1411990212 | gun=0 | name=KAG-6 - Comandante
+ID=141199022 | gun=0 | name=KAG-6 - Doomsday Titan
+ID=141199022 | gun=0 | name=KAG-6 - Doomsday Titan
+ID=1411990220 | gun=0 | name=KAG-6 - Doomsday Titan
+ID=1411990221 | gun=0 | name=KAG-6 - Doomsday Titan
+ID=1411990222 | gun=0 | name=KAG-6 - Doomsday Titan
+ID=141199023 | gun=0 | name=KAG-6 - Mako
+ID=141199023 | gun=0 | name=KAG-6 - Mako
+ID=141199023 | gun=0 | name=KAG-6 - Mako
+ID=141199023 | gun=0 | name=KAG-6 - Mako
+ID=141199023 | gun=0 | name=KAG-6 - Mako
+ID=141199024 | gun=0 | name=KAG-6 - Halo
+ID=141199024 | gun=0 | name=KAG-6 - Halo
+ID=141199024 | gun=0 | name=KAG-6 - Halo
+ID=231199001 | gun=0 | name=SCAR - Glacier
+ID=231199001 | gun=0 | name=SCAR - Glacier
+ID=231199001 | gun=0 | name=SCAR - Glacier
+ID=231199002 | gun=0 | name=SCAR - Gelid
+ID=231199002 | gun=0 | name=SCAR - Gelid
+ID=231199002 | gun=0 | name=SCAR - Gelid
+ID=231199002 | gun=0 | name=SCAR - Gelid
+ID=231199002 | gun=0 | name=SCAR - Gelid
+ID=231199004 | gun=0 | name=SCAR - Demonblade
+ID=231199004 | gun=0 | name=SCAR - Demonblade
+ID=231199004 | gun=0 | name=SCAR - Demonblade
+ID=231199005 | gun=0 | name=SCAR - Final War
+ID=231199005 | gun=0 | name=SCAR - Final War
+ID=231199005 | gun=0 | name=SCAR - Final War
+ID=231199005 | gun=0 | name=SCAR - Final War
+ID=231199005 | gun=0 | name=SCAR - Final War
+ID=231100023 | gun=0 | name=SCAR - Stellar
+ID=231100023 | gun=0 | name=SCAR - Stellar
+ID=231100024 | gun=0 | name=SCAR - Stellar
+ID=231100025 | gun=0 | name=SCAR - Stellar
+ID=231100026 | gun=0 | name=SCAR - Stellar
+ID=231100027 | gun=0 | name=SCAR - Stellar
+ID=231199006 | gun=0 | name=SCAR - Stellar
+ID=231100028 | gun=0 | name=SCAR - Bone Stellar
+ID=231100028 | gun=0 | name=SCAR - Bone Stellar
+ID=231100029 | gun=0 | name=SCAR - Bone Stellar
+ID=231100030 | gun=0 | name=SCAR - Bone Stellar
+ID=231199007 | gun=0 | name=SCAR - Bone Stellar
+ID=231199007 | gun=0 | name=SCAR - Bone Stellar
+ID=231199007 | gun=0 | name=SCAR - Bone Stellar
+ID=231199008 | gun=0 | name=SCAR - Killing Mech
+ID=231199008 | gun=0 | name=SCAR - Killing Mech
+ID=231199008 | gun=0 | name=SCAR - Killing Mech
+ID=231199008 | gun=0 | name=SCAR - Killing Mech
+ID=231199008 | gun=0 | name=SCAR - Killing Mech
+ID=231199009 | gun=0 | name=SCAR - Frostbeam
+ID=231199009 | gun=0 | name=SCAR - Frostbeam
+ID=231199009 | gun=0 | name=SCAR - Frostbeam
+ID=231199009 | gun=0 | name=SCAR - Frostbeam
+ID=231199009 | gun=0 | name=SCAR - Frostbeam
+ID=231199010 | gun=0 | name=SCAR - EVA-08
+ID=231199010 | gun=0 | name=SCAR - EVA-08
+ID=231199010 | gun=0 | name=SCAR - EVA-08
+ID=231199011 | gun=0 | name=SCAR - Singularity
+ID=231199011 | gun=0 | name=SCAR - Singularity
+ID=231199011 | gun=0 | name=SCAR - Singularity
+ID=231199012 | gun=0 | name=SCAR - Scarlet Castle
+ID=231199012 | gun=0 | name=SCAR - Scarlet Castle
+ID=231199012 | gun=0 | name=SCAR - Scarlet Castle
+ID=231199013 | gun=0 | name=SCAR - Abyss
+ID=231199013 | gun=0 | name=SCAR - Abyss
+ID=231199013 | gun=0 | name=SCAR - Abyss
+ID=231199014 | gun=0 | name=SCAR - Ruins
+ID=231199014 | gun=0 | name=SCAR - Ruins
+ID=231199014 | gun=0 | name=SCAR - Ruins
+ID=231199015 | gun=0 | name=SCAR - Iridian
+ID=231199015 | gun=0 | name=SCAR - Iridian
+ID=231199015 | gun=0 | name=SCAR - Iridian
+ID=231199015 | gun=0 | name=SCAR - Iridian
+ID=231199015 | gun=0 | name=SCAR - Iridian
+ID=231199016 | gun=0 | name=SCAR - Hellhound
+ID=231199016 | gun=0 | name=SCAR - Hellhound
+ID=231199016 | gun=0 | name=SCAR - Hellhound
+ID=231199019 | gun=0 | name=SCAR - Levi · No Regrets · Resonance
+ID=231199019 | gun=0 | name=SCAR - Levi · No Regrets · Resonance
+ID=2311990190 | gun=0 | name=SCAR - Levi · No Regrets · Resonance
+ID=2311990191 | gun=0 | name=SCAR - Levi · No Regrets · Resonance
+ID=2311990192 | gun=0 | name=SCAR - Levi · No Regrets · Resonance
+ID=2311990192 | gun=0 | name=SCAR - Levi · No Regrets · Resonance
+ID=231199020 | gun=0 | name=SCAR - Seven Cannon
+ID=231199020 | gun=0 | name=SCAR - Seven Cannon
+ID=231199020 | gun=0 | name=SCAR - Seven Cannon
+ID=231199021 | gun=0 | name=SCAR - Crowned Left
+ID=231199021 | gun=0 | name=SCAR - Crowned Left
+ID=231199021 | gun=0 | name=SCAR - Crowned Left
+ID=231199022 | gun=0 | name=SCAR - Whisper
+ID=231199022 | gun=0 | name=SCAR - Whisper
+ID=2311990220 | gun=0 | name=SCAR - Whisper
+ID=2311990221 | gun=0 | name=SCAR - Whisper
+ID=2311990222 | gun=0 | name=SCAR - Whisper
+ID=2311990222 | gun=0 | name=SCAR - Whisper
+ID=231199023 | gun=0 | name=SCAR - Starbreaker
+ID=231199023 | gun=0 | name=SCAR - Starbreaker
+ID=231199023 | gun=0 | name=SCAR - Starbreaker
+ID=231199023 | gun=0 | name=SCAR - Starbreaker
+ID=231199023 | gun=0 | name=SCAR - Starbreaker
+ID=251199001 | gun=0 | name=VSS - Ogre
+ID=251199001 | gun=0 | name=VSS - Ogre
+ID=251199001 | gun=0 | name=VSS - Ogre
+ID=251199002 | gun=0 | name=VSS - Blood Vengeance
+ID=251199002 | gun=0 | name=VSS - Blood Vengeance
+ID=251199002 | gun=0 | name=VSS - Blood Vengeance
+ID=251199003 | gun=0 | name=VSS - Ruins
+ID=251199003 | gun=0 | name=VSS - Ruins
+ID=251199003 | gun=0 | name=VSS - Ruins
+ID=251199004 | gun=0 | name=VSS - Pendulum of Fate
+ID=251199004 | gun=0 | name=VSS - Pendulum of Fate
+ID=251199004 | gun=0 | name=VSS - Pendulum of Fate
+ID=271199001 | gun=0 | name=AR97 - Glory
+ID=271199002 | gun=0 | name=AR97 - Moonrise
+ID=271199002 | gun=0 | name=AR97 - Moonrise
+ID=271199002 | gun=0 | name=AR97 - Moonrise
+ID=271199002 | gun=0 | name=AR97 - Moonrise
+ID=271199002 | gun=0 | name=AR97 - Moonrise
+ID=271199003 | gun=0 | name=AR97 - Mythical Beast
+ID=271199003 | gun=0 | name=AR97 - Mythical Beast
+ID=271199003 | gun=0 | name=AR97 - Mythical Beast
+ID=271199004 | gun=0 | name=AR97 - Glacier
+ID=271199004 | gun=0 | name=AR97 - Glacier
+ID=271199004 | gun=0 | name=AR97 - Glacier
+ID=141100014 | gun=0 | name=KAG-6 - Soulblaze
+ID=141100014 | gun=0 | name=KAG-6 - Soulblaze
+ID=141100014 | gun=0 | name=KAG-6 - Soulblaze
+ID=141100014 | gun=0 | name=KAG-6 - Soulblaze
+ID=141100014 | gun=0 | name=KAG-6 - Soulblaze
+ID=271199007 | gun=0 | name=AR97 - Quantum Grid
+ID=271199007 | gun=0 | name=AR97 - Quantum Grid
+ID=271199007 | gun=0 | name=AR97 - Quantum Grid
+ID=271199008 | gun=0 | name=AR97 - Hellhound
+ID=271199008 | gun=0 | name=AR97 - Hellhound
+ID=271199008 | gun=0 | name=AR97 - Hellhound
+ID=271199009 | gun=0 | name=AR97 - Specterstrike
+ID=271199009 | gun=0 | name=AR97 - Specterstrike
+ID=271199009 | gun=0 | name=AR97 - Specterstrike
+ID=271199010 | gun=0 | name=AR97 - Pendulum of Fate
+ID=271199010 | gun=0 | name=AR97 - Pendulum of Fate
+ID=271199010 | gun=0 | name=AR97 - Pendulum of Fate
+ID=271199011 | gun=0 | name=AR97 - Gilded
+ID=271199011 | gun=0 | name=AR97 - Gilded
+ID=271199011 | gun=0 | name=AR97 - Gilded
+ID=271199011 | gun=0 | name=AR97 - Gilded
+ID=271199011 | gun=0 | name=AR97 - Gilded
+ID=271199012 | gun=0 | name=AR97 - Amber
+ID=271199012 | gun=0 | name=AR97 - Amber
+ID=271199012 | gun=0 | name=AR97 - Amber
+ID=271199013 | gun=0 | name=AR97 - EVA Mk.06
+ID=2711990132 | gun=0 | name=AR97 - EVA Mk.06
+ID=2711990133 | gun=0 | name=AR97 - EVA Mk.06
+ID=2711990134 | gun=0 | name=AR97 - EVA Mk.06
+ID=2711990135 | gun=0 | name=AR97 - EVA Mk.06
+ID=271199014 | gun=0 | name=AR97 - Bit Strike
+ID=271199014 | gun=0 | name=AR97 - Bit Strike
+ID=271199014 | gun=0 | name=AR97 - Bit Strike
+ID=271199014 | gun=0 | name=AR97 - Bit Strike
+ID=271199014 | gun=0 | name=AR97 - Bit Strike
+ID=271199015 | gun=0 | name=AR97 - Abyss
+ID=271199015 | gun=0 | name=AR97 - Abyss
+ID=271199015 | gun=0 | name=AR97 - Abyss
+ID=271199016 | gun=0 | name=AR97 - Sunrise
+ID=271199016 | gun=0 | name=AR97 - Sunrise
+ID=271199016 | gun=0 | name=AR97 - Sunrise
+ID=271199017 | gun=0 | name=AR97 - Ascendant
+ID=271199017 | gun=0 | name=AR97 - Ascendant
+ID=2711990170 | gun=0 | name=AR97 - Ascendant
+ID=2711990171 | gun=0 | name=AR97 - Ascendant
+ID=2711990172 | gun=0 | name=AR97 - Ascendant
+ID=2711990172 | gun=0 | name=AR97 - Ascendant
+ID=271199018 | gun=0 | name=AR97 - Rising Tide
+ID=271199018 | gun=0 | name=AR97 - Rising Tide
+ID=271199018 | gun=0 | name=AR97 - Rising Tide
+ID=271199019 | gun=0 | name=AR97 - Hellbound
+ID=271199019 | gun=0 | name=AR97 - Hellbound
+ID=271199019 | gun=0 | name=AR97 - Hellbound
+ID=271199019 | gun=0 | name=AR97 - Hellbound
+ID=271199019 | gun=0 | name=AR97 - Hellbound
+ID=271199020 | gun=0 | name=AR97 - Extinction
+ID=271199020 | gun=0 | name=AR97 - Extinction
+ID=271199020 | gun=0 | name=AR97 - Extinction
+ID=281199001 | gun=0 | name=Minigun - Glacier
+ID=281199001 | gun=0 | name=Minigun - Glacier
+ID=281199001 | gun=0 | name=Minigun - Glacier
+ID=281199002 | gun=0 | name=Minigun - Hellhound
+ID=281199002 | gun=0 | name=Minigun - Hellhound
+ID=281199002 | gun=0 | name=Minigun - Hellhound
+ID=291199001 | gun=0 | name=AUG - Glacier
+ID=291199001 | gun=0 | name=AUG - Glacier
+ID=291199001 | gun=0 | name=AUG - Glacier
+ID=291199003 | gun=0 | name=AUG - Blood Vengeance
+ID=291199003 | gun=0 | name=AUG - Blood Vengeance
+ID=291199003 | gun=0 | name=AUG - Blood Vengeance
+ID=291199004 | gun=0 | name=AUG - Lava
+ID=291199004 | gun=0 | name=AUG - Lava
+ID=291199004 | gun=0 | name=AUG - Lava
+ID=291199005 | gun=0 | name=AUG - Scarlet Castle
+ID=291199005 | gun=0 | name=AUG - Scarlet Castle
+ID=291199005 | gun=0 | name=AUG - Scarlet Castle
+ID=291199006 | gun=0 | name=AUG - Undercurrent
+ID=291199006 | gun=0 | name=AUG - Undercurrent
+ID=291199006 | gun=0 | name=AUG - Undercurrent
+ID=291199007 | gun=0 | name=AUG - Pendulum of Fate
+ID=291199007 | gun=0 | name=AUG - Pendulum of Fate
+ID=291199007 | gun=0 | name=AUG - Pendulum of Fate
+ID=291199008 | gun=0 | name=AUG - Ruins
+ID=291199008 | gun=0 | name=AUG - Ruins
+ID=291199008 | gun=0 | name=AUG - Ruins
+ID=291199009 | gun=0 | name=AUG - Empyrean
+ID=2911990091 | gun=0 | name=AUG - Empyrean
+ID=2911990092 | gun=0 | name=AUG - Empyrean
+ID=2911990093 | gun=0 | name=AUG - Empyrean
+ID=2911990094 | gun=0 | name=AUG - Empyrean
+ID=2911990095 | gun=0 | name=AUG - Empyrean
+ID=291199011 | gun=0 | name=AUG - Glory
+ID=291199012 | gun=0 | name=AUG - Apocalypse
+ID=291199012 | gun=0 | name=AUG - Apocalypse
+ID=291199012 | gun=0 | name=AUG - Apocalypse
+ID=291199012 | gun=0 | name=AUG - Apocalypse
+ID=291199012 | gun=0 | name=AUG - Apocalypse
+ID=291199013 | gun=0 | name=AUG - Hellhound
+ID=291199013 | gun=0 | name=AUG - Hellhound
+ID=291199013 | gun=0 | name=AUG - Hellhound
+ID=291199014 | gun=0 | name=AUG - Twilight
+ID=291199014 | gun=0 | name=AUG - Twilight
+ID=291199014 | gun=0 | name=AUG - Twilight
+ID=291199015 | gun=0 | name=AUG - Rei
+ID=2911990152 | gun=0 | name=AUG - Rei
+ID=2911990153 | gun=0 | name=AUG - Rei
+ID=2911990154 | gun=0 | name=AUG - Rei
+ID=2911990155 | gun=0 | name=AUG - Rei
+ID=291199017 | gun=0 | name=AUG - Aureate
+ID=291199017 | gun=0 | name=AUG - Aureate
+ID=291199017 | gun=0 | name=AUG - Aureate
+ID=291199017 | gun=0 | name=AUG - Aureate
+ID=291199017 | gun=0 | name=AUG - Aureate
+ID=291199018 | gun=0 | name=AUG - Sunrise
+ID=291199018 | gun=0 | name=AUG - Sunrise
+ID=291199018 | gun=0 | name=AUG - Sunrise
+ID=291199019 | gun=0 | name=AUG - Flame Fox
+ID=291199019 | gun=0 | name=AUG - Flame Fox
+ID=291199019 | gun=0 | name=AUG - Flame Fox
+ID=291199019 | gun=0 | name=AUG - Flame Fox
+ID=291199019 | gun=0 | name=AUG - Flame Fox
+ID=291199020 | gun=0 | name=AUG - Riptide
+ID=2911990200 | gun=0 | name=AUG - Riptide
+ID=2911990201 | gun=0 | name=AUG - Riptide
+ID=2911990202 | gun=0 | name=AUG - Riptide
+ID=2911990203 | gun=0 | name=AUG - Riptide
+ID=2911990203 | gun=0 | name=AUG - Riptide
+ID=2911990203 | gun=0 | name=AUG - Riptide
+ID=291199021 | gun=0 | name=AUG - Roar
+ID=2911990210 | gun=0 | name=AUG - Roar
+ID=2911990211 | gun=0 | name=AUG - Roar
+ID=2911990212 | gun=0 | name=AUG - Roar
+ID=2911990213 | gun=0 | name=AUG - Roar
+ID=2911990213 | gun=0 | name=AUG - Roar
+ID=2911990213 | gun=0 | name=AUG - Roar
+ID=291199022 | gun=0 | name=AUG - Elysium
+ID=291199022 | gun=0 | name=AUG - Elysium
+ID=291199022 | gun=0 | name=AUG - Elysium
+ID=291199022 | gun=0 | name=AUG - Elysium
+ID=291199022 | gun=0 | name=AUG - Elysium
+ID=291199023 | gun=0 | name=AUG - Peel Power
+ID=291199023 | gun=0 | name=AUG - Peel Power
+ID=291199023 | gun=0 | name=AUG - Peel Power
+ID=291199023 | gun=0 | name=AUG - Peel Power
+ID=291199023 | gun=0 | name=AUG - Peel Power
+ID=311199001 | gun=0 | name=MCX - Radiance
+ID=311199001 | gun=0 | name=MCX - Radiance
+ID=311199001 | gun=0 | name=MCX - Radiance
+ID=311199002 | gun=0 | name=MCX - Hannya
+ID=311199002 | gun=0 | name=MCX - Hannya
+ID=311199002 | gun=0 | name=MCX - Hannya
+ID=311199002 | gun=0 | name=MCX - Hannya
+ID=311199002 | gun=0 | name=MCX - Hannya
+ID=311199003 | gun=0 | name=MCX - Lionheart
+ID=311199004 | gun=0 | name=MCX - Red Devil
+ID=311199004 | gun=0 | name=MCX - Red Devil
+ID=311199004 | gun=0 | name=MCX - Red Devil
+ID=311199004 | gun=0 | name=MCX - Red Devil
+ID=311199004 | gun=0 | name=MCX - Red Devil
+ID=311199005 | gun=0 | name=MCX - Veilstrike
+ID=311199005 | gun=0 | name=MCX - Veilstrike
+ID=311199005 | gun=0 | name=MCX - Veilstrike
+ID=311199006 | gun=0 | name=MCX - Bloodcryst
+ID=311199006 | gun=0 | name=MCX - Bloodcryst
+ID=311199006 | gun=0 | name=MCX - Bloodcryst
+ID=311199006 | gun=0 | name=MCX - Bloodcryst
+ID=311199006 | gun=0 | name=MCX - Bloodcryst
+ID=311199007 | gun=0 | name=MCX - Lava
+ID=311199007 | gun=0 | name=MCX - Lava
+ID=311199007 | gun=0 | name=MCX - Lava
+ID=311199008 | gun=0 | name=MCX - Medal of Honor
+ID=311199009 | gun=0 | name=MCX - Endbringer
+ID=311199009 | gun=0 | name=MCX - Endbringer
+ID=311199009 | gun=0 | name=MCX - Endbringer
+ID=311199010 | gun=0 | name=MCX - Twilight
+ID=311199010 | gun=0 | name=MCX - Twilight
+ID=311199010 | gun=0 | name=MCX - Twilight
+ID=311199011 | gun=0 | name=MCX - Blood Vengeance
+ID=311199011 | gun=0 | name=MCX - Blood Vengeance
+ID=311199011 | gun=0 | name=MCX - Blood Vengeance
+ID=311199012 | gun=0 | name=MCX - Pendulum of Fate
+ID=311199012 | gun=0 | name=MCX - Pendulum of Fate
+ID=311199012 | gun=0 | name=MCX - Pendulum of Fate
+ID=311199013 | gun=0 | name=MCX - Ruins
+ID=311199013 | gun=0 | name=MCX - Ruins
+ID=311199013 | gun=0 | name=MCX - Ruins
+ID=311199014 | gun=0 | name=MCX - Glory
+ID=311199015 | gun=0 | name=MCX - Celestial
+ID=311199015 | gun=0 | name=MCX - Celestial
+ID=311199015 | gun=0 | name=MCX - Celestial
+ID=311199016 | gun=0 | name=MCX - Glacier
+ID=311199016 | gun=0 | name=MCX - Glacier
+ID=311199016 | gun=0 | name=MCX - Glacier
+ID=311199017 | gun=0 | name=MCX - EVA-00
+ID=311199017 | gun=0 | name=MCX - EVA-00
+ID=311199017 | gun=0 | name=MCX - EVA-00
+ID=311199019 | gun=0 | name=MCX - Meltdown
+ID=311199019 | gun=0 | name=MCX - Meltdown
+ID=311199019 | gun=0 | name=MCX - Meltdown
+ID=311199019 | gun=0 | name=MCX - Meltdown
+ID=311199019 | gun=0 | name=MCX - Meltdown
+ID=311199020 | gun=0 | name=MCX - Tensa Zangetsu
+ID=3111990200 | gun=0 | name=MCX - Tensa Zangetsu
+ID=3111990201 | gun=0 | name=MCX - Tensa Zangetsu
+ID=3111990202 | gun=0 | name=MCX - Tensa Zangetsu
+ID=3111990203 | gun=0 | name=MCX - Tensa Zangetsu
+ID=311199021 | gun=0 | name=MCX - Debonair
+ID=311199021 | gun=0 | name=MCX - Debonair
+ID=311199021 | gun=0 | name=MCX - Debonair
+ID=311199021 | gun=0 | name=MCX - Debonair
+ID=311199021 | gun=0 | name=MCX - Debonair
+ID=311199023 | gun=0 | name=MCX - Abyss Tentacle
+ID=311199024 | gun=0 | name=MCX - Dreamy Ocean
+ID=311199025 | gun=0 | name=MCX - Extinction
+ID=311199025 | gun=0 | name=MCX - Extinction
+ID=311199025 | gun=0 | name=MCX - Extinction
+ID=311199026 | gun=0 | name=MCX - The Worst Future
+ID=311199026 | gun=0 | name=MCX - The Worst Future
+ID=3111990260 | gun=0 | name=MCX - The Worst Future
+ID=3111990261 | gun=0 | name=MCX - The Worst Future
+ID=3111990262 | gun=0 | name=MCX - The Worst Future
+ID=311199027 | gun=0 | name=MCX - Splashes
+ID=311199027 | gun=0 | name=MCX - Splashes
+ID=311199027 | gun=0 | name=MCX - Splashes
+ID=311199027 | gun=0 | name=MCX - Splashes
+ID=311199027 | gun=0 | name=MCX - Splashes
+ID=311199028 | gun=0 | name=MCX - Ascendant
+ID=311199028 | gun=0 | name=MCX - Ascendant
+ID=3111990280 | gun=0 | name=MCX - Ascendant
+ID=3111990281 | gun=0 | name=MCX - Ascendant
+ID=3111990282 | gun=0 | name=MCX - Ascendant
+ID=3111990282 | gun=0 | name=MCX - Ascendant
+ID=311199033 | gun=0 | name=MCX - Noxdra
+ID=311199033 | gun=0 | name=MCX - Noxdra
+ID=3111990330 | gun=0 | name=MCX - Noxdra
+ID=3111990331 | gun=0 | name=MCX - Noxdra
+ID=3111990332 | gun=0 | name=MCX - Noxdra
+ID=3111990332 | gun=0 | name=MCX - Noxdra
+ID=321199001 | gun=0 | name=FAL - Lapis Lazuli
+ID=321199001 | gun=0 | name=FAL - Lapis Lazuli
+ID=321199001 | gun=0 | name=FAL - Lapis Lazuli
+ID=321199002 | gun=0 | name=FAL - Haunted House
+ID=321199002 | gun=0 | name=FAL - Haunted House
+ID=321199002 | gun=0 | name=FAL - Haunted House
+ID=321199003 | gun=0 | name=FAL - Blood Vengeance
+ID=321199003 | gun=0 | name=FAL - Blood Vengeance
+ID=321199003 | gun=0 | name=FAL - Blood Vengeance
+ID=321199004 | gun=0 | name=FAL - Sunrise
+ID=321199004 | gun=0 | name=FAL - Sunrise
+ID=321199004 | gun=0 | name=FAL - Sunrise
+ID=321199005 | gun=0 | name=FAL - Argent Serpent
+ID=321199005 | gun=0 | name=FAL - Argent Serpent
+ID=321199005 | gun=0 | name=FAL - Argent Serpent
+ID=321199005 | gun=0 | name=FAL - Argent Serpent
+ID=321199005 | gun=0 | name=FAL - Argent Serpent
+ID=321199006 | gun=0 | name=FAL - Undercurrent
+ID=321199006 | gun=0 | name=FAL - Undercurrent
+ID=321199006 | gun=0 | name=FAL - Undercurrent
+ID=321199007 | gun=0 | name=FAL - Supernova
+ID=321199007 | gun=0 | name=FAL - Supernova
+ID=321199007 | gun=0 | name=FAL - Supernova
+ID=321199007 | gun=0 | name=FAL - Supernova
+ID=321199007 | gun=0 | name=FAL - Supernova
+ID=321199008 | gun=0 | name=FAL - Glory
+ID=321199009 | gun=0 | name=FAL - Prism
+ID=321199009 | gun=0 | name=FAL - Prism
+ID=321199009 | gun=0 | name=FAL - Prism
+ID=321199010 | gun=0 | name=FAL - Ruins
+ID=321199010 | gun=0 | name=FAL - Ruins
+ID=321199010 | gun=0 | name=FAL - Ruins
+ID=321199011 | gun=0 | name=FAL - Evolved Draco
+ID=321199011 | gun=0 | name=FAL - Evolved Draco
+ID=321199011 | gun=0 | name=FAL - Evolved Draco
+ID=321199011 | gun=0 | name=FAL - Evolved Draco
+ID=321199011 | gun=0 | name=FAL - Evolved Draco
+ID=321199012 | gun=0 | name=FAL - Extinction
+ID=321199012 | gun=0 | name=FAL - Extinction
+ID=321199012 | gun=0 | name=FAL - Extinction
+ID=321199013 | gun=0 | name=FAL - Specterstrike
+ID=321199013 | gun=0 | name=FAL - Specterstrike
+ID=321199013 | gun=0 | name=FAL - Specterstrike
+ID=321199014 | gun=0 | name=FAL - Limbo
+ID=321199014 | gun=0 | name=FAL - Limbo
+ID=321199014 | gun=0 | name=FAL - Limbo
+ID=321199014 | gun=0 | name=FAL - Limbo
+ID=321199014 | gun=0 | name=FAL - Limbo
+ID=321199015 | gun=0 | name=FAL - Venom
+ID=321199015 | gun=0 | name=FAL - Venom
+ID=321199015 | gun=0 | name=FAL - Venom
+ID=321199016 | gun=0 | name=FAL - Hellhound
+ID=321199016 | gun=0 | name=FAL - Hellhound
+ID=321199016 | gun=0 | name=FAL - Hellhound
+ID=321199018 | gun=0 | name=FAL - Pendulum of Fate
+ID=321199018 | gun=0 | name=FAL - Pendulum of Fate
+ID=321199018 | gun=0 | name=FAL - Pendulum of Fate
+ID=321199020 | gun=0 | name=FAL - Warrior
+ID=321199020 | gun=0 | name=FAL - Warrior
+ID=321199020 | gun=0 | name=FAL - Warrior
+ID=321199020 | gun=0 | name=FAL - Warrior
+ID=321199020 | gun=0 | name=FAL - Warrior
+ID=321199021 | gun=0 | name=FAL - Endbringer
+ID=321199021 | gun=0 | name=FAL - Endbringer
+ID=321199021 | gun=0 | name=FAL - Endbringer
+ID=321199022 | gun=0 | name=FAL - Glory Cup
+ID=321199022 | gun=0 | name=FAL - Glory Cup
+ID=321199022 | gun=0 | name=FAL - Glory Cup
+ID=321199022 | gun=0 | name=FAL - Glory Cup
+ID=321199022 | gun=0 | name=FAL - Glory Cup
+ID=321199023 | gun=0 | name=FAL - Luchador
+ID=321199023 | gun=0 | name=FAL - Luchador
+ID=321199023 | gun=0 | name=FAL - Luchador
+ID=321199023 | gun=0 | name=FAL - Luchador
+ID=321199023 | gun=0 | name=FAL - Luchador
+ID=341199001 | gun=0 | name=PKM - Undercurrent
+ID=341199001 | gun=0 | name=PKM - Undercurrent
+ID=341199001 | gun=0 | name=PKM - Undercurrent
+ID=341199002 | gun=0 | name=PKM - Scarlet Castle
+ID=341199002 | gun=0 | name=PKM - Scarlet Castle
+ID=341199002 | gun=0 | name=PKM - Scarlet Castle
+ID=341199003 | gun=0 | name=PKM - Venom
+ID=341199003 | gun=0 | name=PKM - Venom
+ID=341199003 | gun=0 | name=PKM - Venom
+ID=341199004 | gun=0 | name=PKM - Ruins
+ID=341199004 | gun=0 | name=PKM - Ruins
+ID=341199004 | gun=0 | name=PKM - Ruins
+ID=341199005 | gun=0 | name=PKM - Orange Storm
+ID=341199006 | gun=0 | name=PKM - Hellhound
+ID=341199006 | gun=0 | name=PKM - Hellhound
+ID=341199006 | gun=0 | name=PKM - Hellhound
+ID=341199007 | gun=0 | name=PKM - VALLEY OUTLAW
+ID=341199007 | gun=0 | name=PKM - VALLEY OUTLAW
+ID=341199007 | gun=0 | name=PKM - VALLEY OUTLAW
+ID=341199007 | gun=0 | name=PKM - VALLEY OUTLAW
+ID=341199007 | gun=0 | name=PKM - VALLEY OUTLAW
+ID=341199008 | gun=0 | name=PKM - Blood Vengeance
+ID=341199008 | gun=0 | name=PKM - Blood Vengeance
+ID=341199008 | gun=0 | name=PKM - Blood Vengeance
+ID=341199009 | gun=0 | name=PKM - Specterstrike
+ID=341199009 | gun=0 | name=PKM - Specterstrike
+ID=341199009 | gun=0 | name=PKM - Specterstrike
+ID=341199010 | gun=0 | name=PKM - Sunrise
+ID=341199010 | gun=0 | name=PKM - Sunrise
+ID=341199010 | gun=0 | name=PKM - Sunrise
+ID=341199011 | gun=0 | name=PKM - Glory
+ID=341199012 | gun=0 | name=PKM - Redthorn
+ID=341199012 | gun=0 | name=PKM - Redthorn
+ID=341199012 | gun=0 | name=PKM - Redthorn
+ID=341199012 | gun=0 | name=PKM - Redthorn
+ID=341199012 | gun=0 | name=PKM - Redthorn
+ID=341199015 | gun=0 | name=PKM - Copperhead
+ID=341199015 | gun=0 | name=PKM - Copperhead
+ID=341199015 | gun=0 | name=PKM - Copperhead
+ID=341199015 | gun=0 | name=PKM - Copperhead
+ID=341199015 | gun=0 | name=PKM - Copperhead
+ID=371199001 | gun=0 | name=FN2000 - Hellhound
+ID=371199001 | gun=0 | name=FN2000 - Hellhound
+ID=371199001 | gun=0 | name=FN2000 - Hellhound
+ID=371199002 | gun=0 | name=FN2000 - Undercurrent
+ID=371199002 | gun=0 | name=FN2000 - Undercurrent
+ID=371199002 | gun=0 | name=FN2000 - Undercurrent
+ID=371199003 | gun=0 | name=FN2000 - Singularity
+ID=371199003 | gun=0 | name=FN2000 - Singularity
+ID=371199003 | gun=0 | name=FN2000 - Singularity
+ID=371199004 | gun=0 | name=FN2000 - Specterstrike
+ID=371199004 | gun=0 | name=FN2000 - Specterstrike
+ID=371199004 | gun=0 | name=FN2000 - Specterstrike
+ID=371199005 | gun=0 | name=FN2000 - Limbo
+ID=371199005 | gun=0 | name=FN2000 - Limbo
+ID=371199005 | gun=0 | name=FN2000 - Limbo
+ID=371199005 | gun=0 | name=FN2000 - Limbo
+ID=371199005 | gun=0 | name=FN2000 - Limbo
+ID=371199006 | gun=0 | name=FN2000 - Venom
+ID=371199006 | gun=0 | name=FN2000 - Venom
+ID=371199006 | gun=0 | name=FN2000 - Venom
+ID=371199007 | gun=0 | name=FN2000 - Glory
+ID=371199008 | gun=0 | name=FN2000 - Phantomrift
+ID=371199008 | gun=0 | name=FN2000 - Phantomrift
+ID=371199008 | gun=0 | name=FN2000 - Phantomrift
+ID=371199008 | gun=0 | name=FN2000 - Phantomrift
+ID=371199008 | gun=0 | name=FN2000 - Phantomrift
+ID=371199009 | gun=0 | name=FN2000 - Flame Fox
+ID=371199009 | gun=0 | name=FN2000 - Flame Fox
+ID=371199009 | gun=0 | name=FN2000 - Flame Fox
+ID=371199009 | gun=0 | name=FN2000 - Flame Fox
+ID=371199009 | gun=0 | name=FN2000 - Flame Fox
+ID=371199010 | gun=0 | name=FN2000 - Requiem
+ID=371199010 | gun=0 | name=FN2000 - Requiem
+ID=3711990100 | gun=0 | name=FN2000 - Requiem
+ID=3711990101 | gun=0 | name=FN2000 - Requiem
+ID=3711990102 | gun=0 | name=FN2000 - Requiem
+ID=3711990102 | gun=0 | name=FN2000 - Requiem
+ID=371199011 | gun=0 | name=FN2000 - Twin Dragons
+ID=371199011 | gun=0 | name=FN2000 - Twin Dragons
+ID=3711990110 | gun=0 | name=FN2000 - Twin Dragons
+ID=3711990111 | gun=0 | name=FN2000 - Twin Dragons
+ID=3711990112 | gun=0 | name=FN2000 - Twin Dragons
+ID=371199012 | gun=0 | name=FN2000 - Vessel
+ID=371199012 | gun=0 | name=FN2000 - Vessel
+ID=3711990120 | gun=0 | name=FN2000 - Vessel
+ID=3711990121 | gun=0 | name=FN2000 - Vessel
+ID=3711990122 | gun=0 | name=FN2000 - Vessel
+ID=3711990122 | gun=0 | name=FN2000 - Vessel
+ID=371199013 | gun=0 | name=FN2000 - Vein
+ID=371199013 | gun=0 | name=FN2000 - Vein
+ID=3711990130 | gun=0 | name=FN2000 - Vein
+ID=3711990131 | gun=0 | name=FN2000 - Vein
+ID=3711990132 | gun=0 | name=FN2000 - Vein
+ID=3711990132 | gun=0 | name=FN2000 - Vein
+ID=371199014 | gun=0 | name=FN2000 - Endbringer
+ID=371199014 | gun=0 | name=FN2000 - Endbringer
+ID=371199014 | gun=0 | name=FN2000 - Endbringer
+ID=381199001 | gun=0 | name=Galil - Undercurrent
+ID=381199001 | gun=0 | name=Galil - Undercurrent
+ID=381199001 | gun=0 | name=Galil - Undercurrent
+ID=381199002 | gun=0 | name=Galil - Quantum Grid
+ID=381199002 | gun=0 | name=Galil - Quantum Grid
+ID=381199002 | gun=0 | name=Galil - Quantum Grid
+ID=381199003 | gun=0 | name=Galil - Noxdra
+ID=3811990031 | gun=0 | name=Galil - Noxdra
+ID=3811990032 | gun=0 | name=Galil - Noxdra
+ID=3811990033 | gun=0 | name=Galil - Noxdra
+ID=3811990034 | gun=0 | name=Galil - Noxdra
+ID=3811990035 | gun=0 | name=Galil - Noxdra
+ID=381199004 | gun=0 | name=Galil - Knight
+ID=381199004 | gun=0 | name=Galil - Knight
+ID=381199004 | gun=0 | name=Galil - Knight
+ID=381199004 | gun=0 | name=Galil - Knight
+ID=381199004 | gun=0 | name=Galil - Knight
+ID=381199005 | gun=0 | name=Galil - Specterstrike
+ID=381199005 | gun=0 | name=Galil - Specterstrike
+ID=381199005 | gun=0 | name=Galil - Specterstrike
+ID=381199006 | gun=0 | name=Galil - Inferno
+ID=381199006 | gun=0 | name=Galil - Inferno
+ID=3811990061 | gun=0 | name=Galil - Inferno
+ID=3811990062 | gun=0 | name=Galil - Inferno
+ID=3811990063 | gun=0 | name=Galil - Inferno
+ID=3811990063 | gun=0 | name=Galil - Inferno
+ID=381199007 | gun=0 | name=Galil - Pendulum of Fate
+ID=381199007 | gun=0 | name=Galil - Pendulum of Fate
+ID=381199007 | gun=0 | name=Galil - Pendulum of Fate
+ID=381199008 | gun=0 | name=Galil - Hellhound
+ID=381199008 | gun=0 | name=Galil - Hellhound
+ID=381199008 | gun=0 | name=Galil - Hellhound
+ID=381199009 | gun=0 | name=Galil - Blood Vengeance
+ID=381199009 | gun=0 | name=Galil - Blood Vengeance
+ID=381199009 | gun=0 | name=Galil - Blood Vengeance
+ID=381199010 | gun=0 | name=Galil - Reaper
+ID=3811990102 | gun=0 | name=Galil - Reaper
+ID=3811990103 | gun=0 | name=Galil - Reaper
+ID=3811990104 | gun=0 | name=Galil - Reaper
+ID=3811990105 | gun=0 | name=Galil - Reaper
+ID=3811990106 | gun=0 | name=Galil - Reaper
+ID=3811990107 | gun=0 | name=Galil - Reaper
+ID=381199011 | gun=0 | name=Galil - Celestial Vein
+ID=381199011 | gun=0 | name=Galil - Celestial Vein
+ID=381199011 | gun=0 | name=Galil - Celestial Vein
+ID=381199011 | gun=0 | name=Galil - Celestial Vein
+ID=381199011 | gun=0 | name=Galil - Celestial Vein
+ID=381199012 | gun=0 | name=Galil - Lava
+ID=381199012 | gun=0 | name=Galil - Lava
+ID=381199012 | gun=0 | name=Galil - Lava
+ID=381199013 | gun=0 | name=Galil - Glory
+ID=381199014 | gun=0 | name=Galil - Aurelian
+ID=381199014 | gun=0 | name=Galil - Aurelian
+ID=3811990140 | gun=0 | name=Galil - Aurelian
+ID=3811990141 | gun=0 | name=Galil - Aurelian
+ID=3811990142 | gun=0 | name=Galil - Aurelian
+ID=3811990142 | gun=0 | name=Galil - Aurelian
+ID=3811990142 | gun=0 | name=Galil - Aurelian
+ID=381199016 | gun=0 | name=Galil - Elizabeth
+ID=3811990162 | gun=0 | name=Galil - Elizabeth
+ID=3811990163 | gun=0 | name=Galil - Elizabeth
+ID=3811990164 | gun=0 | name=Galil - Elizabeth
+ID=3811990165 | gun=0 | name=Galil - Elizabeth
+ID=381199017 | gun=0 | name=Galil - Sunrise
+ID=381199017 | gun=0 | name=Galil - Sunrise
+ID=381199017 | gun=0 | name=Galil - Sunrise
+ID=381199018 | gun=0 | name=Galil - Extinction
+ID=381199018 | gun=0 | name=Galil - Extinction
+ID=381199018 | gun=0 | name=Galil - Extinction
+ID=381199019 | gun=0 | name=Galil - Frosthowl
+ID=381199019 | gun=0 | name=Galil - Frosthowl
+ID=381199019 | gun=0 | name=Galil - Frosthowl
+ID=381199019 | gun=0 | name=Galil - Frosthowl
+ID=381199019 | gun=0 | name=Galil - Frosthowl
+ID=381199020 | gun=0 | name=Galil - Pitch Hero
+ID=381199020 | gun=0 | name=Galil - Pitch Hero
+ID=381199020 | gun=0 | name=Galil - Pitch Hero
+ID=381199020 | gun=0 | name=Galil - Pitch Hero
+ID=381199020 | gun=0 | name=Galil - Pitch Hero
+ID=381199021 | gun=0 | name=Galil - Blight's Embrace
+ID=381199021 | gun=0 | name=Galil - Blight's Embrace
+ID=3811990210 | gun=0 | name=Galil - Blight's Embrace
+ID=3811990211 | gun=0 | name=Galil - Blight's Embrace
+ID=3811990212 | gun=0 | name=Galil - Blight's Embrace
+ID=3811990212 | gun=0 | name=Galil - Blight's Embrace
+ID=381199022 | gun=0 | name=Galil - Elysium
+ID=381199022 | gun=0 | name=Galil - Elysium
+ID=381199022 | gun=0 | name=Galil - Elysium
+ID=381199022 | gun=0 | name=Galil - Elysium
+ID=381199022 | gun=0 | name=Galil - Elysium
+ID=381199023 | gun=0 | name=Galil - Ruins
+ID=381199023 | gun=0 | name=Galil - Ruins
+ID=381199023 | gun=0 | name=Galil - Ruins
+ID=381199025 | gun=0 | name=Galil - Apocalypse
+ID=381199025 | gun=0 | name=Galil - Apocalypse
+ID=381199025 | gun=0 | name=Galil - Apocalypse
+ID=381199025 | gun=0 | name=Galil - Apocalypse
+ID=381199025 | gun=0 | name=Galil - Apocalypse
+ID=391199001 | gun=0 | name=QBZ95 - Venom
+ID=391199001 | gun=0 | name=QBZ95 - Venom
+ID=391199001 | gun=0 | name=QBZ95 - Venom
+ID=391199002 | gun=0 | name=QBZ95 - Overclocking
+ID=391199002 | gun=0 | name=QBZ95 - Overclocking
+ID=391199002 | gun=0 | name=QBZ95 - Overclocking
+ID=391199002 | gun=0 | name=QBZ95 - Overclocking
+ID=391199002 | gun=0 | name=QBZ95 - Overclocking
+ID=391199003 | gun=0 | name=QBZ95 - Celestial
+ID=391199003 | gun=0 | name=QBZ95 - Celestial
+ID=391199003 | gun=0 | name=QBZ95 - Celestial
+ID=391199004 | gun=0 | name=QBZ95 - Twilight
+ID=391199004 | gun=0 | name=QBZ95 - Twilight
+ID=391199004 | gun=0 | name=QBZ95 - Twilight
+ID=391199005 | gun=0 | name=QBZ95 - Undercurrent
+ID=391199005 | gun=0 | name=QBZ95 - Undercurrent
+ID=391199005 | gun=0 | name=QBZ95 - Undercurrent
+ID=391199006 | gun=0 | name=QBZ95 - Pendulum of Fate
+ID=391199006 | gun=0 | name=QBZ95 - Pendulum of Fate
+ID=391199006 | gun=0 | name=QBZ95 - Pendulum of Fate
+ID=391199007 | gun=0 | name=QBZ95 - Glacier
+ID=391199007 | gun=0 | name=QBZ95 - Glacier
+ID=391199007 | gun=0 | name=QBZ95 - Glacier
+ID=391199008 | gun=0 | name=QBZ95 - Specterstrike
+ID=391199008 | gun=0 | name=QBZ95 - Specterstrike
+ID=391199008 | gun=0 | name=QBZ95 - Specterstrike
+ID=391199009 | gun=0 | name=QBZ95 - Haunted Machine
+ID=391199009 | gun=0 | name=QBZ95 - Haunted Machine
+ID=391199009 | gun=0 | name=QBZ95 - Haunted Machine
+ID=391199009 | gun=0 | name=QBZ95 - Haunted Machine
+ID=391199009 | gun=0 | name=QBZ95 - Haunted Machine
+ID=391199010 | gun=0 | name=QBZ95 - EVA-01
+ID=3911990102 | gun=0 | name=QBZ95 - EVA-01
+ID=3911990103 | gun=0 | name=QBZ95 - EVA-01
+ID=3911990104 | gun=0 | name=QBZ95 - EVA-01
+ID=3911990105 | gun=0 | name=QBZ95 - EVA-01
+ID=3911990106 | gun=0 | name=QBZ95 - EVA-01
+ID=391199011 | gun=0 | name=QBZ95 - Glory
+ID=391199012 | gun=0 | name=QBZ95 - Whisper
+ID=3911990120 | gun=0 | name=QBZ95 - Whisper
+ID=3911990121 | gun=0 | name=QBZ95 - Whisper
+ID=3911990122 | gun=0 | name=QBZ95 - Whisper
+ID=3911990123 | gun=0 | name=QBZ95 - Whisper
+ID=3911990124 | gun=0 | name=QBZ95 - Whisper
+ID=391199013 | gun=0 | name=KAG-6 - Matrix
+ID=391199013 | gun=0 | name=KAG-6 - Matrix
+ID=3911990130 | gun=0 | name=KAG-6 - Matrix
+ID=3911990131 | gun=0 | name=KAG-6 - Matrix
+ID=3911990132 | gun=0 | name=KAG-6 - Matrix
+ID=3911990132 | gun=0 | name=KAG-6 - Matrix
+ID=3911990132 | gun=0 | name=KAG-6 - Matrix
+ID=391199014 | gun=0 | name=KAG-6 - Verdicube
+ID=391199014 | gun=0 | name=KAG-6 - Verdicube
+ID=3911990140 | gun=0 | name=KAG-6 - Verdicube
+ID=3911990141 | gun=0 | name=KAG-6 - Verdicube
+ID=3911990142 | gun=0 | name=KAG-6 - Verdicube
+ID=3911990142 | gun=0 | name=KAG-6 - Verdicube
+ID=3911990142 | gun=0 | name=KAG-6 - Verdicube
+ID=391199015 | gun=0 | name=QBZ95 - Seaside Serenade
+ID=3911990150 | gun=0 | name=QBZ95 - Seaside Serenade
+ID=3911990151 | gun=0 | name=QBZ95 - Seaside Serenade
+ID=3911990152 | gun=0 | name=QBZ95 - Seaside Serenade
+ID=3911990153 | gun=0 | name=QBZ95 - Seaside Serenade
+ID=3911990154 | gun=0 | name=QBZ95 - Seaside Serenade
+ID=391199016 | gun=0 | name=QBZ95 - Hakka no Togame
+ID=391199016 | gun=0 | name=QBZ95 - Hakka no Togame
+ID=3911990160 | gun=0 | name=QBZ95 - Hakka no Togame
+ID=3911990161 | gun=0 | name=QBZ95 - Hakka no Togame
+ID=3911990162 | gun=0 | name=QBZ95 - Hakka no Togame
+ID=391199017 | gun=0 | name=QBZ95 - JadeTempest
+ID=391199017 | gun=0 | name=QBZ95 - JadeTempest
+ID=391199017 | gun=0 | name=QBZ95 - JadeTempest
+ID=391199017 | gun=0 | name=QBZ95 - JadeTempest
+ID=391199017 | gun=0 | name=QBZ95 - JadeTempest
+ID=391199018 | gun=0 | name=QBZ95 - QuantumShell
+ID=391199018 | gun=0 | name=QBZ95 - QuantumShell
+ID=391199018 | gun=0 | name=QBZ95 - QuantumShell
+ID=391199018 | gun=0 | name=QBZ95 - QuantumShell
+ID=391199018 | gun=0 | name=QBZ95 - QuantumShell
+ID=391199020 | gun=0 | name=QBZ95 - Abyss Tentacle
+ID=391199021 | gun=0 | name=QBZ95 - Endless
+ID=391199021 | gun=0 | name=QBZ95 - Endless
+ID=391199021 | gun=0 | name=QBZ95 - Endless
+ID=391199021 | gun=0 | name=QBZ95 - Endless
+ID=391199021 | gun=0 | name=QBZ95 - Endless
+ID=391199023 | gun=0 | name=QBZ95 - Coffin of Eternal Darkness
+ID=391199023 | gun=0 | name=QBZ95 - Coffin of Eternal Darkness
+ID=391199023 | gun=0 | name=QBZ95 - Coffin of Eternal Darkness
+ID=391199023 | gun=0 | name=QBZ95 - Coffin of Eternal Darkness
+ID=391199024 | gun=0 | name=QBZ95 - Crimson Verdict
+ID=391199024 | gun=0 | name=QBZ95 - Crimson Verdict
+ID=391199024 | gun=0 | name=QBZ95 - Crimson Verdict
+ID=391199024 | gun=0 | name=QBZ95 - Crimson Verdict
+ID=391199024 | gun=0 | name=QBZ95 - Crimson Verdict
+ID=391199025 | gun=0 | name=QBZ95 - Genos
+ID=391199025 | gun=0 | name=QBZ95 - Genos
+ID=3911990250 | gun=0 | name=QBZ95 - Genos
+ID=3911990251 | gun=0 | name=QBZ95 - Genos
+ID=3911990252 | gun=0 | name=QBZ95 - Genos
+ID=391199026 | gun=0 | name=QBZ95 - Blood Vengeance
+ID=391199026 | gun=0 | name=QBZ95 - Blood Vengeance
+ID=391199026 | gun=0 | name=QBZ95 - Blood Vengeance
+ID=391199027 | gun=0 | name=QBZ95 - Penetrator
+ID=3911990270 | gun=0 | name=QBZ95 - Penetrator
+ID=3911990271 | gun=0 | name=QBZ95 - Penetrator
+ID=3911990272 | gun=0 | name=QBZ95 - Penetrator
+ID=3911990273 | gun=0 | name=QBZ95 - Penetrator
+ID=3911990273 | gun=0 | name=QBZ95 - Penetrator
+ID=3911990273 | gun=0 | name=QBZ95 - Penetrator
+ID=391199028 | gun=0 | name=QBZ95 - Rosso Corsa
+ID=3911990280 | gun=0 | name=QBZ95 - Rosso Corsa
+ID=3911990281 | gun=0 | name=QBZ95 - Rosso Corsa
+ID=3911990282 | gun=0 | name=QBZ95 - Rosso Corsa
+ID=3911990283 | gun=0 | name=QBZ95 - Rosso Corsa
+ID=3911990283 | gun=0 | name=QBZ95 - Rosso Corsa
+ID=3911990283 | gun=0 | name=QBZ95 - Rosso Corsa
+ID=391199029 | gun=0 | name=QBZ95 - Explorer
+ID=391199029 | gun=0 | name=QBZ95 - Explorer
+ID=391199029 | gun=0 | name=QBZ95 - Explorer
+ID=411199001 | gun=0 | name=RPK - Glacier
+ID=411199001 | gun=0 | name=RPK - Glacier
+ID=411199001 | gun=0 | name=RPK - Glacier
+ID=411199002 | gun=0 | name=RPK - Specterstrike
+ID=411199002 | gun=0 | name=RPK - Specterstrike
+ID=411199002 | gun=0 | name=RPK - Specterstrike
+ID=411199003 | gun=0 | name=RPK - Infernal
+ID=411199003 | gun=0 | name=RPK - Infernal
+ID=411199003 | gun=0 | name=RPK - Infernal
+ID=411199004 | gun=0 | name=RPK - Glory
+ID=411199005 | gun=0 | name=RPK - Orange Storm
+ID=411199006 | gun=0 | name=RPK - Heatwire
+ID=411199006 | gun=0 | name=RPK - Heatwire
+ID=411199006 | gun=0 | name=RPK - Heatwire
+ID=411199006 | gun=0 | name=RPK - Heatwire
+ID=411199006 | gun=0 | name=RPK - Heatwire
+ID=411199009 | gun=0 | name=RPK - Iridian
+ID=411199009 | gun=0 | name=RPK - Iridian
+ID=411199009 | gun=0 | name=RPK - Iridian
+ID=411199009 | gun=0 | name=RPK - Iridian
+ID=411199009 | gun=0 | name=RPK - Iridian
+ID=411199010 | gun=0 | name=RPK - 星座（占位）
+ID=411199010 | gun=0 | name=RPK - 星座（占位）
+ID=411199010 | gun=0 | name=RPK - 星座（占位）
+ID=411199010 | gun=0 | name=RPK - 星座（占位）
+ID=411199010 | gun=0 | name=RPK - 星座（占位）
+ID=411199011 | gun=0 | name=RPK - Vermilion Silence
+ID=411199011 | gun=0 | name=RPK - Vermilion Silence
+ID=411199011 | gun=0 | name=RPK - Vermilion Silence
+ID=411199011 | gun=0 | name=RPK - Vermilion Silence
+ID=411199011 | gun=0 | name=RPK - Vermilion Silence
+ID=411199012 | gun=0 | name=RPK - Warrior
+ID=411199012 | gun=0 | name=RPK - Warrior
+ID=411199012 | gun=0 | name=RPK - Warrior
+ID=411199012 | gun=0 | name=RPK - Warrior
+ID=411199012 | gun=0 | name=RPK - Warrior
+ID=411199014 | gun=0 | name=RPK - Flourish
+ID=411199014 | gun=0 | name=RPK - Flourish
+ID=4111990140 | gun=0 | name=RPK - Flourish
+ID=4111990141 | gun=0 | name=RPK - Flourish
+ID=4111990142 | gun=0 | name=RPK - Flourish
+ID=4111990142 | gun=0 | name=RPK - Flourish
+ID=411199015 | gun=0 | name=RPK - Evergreen
+ID=411199015 | gun=0 | name=RPK - Evergreen
+ID=4111990150 | gun=0 | name=RPK - Evergreen
+ID=4111990151 | gun=0 | name=RPK - Evergreen
+ID=4111990152 | gun=0 | name=RPK - Evergreen
+ID=4111990152 | gun=0 | name=RPK - Evergreen
+ID=441199002 | gun=0 | name=Spear - Pendulum of Fate
+ID=441199002 | gun=0 | name=Spear - Pendulum of Fate
+ID=441199002 | gun=0 | name=Spear - Pendulum of Fate
+ID=441199003 | gun=0 | name=Spear - Dreadbind
+ID=441199003 | gun=0 | name=Spear - Dreadbind
+ID=441199003 | gun=0 | name=Spear - Dreadbind
+ID=441199003 | gun=0 | name=Spear - Dreadbind
+ID=441199003 | gun=0 | name=Spear - Dreadbind
+ID=441199004 | gun=0 | name=Spear - Venom
+ID=441199004 | gun=0 | name=Spear - Venom
+ID=441199004 | gun=0 | name=Spear - Venom
+ID=441199005 | gun=0 | name=Spear - Glory
+ID=441199006 | gun=0 | name=Spear - Specterstrike
+ID=441199006 | gun=0 | name=Spear - Specterstrike
+ID=441199006 | gun=0 | name=Spear - Specterstrike
+ID=441199007 | gun=0 | name=Spear - Relic
+ID=441199007 | gun=0 | name=Spear - Relic
+ID=4411990070 | gun=0 | name=Spear - Relic
+ID=4411990071 | gun=0 | name=Spear - Relic
+ID=4411990072 | gun=0 | name=Spear - Relic
+ID=4411990072 | gun=0 | name=Spear - Relic
+ID=441199008 | gun=0 | name=Spear - Bonedusk
+ID=441199008 | gun=0 | name=Spear - Bonedusk
+ID=4411990080 | gun=0 | name=Spear - Bonedusk
+ID=4411990081 | gun=0 | name=Spear - Bonedusk
+ID=4411990082 | gun=0 | name=Spear - Bonedusk
+ID=4411990082 | gun=0 | name=Spear - Bonedusk
+ID=441199009 | gun=0 | name=Spear - Iridian
+ID=441199009 | gun=0 | name=Spear - Iridian
+ID=441199009 | gun=0 | name=Spear - Iridian
+ID=441199009 | gun=0 | name=Spear - Iridian
+ID=441199009 | gun=0 | name=Spear - Iridian
+ID=441199010 | gun=0 | name=Spear - Glacier
+ID=441199010 | gun=0 | name=Spear - Glacier
+ID=441199010 | gun=0 | name=Spear - Glacier
+ID=441199011 | gun=0 | name=Spear - Hellhound
+ID=441199011 | gun=0 | name=Spear - Hellhound
+ID=441199011 | gun=0 | name=Spear - Hellhound
+ID=441199012 | gun=0 | name=Spear - Freeze
+ID=4411990120 | gun=0 | name=Spear - Freeze
+ID=4411990121 | gun=0 | name=Spear - Freeze
+ID=4411990122 | gun=0 | name=Spear - Freeze
+ID=4411990123 | gun=0 | name=Spear - Freeze
+ID=4411990123 | gun=0 | name=Spear - Freeze
+ID=4411990123 | gun=0 | name=Spear - Freeze
+ID=441199013 | gun=0 | name=Spear - Reign
+ID=4411990130 | gun=0 | name=Spear - Reign
+ID=4411990131 | gun=0 | name=Spear - Reign
+ID=4411990132 | gun=0 | name=Spear - Reign
+ID=4411990133 | gun=0 | name=Spear - Reign
+ID=4411990133 | gun=0 | name=Spear - Reign
+ID=4411990133 | gun=0 | name=Spear - Reign
+ID=441199014 | gun=0 | name=Spear - Ship Shadow
+ID=441199014 | gun=0 | name=Spear - Ship Shadow
+ID=441199014 | gun=0 | name=Spear - Ship Shadow
+ID=441199014 | gun=0 | name=Spear - Ship Shadow
+ID=441199014 | gun=0 | name=Spear - Ship Shadow
+ID=441199015 | gun=0 | name=Spear - Crimson Verdict
+ID=441199015 | gun=0 | name=Spear - Crimson Verdict
+ID=441199015 | gun=0 | name=Spear - Crimson Verdict
+ID=441199015 | gun=0 | name=Spear - Crimson Verdict
+ID=441199015 | gun=0 | name=Spear - Crimson Verdict
+ID=441199017 | gun=0 | name=Spear - Terrible Tornado
+ID=441199017 | gun=0 | name=Spear - Terrible Tornado
+ID=4411990170 | gun=0 | name=Spear - Terrible Tornado
+ID=4411990171 | gun=0 | name=Spear - Terrible Tornado
+ID=4411990172 | gun=0 | name=Spear - Terrible Tornado
+ID=511199001 | gun=0 | name=HK416 - Hellhound
+ID=511199001 | gun=0 | name=HK416 - Hellhound
+ID=511199001 | gun=0 | name=HK416 - Hellhound
+ID=511199002 | gun=0 | name=HK416 - The Invincible Mikey
+ID=511199002 | gun=0 | name=HK416 - The Invincible Mikey
+ID=5111990020 | gun=0 | name=HK416 - The Invincible Mikey
+ID=5111990021 | gun=0 | name=HK416 - The Invincible Mikey
+ID=5111990022 | gun=0 | name=HK416 - The Invincible Mikey
+ID=511199003 | gun=0 | name=HK416 - Neural Calculus
+ID=511199003 | gun=0 | name=HK416 - Neural Calculus
+ID=511199003 | gun=0 | name=HK416 - Neural Calculus
+ID=511199003 | gun=0 | name=HK416 - Neural Calculus
+ID=511199003 | gun=0 | name=HK416 - Neural Calculus
+ID=511199005 | gun=0 | name=HK416 - Copperhead
+ID=511199005 | gun=0 | name=HK416 - Copperhead
+ID=511199005 | gun=0 | name=HK416 - Copperhead
+ID=511199005 | gun=0 | name=HK416 - Copperhead
+ID=511199005 | gun=0 | name=HK416 - Copperhead
+ID=511199007 | gun=0 | name=HK416 - Undercurrent
+ID=511199007 | gun=0 | name=HK416 - Undercurrent
+ID=511199007 | gun=0 | name=HK416 - Undercurrent
+ID=511199009 | gun=0 | name=HK416 - Sunrise
+ID=511199009 | gun=0 | name=HK416 - Sunrise
+ID=511199009 | gun=0 | name=HK416 - Sunrise
+ID=511199010 | gun=0 | name=HK416 - Splashes
+ID=511199010 | gun=0 | name=HK416 - Splashes
+ID=511199010 | gun=0 | name=HK416 - Splashes
+ID=511199010 | gun=0 | name=HK416 - Splashes
+ID=511199010 | gun=0 | name=HK416 - Splashes
+ID=511199011 | gun=0 | name=HK416 - Lava
+ID=511199011 | gun=0 | name=HK416 - Lava
+ID=511199011 | gun=0 | name=HK416 - Lava
+ID=551199001 | gun=0 | name=G36 - Explorer
+ID=551199001 | gun=0 | name=G36 - Explorer
+ID=551199001 | gun=0 | name=G36 - Explorer
+ID=81100001 | gun=0 | name=Vector - Shark Wrath
+ID=171100003 | gun=0 | name=INP-9 - Sakura
+ID=81100002 | gun=0 | name=Vector - Cordon
+ID=171100002 | gun=0 | name=INP-9 - Floral
+ID=3016 | gun=0 | name=URB - Scribble
+ID=161100002 | gun=0 | name=URB - Radiant
+ID=161100001 | gun=0 | name=URB - Silver Blade
+ID=161100003 | gun=0 | name=URB - Leopard
+ID=81100003 | gun=0 | name=Vector - Viper
+ID=171100004 | gun=0 | name=INP-9 - Emerald Shadow
+ID=241100001 | gun=0 | name=P90 - Cryomancer
+ID=161100004 | gun=0 | name=URB - Macabre Delight
+ID=81100005 | gun=0 | name=Vector - Rock and Roll Spirit
+ID=161100006 | gun=0 | name=URB - Misty Horizon
+ID=81100004 | gun=0 | name=Vector - Violet Wraith
+ID=171100005 | gun=0 | name=INP-9 - Violet Wraith
+ID=161100002 | gun=0 | name=URB - Radiant
+ID=161100002 | gun=0 | name=URB - Radiant
+ID=161100002 | gun=0 | name=URB - Radiant
+ID=161100002 | gun=0 | name=URB - Radiant
+ID=241100002 | gun=0 | name=P90 - Blood Crystal
+ID=241100002 | gun=0 | name=P90 - Blood Crystal
+ID=241100002 | gun=0 | name=P90 - Blood Crystal
+ID=241100002 | gun=0 | name=P90 - Blood Crystal
+ID=241100002 | gun=0 | name=P90 - Blood Crystal
+ID=161100005 | gun=0 | name=URB - Fiery Passion
+ID=161100007 | gun=0 | name=URB - Tropical Forest
+ID=171100006 | gun=0 | name=INP-9 - Holiday Spirit
+ID=161100008 | gun=0 | name=URB - Neko
+ID=81100006 | gun=0 | name=Vector - Aquarium
+ID=81100007 | gun=0 | name=Vector - Galaxy
+ID=161100009 | gun=0 | name=URB - Galaxy
+ID=161100008 | gun=0 | name=URB - Neko
+ID=161100008 | gun=0 | name=URB - Neko
+ID=171100008 | gun=0 | name=INP-9 - Moonlit City
+ID=251100001 | gun=0 | name=VSS - Ronin
+ID=81100006 | gun=0 | name=Vector - Aquarium
+ID=81100006 | gun=0 | name=Vector - Aquarium
+ID=241100004 | gun=0 | name=P90 - Nebula
+ID=241100004 | gun=0 | name=P90 - Nebula
+ID=241100004 | gun=0 | name=P90 - Nebula
+ID=171100009 | gun=0 | name=INP-9 - Power Surge
+ID=241100005 | gun=0 | name=P90 - Dragon Scale
+ID=161100010 | gun=0 | name=URB - Neon
+ID=161100010 | gun=0 | name=URB - Neon
+ID=161100010 | gun=0 | name=URB - Neon
+ID=81100008 | gun=0 | name=Vector - Tiger
+ID=81100009 | gun=0 | name=Vector - Deadly Neon
+ID=81100010 | gun=0 | name=Vector - Mercury
+ID=171100010 | gun=0 | name=INP-9 - Frostbite
+ID=21100001 | gun=0 | name=MP5 - Lava
+ID=161100011 | gun=0 | name=URB - Glacier
+ID=161100011 | gun=0 | name=URB - Glacier
+ID=161100011 | gun=0 | name=URB - Glacier
+ID=81100011 | gun=0 | name=Vector - Glory
+ID=171100011 | gun=0 | name=INP-9 - Haunted
+ID=171100011 | gun=0 | name=INP-9 - Haunted
+ID=171100011 | gun=0 | name=INP-9 - Haunted
+ID=241100006 | gun=0 | name=P90 - Blight's Embrace
+ID=161100012 | gun=0 | name=URB - Lightning Coil
+ID=161100012 | gun=0 | name=URB - Lightning Coil
+ID=161100012 | gun=0 | name=URB - Lightning Coil
+ID=241100006 | gun=0 | name=P90 - Blight's Embrace
+ID=241100006 | gun=0 | name=P90 - Blight's Embrace
+ID=21100002 | gun=0 | name=MP5 - Turbocharge
+ID=21100002 | gun=0 | name=MP5 - Turbocharge
+ID=21100002 | gun=0 | name=MP5 - Turbocharge
+ID=21100002 | gun=0 | name=MP5 - Turbocharge
+ID=21100002 | gun=0 | name=MP5 - Turbocharge
+ID=81100012 | gun=0 | name=Vector - Lava
+ID=81100012 | gun=0 | name=Vector - Lava
+ID=81100012 | gun=0 | name=Vector - Lava
+ID=21100003 | gun=0 | name=MP5 - Quantum Grid
+ID=21100003 | gun=0 | name=MP5 - Quantum Grid
+ID=21100003 | gun=0 | name=MP5 - Quantum Grid
+ID=171100012 | gun=0 | name=INP-9 - Vicious Beast
+ID=171100012 | gun=0 | name=INP-9 - Vicious Beast
+ID=171100012 | gun=0 | name=INP-9 - Vicious Beast
+ID=241100007 | gun=0 | name=P90 - Iridescent
+ID=241100007 | gun=0 | name=P90 - Iridescent
+ID=241100007 | gun=0 | name=P90 - Iridescent
+ID=241100012 | gun=0 | name=P90 - Empyrean
+ID=241100012 | gun=0 | name=P90 - Empyrean
+ID=241100008 | gun=0 | name=P90 - Empyrean
+ID=241100009 | gun=0 | name=P90 - Empyrean
+ID=241100010 | gun=0 | name=P90 - Empyrean
+ID=241100010 | gun=0 | name=P90 - Empyrean
+ID=241100011 | gun=0 | name=P90 - Elysian
+ID=241100011 | gun=0 | name=P90 - Elysian
+ID=241100011 | gun=0 | name=P90 - Elysian
+ID=241100011 | gun=0 | name=P90 - Elysian
+ID=241100011 | gun=0 | name=P90 - Elysian
+ID=241100011 | gun=0 | name=P90 - Elysian
+ID=21100004 | gun=0 | name=MP5 - Glacier
+ID=21100004 | gun=0 | name=MP5 - Glacier
+ID=21100004 | gun=0 | name=MP5 - Glacier
+ID=161100013 | gun=0 | name=URB - Lava
+ID=161100013 | gun=0 | name=URB - Lava
+ID=161100013 | gun=0 | name=URB - Lava
+ID=21100005 | gun=0 | name=MP5 - Payday
+ID=21100005 | gun=0 | name=MP5 - Payday
+ID=21100005 | gun=0 | name=MP5 - Payday
+ID=171100014 | gun=0 | name=INP-9 - Molten Core
+ID=171100014 | gun=0 | name=INP-9 - Molten Core
+ID=171100014 | gun=0 | name=INP-9 - Molten Core
+ID=171100014 | gun=0 | name=INP-9 - Molten Core
+ID=171100014 | gun=0 | name=INP-9 - Molten Core
+ID=171100013 | gun=0 | name=INP-9 - Glacier
+ID=171100013 | gun=0 | name=INP-9 - Glacier
+ID=171100013 | gun=0 | name=INP-9 - Glacier
+ID=21100006 | gun=0 | name=MP5 - Singularity
+ID=21100006 | gun=0 | name=MP5 - Singularity
+ID=21100006 | gun=0 | name=MP5 - Singularity
+ID=241100013 | gun=0 | name=P90 - Molten Core
+ID=241100013 | gun=0 | name=P90 - Molten Core
+ID=241100013 | gun=0 | name=P90 - Molten Core
+ID=241100013 | gun=0 | name=P90 - Molten Core
+ID=241100013 | gun=0 | name=P90 - Molten Core
+ID=81100013 | gun=0 | name=Vector - Pendulum of Fate
+ID=81100013 | gun=0 | name=Vector - Pendulum of Fate
+ID=81100013 | gun=0 | name=Vector - Pendulum of Fate
+ID=161100014 | gun=0 | name=URB - Infernal
+ID=161100014 | gun=0 | name=URB - Infernal
+ID=161100014 | gun=0 | name=URB - Infernal
+ID=21100007 | gun=0 | name=MP5 - Cataclysm
+ID=21100007 | gun=0 | name=MP5 - Cataclysm
+ID=21100007 | gun=0 | name=MP5 - Cataclysm
+ID=21100007 | gun=0 | name=MP5 - Cataclysm
+ID=21100007 | gun=0 | name=MP5 - Cataclysm
+ID=241100014 | gun=0 | name=P90 - Venom
+ID=241100014 | gun=0 | name=P90 - Venom
+ID=241100014 | gun=0 | name=P90 - Venom
+ID=21100008 | gun=0 | name=MP5 - Twilight
+ID=21100008 | gun=0 | name=MP5 - Twilight
+ID=21100008 | gun=0 | name=MP5 - Twilight
+ID=161100015 | gun=0 | name=URB - Impaler
+ID=161100015 | gun=0 | name=URB - Impaler
+ID=161100015 | gun=0 | name=URB - Impaler
+ID=81100014 | gun=0 | name=Vector - Gilded
+ID=81100014 | gun=0 | name=Vector - Gilded
+ID=81100014 | gun=0 | name=Vector - Gilded
+ID=81100014 | gun=0 | name=Vector - Gilded
+ID=81100014 | gun=0 | name=Vector - Gilded
+ID=171100015 | gun=0 | name=INP-9 - Chasm
+ID=171100015 | gun=0 | name=INP-9 - Chasm
+ID=171100015 | gun=0 | name=INP-9 - Chasm
+ID=21100011 | gun=0 | name=MP5 - Starlitscar
+ID=21100011 | gun=0 | name=MP5 - Starlitscar
+ID=21100011 | gun=0 | name=MP5 - Starlitscar
+ID=21100011 | gun=0 | name=MP5 - Starlitscar
+ID=21100011 | gun=0 | name=MP5 - Starlitscar
+ID=21100011 | gun=0 | name=MP5 - Starlitscar
+ID=161199001 | gun=0 | name=URB - Ruins
+ID=161199001 | gun=0 | name=URB - Ruins
+ID=161199001 | gun=0 | name=URB - Ruins
+ID=161199002 | gun=0 | name=URB - FOX
+ID=161199002 | gun=0 | name=URB - FOX
+ID=161199002 | gun=0 | name=URB - FOX
+ID=161199003 | gun=0 | name=URB - Venom
+ID=161199003 | gun=0 | name=URB - Venom
+ID=161199003 | gun=0 | name=URB - Venom
+ID=161199004 | gun=0 | name=URB - Asura
+ID=161199004 | gun=0 | name=URB - Asura
+ID=161199004 | gun=0 | name=URB - Asura
+ID=161199004 | gun=0 | name=URB - Asura
+ID=161199004 | gun=0 | name=URB - Asura
+ID=161199005 | gun=0 | name=URB - Glory
+ID=161199006 | gun=0 | name=URB - Castle Adventure
+ID=161199006 | gun=0 | name=URB - Castle Adventure
+ID=161199006 | gun=0 | name=URB - Castle Adventure
+ID=161199006 | gun=0 | name=URB - Castle Adventure
+ID=161199006 | gun=0 | name=URB - Castle Adventure
+ID=161199007 | gun=0 | name=URB - Blood Vengeance
+ID=161199007 | gun=0 | name=URB - Blood Vengeance
+ID=161199007 | gun=0 | name=URB - Blood Vengeance
+ID=161199008 | gun=0 | name=URB - Hellhound
+ID=161199008 | gun=0 | name=URB - Hellhound
+ID=161199008 | gun=0 | name=URB - Hellhound
+ID=161199009 | gun=0 | name=URB - Evolved Viper
+ID=161199009 | gun=0 | name=URB - Evolved Viper
+ID=161199009 | gun=0 | name=URB - Evolved Viper
+ID=161199009 | gun=0 | name=URB - Evolved Viper
+ID=161199009 | gun=0 | name=URB - Evolved Viper
+ID=161199010 | gun=0 | name=URB - Ethereal Blue
+ID=161199010 | gun=0 | name=URB - Ethereal Blue
+ID=161199010 | gun=0 | name=URB - Ethereal Blue
+ID=161199012 | gun=0 | name=URB - Undercurrent
+ID=161199012 | gun=0 | name=URB - Undercurrent
+ID=161199012 | gun=0 | name=URB - Undercurrent
+ID=161199013 | gun=0 | name=URB - Twilight
+ID=161199013 | gun=0 | name=URB - Twilight
+ID=161199013 | gun=0 | name=URB - Twilight
+ID=161199015 | gun=0 | name=URB - Neon Shard
+ID=161199015 | gun=0 | name=URB - Neon Shard
+ID=161199015 | gun=0 | name=URB - Neon Shard
+ID=161199015 | gun=0 | name=URB - Neon Shard
+ID=161199015 | gun=0 | name=URB - Neon Shard
+ID=161199016 | gun=0 | name=URB - Dreamy Ocean
+ID=171199001 | gun=0 | name=INP-9 - Turbulence
+ID=171199001 | gun=0 | name=INP-9 - Turbulence
+ID=171199001 | gun=0 | name=INP-9 - Turbulence
+ID=171199002 | gun=0 | name=INP-9 - Lava
+ID=171199002 | gun=0 | name=INP-9 - Lava
+ID=171199002 | gun=0 | name=INP-9 - Lava
+ID=171199003 | gun=0 | name=INP-9 - Venom
+ID=171199003 | gun=0 | name=INP-9 - Venom
+ID=171199003 | gun=0 | name=INP-9 - Venom
+ID=171199004 | gun=0 | name=INP-9 - Glory
+ID=171199005 | gun=0 | name=INP-9 - Dragon Wrath
+ID=171199005 | gun=0 | name=INP-9 - Dragon Wrath
+ID=171199005 | gun=0 | name=INP-9 - Dragon Wrath
+ID=171199005 | gun=0 | name=INP-9 - Dragon Wrath
+ID=171199005 | gun=0 | name=INP-9 - Dragon Wrath
+ID=171199006 | gun=0 | name=INP-9 - Ice & Fire Clash
+ID=171199006 | gun=0 | name=INP-9 - Ice & Fire Clash
+ID=171199006 | gun=0 | name=INP-9 - Ice & Fire Clash
+ID=171199006 | gun=0 | name=INP-9 - Ice & Fire Clash
+ID=171199006 | gun=0 | name=INP-9 - Ice & Fire Clash
+ID=81100015 | gun=0 | name=Vector - Shadowdrake
+ID=81100015 | gun=0 | name=Vector - Shadowdrake
+ID=81100018 | gun=0 | name=Vector - Shadowdrake
+ID=81100016 | gun=0 | name=Vector - Shadowdrake
+ID=81199007 | gun=0 | name=Vector - Shadowdrake
+ID=81199007 | gun=0 | name=Vector - Shadowdrake
+ID=171199010 | gun=0 | name=INP-9 - Medal of Honor
+ID=171199011 | gun=0 | name=INP-9 - Pendulum of Fate
+ID=171199011 | gun=0 | name=INP-9 - Pendulum of Fate
+ID=171199011 | gun=0 | name=INP-9 - Pendulum of Fate
+ID=171199012 | gun=0 | name=INP-9 - Blood Vengeance
+ID=171199012 | gun=0 | name=INP-9 - Blood Vengeance
+ID=171199012 | gun=0 | name=INP-9 - Blood Vengeance
+ID=171199013 | gun=0 | name=INP-9 - Arcade Era
+ID=171199013 | gun=0 | name=INP-9 - Arcade Era
+ID=171199013 | gun=0 | name=INP-9 - Arcade Era
+ID=171199013 | gun=0 | name=INP-9 - Arcade Era
+ID=171199013 | gun=0 | name=INP-9 - Arcade Era
+ID=171199014 | gun=0 | name=INP-9 - Specterstrike
+ID=171199014 | gun=0 | name=INP-9 - Specterstrike
+ID=171199014 | gun=0 | name=INP-9 - Specterstrike
+ID=171199017 | gun=0 | name=INP-9 - Dreamy Ocean
+ID=171199018 | gun=0 | name=INP-9 - Heatwire
+ID=171199018 | gun=0 | name=INP-9 - Heatwire
+ID=171199018 | gun=0 | name=INP-9 - Heatwire
+ID=171199018 | gun=0 | name=INP-9 - Heatwire
+ID=171199018 | gun=0 | name=INP-9 - Heatwire
+ID=171199019 | gun=0 | name=INP-9 - Celestial
+ID=171199019 | gun=0 | name=INP-9 - Celestial
+ID=171199019 | gun=0 | name=INP-9 - Celestial
+ID=171199020 | gun=0 | name=INP-9 - Golden Elegy
+ID=171199020 | gun=0 | name=INP-9 - Golden Elegy
+ID=1711990200 | gun=0 | name=INP-9 - Golden Elegy
+ID=1711990201 | gun=0 | name=INP-9 - Golden Elegy
+ID=1711990202 | gun=0 | name=INP-9 - Golden Elegy
+ID=1711990202 | gun=0 | name=INP-9 - Golden Elegy
+ID=171199021 | gun=0 | name=INP-9 - Immortal Lament
+ID=171199021 | gun=0 | name=INP-9 - Immortal Lament
+ID=1711990210 | gun=0 | name=INP-9 - Immortal Lament
+ID=1711990211 | gun=0 | name=INP-9 - Immortal Lament
+ID=1711990212 | gun=0 | name=INP-9 - Immortal Lament
+ID=1711990212 | gun=0 | name=INP-9 - Immortal Lament
+ID=241199001 | gun=0 | name=P90 - Glory
+ID=241199002 | gun=0 | name=P90 - Haunted House
+ID=241199002 | gun=0 | name=P90 - Haunted House
+ID=241199002 | gun=0 | name=P90 - Haunted House
+ID=241199003 | gun=0 | name=P90 - Glacier
+ID=241199003 | gun=0 | name=P90 - Glacier
+ID=241199003 | gun=0 | name=P90 - Glacier
+ID=241199004 | gun=0 | name=P90 - Phantomrift
+ID=241199004 | gun=0 | name=P90 - Phantomrift
+ID=241199004 | gun=0 | name=P90 - Phantomrift
+ID=241199004 | gun=0 | name=P90 - Phantomrift
+ID=241199004 | gun=0 | name=P90 - Phantomrift
+ID=241199005 | gun=0 | name=P90 - White Wolf
+ID=241199006 | gun=0 | name=P90 - Lava
+ID=241199006 | gun=0 | name=P90 - Lava
+ID=241199006 | gun=0 | name=P90 - Lava
+ID=241199007 | gun=0 | name=P90 - Hellhound
+ID=241199007 | gun=0 | name=P90 - Hellhound
+ID=241199007 | gun=0 | name=P90 - Hellhound
+ID=241199008 | gun=0 | name=P90 - Metal
+ID=241199008 | gun=0 | name=P90 - Metal
+ID=241199008 | gun=0 | name=P90 - Metal
+ID=241199008 | gun=0 | name=P90 - Metal
+ID=241199008 | gun=0 | name=P90 - Metal
+ID=241199009 | gun=0 | name=P90 - Specterstrike
+ID=241199009 | gun=0 | name=P90 - Specterstrike
+ID=241199009 | gun=0 | name=P90 - Specterstrike
+ID=241199010 | gun=0 | name=P90 - Pendulum of Fate
+ID=241199010 | gun=0 | name=P90 - Pendulum of Fate
+ID=241199010 | gun=0 | name=P90 - Pendulum of Fate
+ID=241199011 | gun=0 | name=P90 - Abyss
+ID=241199011 | gun=0 | name=P90 - Abyss
+ID=241199011 | gun=0 | name=P90 - Abyss
+ID=241199012 | gun=0 | name=P90 - Infernal
+ID=241199012 | gun=0 | name=P90 - Infernal
+ID=241199012 | gun=0 | name=P90 - Infernal
+ID=241199013 | gun=0 | name=P90 - Scarlet Castle
+ID=241199013 | gun=0 | name=P90 - Scarlet Castle
+ID=241199013 | gun=0 | name=P90 - Scarlet Castle
+ID=241199014 | gun=0 | name=P90 - Fang Pumpkin
+ID=241199014 | gun=0 | name=P90 - Fang Pumpkin
+ID=241199014 | gun=0 | name=P90 - Fang Pumpkin
+ID=241199014 | gun=0 | name=P90 - Fang Pumpkin
+ID=241199014 | gun=0 | name=P90 - Fang Pumpkin
+ID=241199015 | gun=0 | name=P90 - Neon Shard
+ID=241199015 | gun=0 | name=P90 - Neon Shard
+ID=241199015 | gun=0 | name=P90 - Neon Shard
+ID=241199015 | gun=0 | name=P90 - Neon Shard
+ID=241199015 | gun=0 | name=P90 - Neon Shard
+ID=241199016 | gun=0 | name=P90 - Ruins
+ID=241199016 | gun=0 | name=P90 - Ruins
+ID=241199016 | gun=0 | name=P90 - Ruins
+ID=241199017 | gun=0 | name=P90 - Sunrise
+ID=241199017 | gun=0 | name=P90 - Sunrise
+ID=241199017 | gun=0 | name=P90 - Sunrise
+ID=241199018 | gun=0 | name=P90 - Maestro
+ID=241199018 | gun=0 | name=P90 - Maestro
+ID=2411990180 | gun=0 | name=P90 - Maestro
+ID=2411990181 | gun=0 | name=P90 - Maestro
+ID=2411990182 | gun=0 | name=P90 - Maestro
+ID=2411990182 | gun=0 | name=P90 - Maestro
+ID=241199019 | gun=0 | name=P90 - King of the World
+ID=241199019 | gun=0 | name=P90 - King of the World
+ID=2411990190 | gun=0 | name=P90 - King of the World
+ID=2411990191 | gun=0 | name=P90 - King of the World
+ID=2411990192 | gun=0 | name=P90 - King of the World
+ID=2411990192 | gun=0 | name=P90 - King of the World
+ID=241199020 | gun=0 | name=P90 - Rising Tide
+ID=241199020 | gun=0 | name=P90 - Rising Tide
+ID=241199020 | gun=0 | name=P90 - Rising Tide
+ID=351199001 | gun=0 | name=Uzi - Blood Vengeance
+ID=351199001 | gun=0 | name=Uzi - Blood Vengeance
+ID=351199001 | gun=0 | name=Uzi - Blood Vengeance
+ID=351199002 | gun=0 | name=Uzi - Specterstrike
+ID=351199002 | gun=0 | name=Uzi - Specterstrike
+ID=351199002 | gun=0 | name=Uzi - Specterstrike
+ID=351199003 | gun=0 | name=Uzi - Jadespike
+ID=351199003 | gun=0 | name=Uzi - Jadespike
+ID=351199003 | gun=0 | name=Uzi - Jadespike
+ID=351199003 | gun=0 | name=Uzi - Jadespike
+ID=351199003 | gun=0 | name=Uzi - Jadespike
+ID=351199004 | gun=0 | name=Uzi - Undercurrent
+ID=351199004 | gun=0 | name=Uzi - Undercurrent
+ID=351199004 | gun=0 | name=Uzi - Undercurrent
+ID=3511990050 | gun=0 | name=Uzi - Star Chaser
+ID=3511990050 | gun=0 | name=Uzi - Star Chaser
+ID=3511990051 | gun=0 | name=Uzi - Star Chaser
+ID=3511990052 | gun=0 | name=Uzi - Star Chaser
+ID=351199005 | gun=0 | name=Uzi - Star Chaser
+ID=351199005 | gun=0 | name=Uzi - Star Chaser
+ID=3511990060 | gun=0 | name=Uzi - Holy Crown
+ID=3511990060 | gun=0 | name=Uzi - Holy Crown
+ID=3511990061 | gun=0 | name=Uzi - Holy Crown
+ID=3511990062 | gun=0 | name=Uzi - Holy Crown
+ID=351199006 | gun=0 | name=Uzi - Holy Crown
+ID=351199006 | gun=0 | name=Uzi - Holy Crown
+ID=351199007 | gun=0 | name=Uzi - Glacier
+ID=351199007 | gun=0 | name=Uzi - Glacier
+ID=351199007 | gun=0 | name=Uzi - Glacier
+ID=351199008 | gun=0 | name=Uzi - Cataclysm
+ID=351199008 | gun=0 | name=Uzi - Cataclysm
+ID=351199008 | gun=0 | name=Uzi - Cataclysm
+ID=351199008 | gun=0 | name=Uzi - Cataclysm
+ID=351199008 | gun=0 | name=Uzi - Cataclysm
+ID=351199009 | gun=0 | name=Uzi - Amber
+ID=351199009 | gun=0 | name=Uzi - Amber
+ID=351199009 | gun=0 | name=Uzi - Amber
+ID=351199010 | gun=0 | name=UZI - Fashion Arcade
+ID=351199010 | gun=0 | name=UZI - Fashion Arcade
+ID=351199010 | gun=0 | name=UZI - Fashion Arcade
+ID=351199010 | gun=0 | name=UZI - Fashion Arcade
+ID=351199010 | gun=0 | name=UZI - Fashion Arcade
+ID=351199011 | gun=0 | name=Uzi - Glory
+ID=351199012 | gun=0 | name=Uzi - Scorpius
+ID=351199012 | gun=0 | name=Uzi - Scorpius
+ID=3511990120 | gun=0 | name=Uzi - Scorpius
+ID=3511990121 | gun=0 | name=Uzi - Scorpius
+ID=3511990122 | gun=0 | name=Uzi - Scorpius
+ID=3511990122 | gun=0 | name=Uzi - Scorpius
+ID=351199013 | gun=0 | name=Uzi - Icescorp
+ID=351199013 | gun=0 | name=Uzi - Icescorp
+ID=3511990130 | gun=0 | name=Uzi - Icescorp
+ID=3511990131 | gun=0 | name=Uzi - Icescorp
+ID=3511990132 | gun=0 | name=Uzi - Icescorp
+ID=3511990132 | gun=0 | name=Uzi - Icescorp
+ID=351199014 | gun=0 | name=Uzi - Zangetsu
+ID=351199014 | gun=0 | name=Uzi - Zangetsu
+ID=3511990140 | gun=0 | name=Uzi - Zangetsu
+ID=3511990141 | gun=0 | name=Uzi - Zangetsu
+ID=3511990142 | gun=0 | name=Uzi - Zangetsu
+ID=351199015 | gun=0 | name=Uzi - Zangetsu
+ID=351199015 | gun=0 | name=Uzi - Zangetsu
+ID=3511990150 | gun=0 | name=Uzi - Zangetsu
+ID=3511990151 | gun=0 | name=Uzi - Zangetsu
+ID=3511990152 | gun=0 | name=Uzi - Zangetsu
+ID=351199016 | gun=0 | name=Uzi - Twilight
+ID=351199016 | gun=0 | name=Uzi - Twilight
+ID=351199016 | gun=0 | name=Uzi - Twilight
+ID=351199018 | gun=0 | name=Uzi - Starbreaker
+ID=351199018 | gun=0 | name=Uzi - Starbreaker
+ID=351199018 | gun=0 | name=Uzi - Starbreaker
+ID=351199018 | gun=0 | name=Uzi - Starbreaker
+ID=351199018 | gun=0 | name=Uzi - Starbreaker
+ID=431199001 | gun=0 | name=UMP45 - Pendulum of Fate
+ID=431199001 | gun=0 | name=UMP45 - Pendulum of Fate
+ID=431199001 | gun=0 | name=UMP45 - Pendulum of Fate
+ID=431199002 | gun=0 | name=UMP45 - Oni Piercer
+ID=431199002 | gun=0 | name=UMP45 - Oni Piercer
+ID=431199002 | gun=0 | name=UMP45 - Oni Piercer
+ID=431199002 | gun=0 | name=UMP45 - Oni Piercer
+ID=431199002 | gun=0 | name=UMP45 - Oni Piercer
+ID=431199003 | gun=0 | name=UMP45 - Infinite
+ID=431199003 | gun=0 | name=UMP45 - Infinite
+ID=4311990030 | gun=0 | name=UMP45 - Infinite
+ID=4311990031 | gun=0 | name=UMP45 - Infinite
+ID=4311990032 | gun=0 | name=UMP45 - Infinite
+ID=4311990032 | gun=0 | name=UMP45 - Infinite
+ID=431199004 | gun=0 | name=UMP45 - Timeworn Prism
+ID=431199004 | gun=0 | name=UMP45 - Timeworn Prism
+ID=4311990040 | gun=0 | name=UMP45 - Timeworn Prism
+ID=4311990041 | gun=0 | name=UMP45 - Timeworn Prism
+ID=4311990042 | gun=0 | name=UMP45 - Timeworn Prism
+ID=4311990042 | gun=0 | name=UMP45 - Timeworn Prism
+ID=431199005 | gun=0 | name=UMP45 - Iridian
+ID=431199005 | gun=0 | name=UMP45 - Iridian
+ID=431199005 | gun=0 | name=UMP45 - Iridian
+ID=431199005 | gun=0 | name=UMP45 - Iridian
+ID=431199005 | gun=0 | name=UMP45 - Iridian
+ID=431199006 | gun=0 | name=UMP45 - QuantumShell
+ID=431199006 | gun=0 | name=UMP45 - QuantumShell
+ID=431199006 | gun=0 | name=UMP45 - QuantumShell
+ID=431199006 | gun=0 | name=UMP45 - QuantumShell
+ID=431199006 | gun=0 | name=UMP45 - QuantumShell
+ID=431199007 | gun=0 | name=UMP45 - Celestial
+ID=431199007 | gun=0 | name=UMP45 - Celestial
+ID=431199007 | gun=0 | name=UMP45 - Celestial
+ID=431199008 | gun=0 | name=UMP45 - Ascension
+ID=431199008 | gun=0 | name=UMP45 - Ascension
+ID=431199008 | gun=0 | name=UMP45 - Ascension
+ID=431199008 | gun=0 | name=UMP45 - Ascension
+ID=431199008 | gun=0 | name=UMP45 - Ascension
+ID=431199009 | gun=0 | name=UMP45 - Forsaken
+ID=4311990090 | gun=0 | name=UMP45 - Forsaken
+ID=4311990091 | gun=0 | name=UMP45 - Forsaken
+ID=4311990092 | gun=0 | name=UMP45 - Forsaken
+ID=4311990093 | gun=0 | name=UMP45 - Forsaken
+ID=4311990093 | gun=0 | name=UMP45 - Forsaken
+ID=4311990093 | gun=0 | name=UMP45 - Forsaken
+ID=431199010 | gun=0 | name=UMP45 - Revenant
+ID=4311990100 | gun=0 | name=UMP45 - Revenant
+ID=4311990101 | gun=0 | name=UMP45 - Revenant
+ID=4311990102 | gun=0 | name=UMP45 - Revenant
+ID=4311990103 | gun=0 | name=UMP45 - Revenant
+ID=4311990103 | gun=0 | name=UMP45 - Revenant
+ID=4311990103 | gun=0 | name=UMP45 - Revenant
+ID=431199011 | gun=0 | name=UMP45 - Sunrise
+ID=431199011 | gun=0 | name=UMP45 - Sunrise
+ID=431199011 | gun=0 | name=UMP45 - Sunrise
+ID=431199012 | gun=0 | name=UMP45 - New Vertical Maneuvering Equipment
+ID=431199012 | gun=0 | name=UMP45 - New Vertical Maneuvering Equipment
+ID=4311990120 | gun=0 | name=UMP45 - New Vertical Maneuvering Equipment
+ID=4311990121 | gun=0 | name=UMP45 - New Vertical Maneuvering Equipment
+ID=4311990122 | gun=0 | name=UMP45 - New Vertical Maneuvering Equipment
+ID=431199013 | gun=0 | name=UMP45 - Hellhound
+ID=431199013 | gun=0 | name=UMP45 - Hellhound
+ID=431199013 | gun=0 | name=UMP45 - Hellhound
+ID=431199014 | gun=0 | name=UMP45 - Golden Samba
+ID=431199014 | gun=0 | name=UMP45 - Golden Samba
+ID=431199014 | gun=0 | name=UMP45 - Golden Samba
+ID=431199015 | gun=0 | name=UMP45 - Bunny Ops
+ID=431199015 | gun=0 | name=UMP45 - Bunny Ops
+ID=431199015 | gun=0 | name=UMP45 - Bunny Ops
+ID=431199015 | gun=0 | name=UMP45 - Bunny Ops
+ID=431199015 | gun=0 | name=UMP45 - Bunny Ops
+ID=481199001 | gun=0 | name=MP7 - Specterstrike
+ID=481199001 | gun=0 | name=MP7 - Specterstrike
+ID=481199001 | gun=0 | name=MP7 - Specterstrike
+ID=481199002 | gun=0 | name=MP7 - JadeTempest
+ID=481199002 | gun=0 | name=MP7 - JadeTempest
+ID=481199002 | gun=0 | name=MP7 - JadeTempest
+ID=481199002 | gun=0 | name=MP7 - JadeTempest
+ID=481199002 | gun=0 | name=MP7 - JadeTempest
+ID=481199003 | gun=0 | name=MP7 - Burning
+ID=481199003 | gun=0 | name=MP7 - Burning
+ID=4811990030 | gun=0 | name=MP7 - Burning
+ID=4811990031 | gun=0 | name=MP7 - Burning
+ID=4811990032 | gun=0 | name=MP7 - Burning
+ID=4811990032 | gun=0 | name=MP7 - Burning
+ID=481199004 | gun=0 | name=MP7 - Spectre
+ID=481199004 | gun=0 | name=MP7 - Spectre
+ID=4811990040 | gun=0 | name=MP7 - Spectre
+ID=4811990041 | gun=0 | name=MP7 - Spectre
+ID=4811990042 | gun=0 | name=MP7 - Spectre
+ID=4811990042 | gun=0 | name=MP7 - Spectre
+ID=481199005 | gun=0 | name=MP7 - Celestial
+ID=481199005 | gun=0 | name=MP7 - Celestial
+ID=481199005 | gun=0 | name=MP7 - Celestial
+ID=481199006 | gun=0 | name=MP7 - Verdant Gleam
+ID=481199006 | gun=0 | name=MP7 - Verdant Gleam
+ID=481199006 | gun=0 | name=MP7 - Verdant Gleam
+ID=481199006 | gun=0 | name=MP7 - Verdant Gleam
+ID=481199006 | gun=0 | name=MP7 - Verdant Gleam
+ID=481199007 | gun=0 | name=MP7 - Keisuke Baji × Chifuyu Matsuno
+ID=481199007 | gun=0 | name=MP7 - Keisuke Baji × Chifuyu Matsuno
+ID=4811990070 | gun=0 | name=MP7 - Keisuke Baji × Chifuyu Matsuno
+ID=4811990071 | gun=0 | name=MP7 - Keisuke Baji × Chifuyu Matsuno
+ID=4811990072 | gun=0 | name=MP7 - Keisuke Baji × Chifuyu Matsuno
+ID=4811990073 | gun=0 | name=MP7 - Keisuke Baji × Chifuyu Matsuno
+ID=481199008 | gun=0 | name=MP7 - 松野千冬双生（东万联动占位）
+ID=481199008 | gun=0 | name=MP7 - 松野千冬双生（东万联动占位）
+ID=4811990080 | gun=0 | name=MP7 - 松野千冬双生（东万联动占位）
+ID=4811990081 | gun=0 | name=MP7 - 松野千冬双生（东万联动占位）
+ID=4811990082 | gun=0 | name=MP7 - 松野千冬双生（东万联动占位）
+ID=4811990083 | gun=0 | name=MP7 - 松野千冬双生（东万联动占位）
+ID=481199010 | gun=0 | name=MP7 - Hellbound
+ID=481199010 | gun=0 | name=MP7 - Hellbound
+ID=481199010 | gun=0 | name=MP7 - Hellbound
+ID=481199010 | gun=0 | name=MP7 - Hellbound
+ID=481199010 | gun=0 | name=MP7 - Hellbound
+ID=481199011 | gun=0 | name=MP7 - Elysium
+ID=481199011 | gun=0 | name=MP7 - Elysium
+ID=481199011 | gun=0 | name=MP7 - Elysium
+ID=481199011 | gun=0 | name=MP7 - Elysium
+ID=481199011 | gun=0 | name=MP7 - Elysium
+ID=481199013 | gun=0 | name=MP7 - Tidesong
+ID=481199013 | gun=0 | name=MP7 - Tidesong
+ID=4811990130 | gun=0 | name=MP7 - Tidesong
+ID=4811990131 | gun=0 | name=MP7 - Tidesong
+ID=4811990132 | gun=0 | name=MP7 - Tidesong
+ID=4811990132 | gun=0 | name=MP7 - Tidesong
+ID=501199001 | gun=0 | name=Bizon - Blood Vengeance
+ID=501199001 | gun=0 | name=Bizon - Blood Vengeance
+ID=501199001 | gun=0 | name=Bizon - Blood Vengeance
+ID=501199002 | gun=0 | name=Bizon - JadeTempest
+ID=501199002 | gun=0 | name=Bizon - JadeTempest
+ID=501199002 | gun=0 | name=Bizon - JadeTempest
+ID=501199002 | gun=0 | name=Bizon - JadeTempest
+ID=501199002 | gun=0 | name=Bizon - JadeTempest
+ID=501199003 | gun=0 | name=Bizon - The Mad Serpent of Ash
+ID=501199003 | gun=0 | name=Bizon - The Mad Serpent of Ash
+ID=5011990030 | gun=0 | name=Bizon - The Mad Serpent of Ash
+ID=5011990031 | gun=0 | name=Bizon - The Mad Serpent of Ash
+ID=5011990032 | gun=0 | name=Bizon - The Mad Serpent of Ash
+ID=501199005 | gun=0 | name=Bizon - Sunrise
+ID=501199005 | gun=0 | name=Bizon - Sunrise
+ID=501199005 | gun=0 | name=Bizon - Sunrise
+ID=501199006 | gun=0 | name=Bizon - Copperhead
+ID=501199006 | gun=0 | name=Bizon - Copperhead
+ID=501199006 | gun=0 | name=Bizon - Copperhead
+ID=501199006 | gun=0 | name=Bizon - Copperhead
+ID=501199006 | gun=0 | name=Bizon - Copperhead
+ID=501199007 | gun=0 | name=Bizon - Sunrise
+ID=501199007 | gun=0 | name=Bizon - Sunrise
+ID=501199007 | gun=0 | name=Bizon - Sunrise
+ID=501199008 | gun=0 | name=Bizon - Crimson Verdict
+ID=501199008 | gun=0 | name=Bizon - Crimson Verdict
+ID=501199008 | gun=0 | name=Bizon - Crimson Verdict
+ID=501199008 | gun=0 | name=Bizon - Crimson Verdict
+ID=501199008 | gun=0 | name=Bizon - Crimson Verdict
+ID=501199009 | gun=0 | name=Bizon - Seraph
+ID=501199009 | gun=0 | name=Bizon - Seraph
+ID=5011990090 | gun=0 | name=Bizon - Seraph
+ID=5011990091 | gun=0 | name=Bizon - Seraph
+ID=5011990092 | gun=0 | name=Bizon - Seraph
+ID=5011990092 | gun=0 | name=Bizon - Seraph
+ID=501199010 | gun=0 | name=Bizon - Abyss Tentacle
+ID=501199011 | gun=0 | name=Bizon - Glory
+ID=501199011 | gun=0 | name=Bizon - Glory
+ID=501199011 | gun=0 | name=Bizon - Glory
+ID=521199001 | gun=0 | name=Thompson - Explorer
+ID=521199001 | gun=0 | name=Thompson - Explorer
+ID=521199001 | gun=0 | name=Thompson - Explorer
+ID=521199002 | gun=0 | name=Thompson - Chroma Surge
+ID=521199002 | gun=0 | name=Thompson - Chroma Surge
+ID=521199002 | gun=0 | name=Thompson - Chroma Surge
+ID=521199002 | gun=0 | name=Thompson - Chroma Surge
+ID=521199002 | gun=0 | name=Thompson - Chroma Surge
+ID=521199003 | gun=0 | name=Thompson - Copperhead
+ID=521199003 | gun=0 | name=Thompson - Copperhead
+ID=521199003 | gun=0 | name=Thompson - Copperhead
+ID=521199003 | gun=0 | name=Thompson - Copperhead
+ID=521199003 | gun=0 | name=Thompson - Copperhead
+ID=521199004 | gun=0 | name=Thompson - Unplugged
+ID=521199004 | gun=0 | name=Thompson - Unplugged
+ID=5211990040 | gun=0 | name=Thompson - Unplugged
+ID=5211990041 | gun=0 | name=Thompson - Unplugged
+ID=5211990042 | gun=0 | name=Thompson - Unplugged
+ID=5211990042 | gun=0 | name=Thompson - Unplugged
+ID=521199005 | gun=0 | name=Thompson - Resurrected
+ID=521199005 | gun=0 | name=Thompson - Resurrected
+ID=5211990050 | gun=0 | name=Thompson - Resurrected
+ID=5211990051 | gun=0 | name=Thompson - Resurrected
+ID=5211990052 | gun=0 | name=Thompson - Resurrected
+ID=5211990052 | gun=0 | name=Thompson - Resurrected
+ID=521199007 | gun=0 | name=Thompson - Pendulum of Fate
+ID=521199007 | gun=0 | name=Thompson - Pendulum of Fate
+ID=521199007 | gun=0 | name=Thompson - Pendulum of Fate
+ID=541199001 | gun=0 | name=Scorpion - Lava
+ID=541199001 | gun=0 | name=Scorpion - Lava
+ID=541199001 | gun=0 | name=Scorpion - Lava
+ID=541199002 | gun=0 | name=Scorpion - Fang Pumpkin
+ID=541199002 | gun=0 | name=Scorpion - Fang Pumpkin
+ID=541199002 | gun=0 | name=Scorpion - Fang Pumpkin
+ID=541199002 | gun=0 | name=Scorpion - Fang Pumpkin
+ID=541199002 | gun=0 | name=Scorpion - Fang Pumpkin
+ID=61100003 | gun=0 | name=Origin-12 - Floral
+ID=201100001 | gun=0 | name=MP155 - Geometry
+ID=61100002 | gun=0 | name=Origin-12 - Sakura
+ID=201100002 | gun=0 | name=MP155 - Hawk Wing
+ID=61100004 | gun=0 | name=Origin-12 - Emerald Shadow
+ID=201100004 | gun=0 | name=MP155 - Glacier
+ID=201100003 | gun=0 | name=MP155 - Snowflake
+ID=61100005 | gun=0 | name=Origin-12 - Rock and Roll Spirit
+ID=201100005 | gun=0 | name=MP155 - Rage
+ID=201100006 | gun=0 | name=MP155 - Tropical Forest
+ID=61100006 | gun=0 | name=Origin-12 - Moonlit City
+ID=61100007 | gun=0 | name=Origin-12 - Bushido
+ID=201100007 | gun=0 | name=MP155 - Tiger
+ID=61100008 | gun=0 | name=Origin-12 - Magnetic Pulse
+ID=61100009 | gun=0 | name=Origin-12 - Night Raid
+ID=201100008 | gun=0 | name=MP155 - Spring Blossoms
+ID=61100010 | gun=0 | name=Origin-12 - Energy Core
+ID=201100009 | gun=0 | name=MP155 - Scarlet Reaper
+ID=201100010 | gun=0 | name=MP155 - Futuristic
+ID=61100011 | gun=0 | name=Origin-12 - Thunderclaw
+ID=61100011 | gun=0 | name=Origin-12 - Thunderclaw
+ID=61100011 | gun=0 | name=Origin-12 - Thunderclaw
+ID=61100011 | gun=0 | name=Origin-12 - Thunderclaw
+ID=61100011 | gun=0 | name=Origin-12 - Thunderclaw
+ID=201100011 | gun=0 | name=MP155 - Umbra
+ID=201100011 | gun=0 | name=MP155 - Umbra
+ID=201100011 | gun=0 | name=MP155 - Umbra
+ID=201100011 | gun=0 | name=MP155 - Umbra
+ID=201100011 | gun=0 | name=MP155 - Umbra
+ID=61100012 | gun=0 | name=Origin-12 - Glacier
+ID=61100012 | gun=0 | name=Origin-12 - Glacier
+ID=61100012 | gun=0 | name=Origin-12 - Glacier
+ID=61100013 | gun=0 | name=Origin-12 - Lava
+ID=61100013 | gun=0 | name=Origin-12 - Lava
+ID=61100013 | gun=0 | name=Origin-12 - Lava
+ID=61100014 | gun=0 | name=Origin-12 - Undercurrent
+ID=61100014 | gun=0 | name=Origin-12 - Undercurrent
+ID=61100014 | gun=0 | name=Origin-12 - Undercurrent
+ID=201100012 | gun=0 | name=MP155 - Frostbite
+ID=201100012 | gun=0 | name=MP155 - Frostbite
+ID=201100012 | gun=0 | name=MP155 - Frostbite
+ID=61100015 | gun=0 | name=Origin-12 - Beast
+ID=61100016 | gun=0 | name=Origin-12 - Arcade
+ID=201100013 | gun=0 | name=MP155 - Jungle
+ID=201100013 | gun=0 | name=MP155 - Jungle
+ID=201100013 | gun=0 | name=MP155 - Jungle
+ID=61100017 | gun=0 | name=Origin-12 - Infernal
+ID=61100017 | gun=0 | name=Origin-12 - Infernal
+ID=61100017 | gun=0 | name=Origin-12 - Infernal
+ID=201100014 | gun=0 | name=MP155 - Venom
+ID=201100014 | gun=0 | name=MP155 - Venom
+ID=201100014 | gun=0 | name=MP155 - Venom
+ID=61100018 | gun=0 | name=Origin-12 - Jack Blaster
+ID=61100018 | gun=0 | name=Origin-12 - Jack Blaster
+ID=61100018 | gun=0 | name=Origin-12 - Jack Blaster
+ID=61100018 | gun=0 | name=Origin-12 - Jack Blaster
+ID=61100018 | gun=0 | name=Origin-12 - Jack Blaster
+ID=201199001 | gun=0 | name=MP155 - Lava
+ID=201199001 | gun=0 | name=MP155 - Lava
+ID=201199001 | gun=0 | name=MP155 - Lava
+ID=201199002 | gun=0 | name=MP155 - Radiance
+ID=201199002 | gun=0 | name=MP155 - Radiance
+ID=201199002 | gun=0 | name=MP155 - Radiance
+ID=201199003 | gun=0 | name=MP155 - Undercurrent
+ID=201199003 | gun=0 | name=MP155 - Undercurrent
+ID=201199003 | gun=0 | name=MP155 - Undercurrent
+ID=201199004 | gun=0 | name=MP155 - Ruins
+ID=201199004 | gun=0 | name=MP155 - Ruins
+ID=201199004 | gun=0 | name=MP155 - Ruins
+ID=201199005 | gun=0 | name=MP155 - Glory
+ID=201199006 | gun=0 | name=MP155 - Quantum Grid
+ID=201199006 | gun=0 | name=MP155 - Quantum Grid
+ID=201199006 | gun=0 | name=MP155 - Quantum Grid
+ID=201199009 | gun=0 | name=MP155 - Molten Core
+ID=201199009 | gun=0 | name=MP155 - Molten Core
+ID=201199009 | gun=0 | name=MP155 - Molten Core
+ID=201199009 | gun=0 | name=MP155 - Molten Core
+ID=201199009 | gun=0 | name=MP155 - Molten Core
+ID=201199010 | gun=0 | name=MP155 - Hotblast
+ID=201199010 | gun=0 | name=MP155 - Hotblast
+ID=201199010 | gun=0 | name=MP155 - Hotblast
+ID=201199010 | gun=0 | name=MP155 - Hotblast
+ID=201199010 | gun=0 | name=MP155 - Hotblast
+ID=201199011 | gun=0 | name=MP155 - Specterstrike
+ID=201199011 | gun=0 | name=MP155 - Specterstrike
+ID=201199011 | gun=0 | name=MP155 - Specterstrike
+ID=201199012 | gun=0 | name=MP155 - Quantum Hive
+ID=201199012 | gun=0 | name=MP155 - Quantum Hive
+ID=201199012 | gun=0 | name=MP155 - Quantum Hive
+ID=201199013 | gun=0 | name=MP155 - Pendulum of Fate
+ID=201199013 | gun=0 | name=MP155 - Pendulum of Fate
+ID=201199013 | gun=0 | name=MP155 - Pendulum of Fate
+ID=201199014 | gun=0 | name=MP155 - Crimson Storm
+ID=201199014 | gun=0 | name=MP155 - Crimson Storm
+ID=201199014 | gun=0 | name=MP155 - Crimson Storm
+ID=201199014 | gun=0 | name=MP155 - Crimson Storm
+ID=201199014 | gun=0 | name=MP155 - Crimson Storm
+ID=201199015 | gun=0 | name=MP155 - Abyss Tentacle
+ID=421199001 | gun=0 | name=M1887 - Hellhound
+ID=421199001 | gun=0 | name=M1887 - Hellhound
+ID=421199001 | gun=0 | name=M1887 - Hellhound
+ID=421199002 | gun=0 | name=M1887 - Phantomrift
+ID=421199002 | gun=0 | name=M1887 - Phantomrift
+ID=421199002 | gun=0 | name=M1887 - Phantomrift
+ID=421199002 | gun=0 | name=M1887 - Phantomrift
+ID=421199002 | gun=0 | name=M1887 - Phantomrift
+ID=421199003 | gun=0 | name=M1887 - Singularity
+ID=421199003 | gun=0 | name=M1887 - Singularity
+ID=421199003 | gun=0 | name=M1887 - Singularity
+ID=421199006 | gun=0 | name=M1887 - Abyss
+ID=421199006 | gun=0 | name=M1887 - Abyss
+ID=421199006 | gun=0 | name=M1887 - Abyss
+ID=421199007 | gun=0 | name=M1887 - Specterstrike
+ID=421199007 | gun=0 | name=M1887 - Specterstrike
+ID=421199007 | gun=0 | name=M1887 - Specterstrike
+ID=421199008 | gun=0 | name=M1887 - Glory
+ID=421199009 | gun=0 | name=M1887 - Glacier
+ID=421199009 | gun=0 | name=M1887 - Glacier
+ID=421199009 | gun=0 | name=M1887 - Glacier
+ID=421199010 | gun=0 | name=M1887 - Ruins
+ID=421199010 | gun=0 | name=M1887 - Ruins
+ID=421199010 | gun=0 | name=M1887 - Ruins
+ID=421199011 | gun=0 | name=M1887 - Blood Vengeance
+ID=421199011 | gun=0 | name=M1887 - Blood Vengeance
+ID=421199011 | gun=0 | name=M1887 - Blood Vengeance
+ID=421199012 | gun=0 | name=M1887 - Dreadbind
+ID=421199012 | gun=0 | name=M1887 - Dreadbind
+ID=421199012 | gun=0 | name=M1887 - Dreadbind
+ID=421199012 | gun=0 | name=M1887 - Dreadbind
+ID=421199012 | gun=0 | name=M1887 - Dreadbind
+ID=421199013 | gun=0 | name=M1887 - QuantumShell
+ID=421199013 | gun=0 | name=M1887 - QuantumShell
+ID=421199013 | gun=0 | name=M1887 - QuantumShell
+ID=421199013 | gun=0 | name=M1887 - QuantumShell
+ID=421199013 | gun=0 | name=M1887 - QuantumShell
+ID=421199014 | gun=0 | name=M1887 - Netherflame
+ID=421199014 | gun=0 | name=M1887 - Netherflame
+ID=4211990140 | gun=0 | name=M1887 - Netherflame
+ID=4211990141 | gun=0 | name=M1887 - Netherflame
+ID=4211990142 | gun=0 | name=M1887 - Netherflame
+ID=4211990142 | gun=0 | name=M1887 - Netherflame
+ID=421199016 | gun=0 | name=M1887 - Destroyer
+ID=4211990160 | gun=0 | name=M1887 - Destroyer
+ID=4211990161 | gun=0 | name=M1887 - Destroyer
+ID=4211990162 | gun=0 | name=M1887 - Destroyer
+ID=4211990163 | gun=0 | name=M1887 - Destroyer
+ID=4211990163 | gun=0 | name=M1887 - Destroyer
+ID=4211990163 | gun=0 | name=M1887 - Destroyer
+ID=421199017 | gun=0 | name=M1887 - Executor
+ID=4211990170 | gun=0 | name=M1887 - Executor
+ID=4211990171 | gun=0 | name=M1887 - Executor
+ID=4211990172 | gun=0 | name=M1887 - Executor
+ID=4211990173 | gun=0 | name=M1887 - Executor
+ID=4211990173 | gun=0 | name=M1887 - Executor
+ID=4211990173 | gun=0 | name=M1887 - Executor
+ID=421199018 | gun=0 | name=M1887 - Elysium
+ID=421199018 | gun=0 | name=M1887 - Elysium
+ID=421199018 | gun=0 | name=M1887 - Elysium
+ID=421199018 | gun=0 | name=M1887 - Elysium
+ID=421199018 | gun=0 | name=M1887 - Elysium
+ID=421199019 | gun=0 | name=M1887 - Vicious Beast
+ID=421199019 | gun=0 | name=M1887 - Vicious Beast
+ID=421199019 | gun=0 | name=M1887 - Vicious Beast
+ID=491199001 | gun=0 | name=S868 - Undercurrent
+ID=491199001 | gun=0 | name=S868 - Undercurrent
+ID=491199001 | gun=0 | name=S868 - Undercurrent
+ID=491199002 | gun=0 | name=S868 - JadeTempest
+ID=491199002 | gun=0 | name=S868 - JadeTempest
+ID=491199002 | gun=0 | name=S868 - JadeTempest
+ID=491199002 | gun=0 | name=S868 - JadeTempest
+ID=491199002 | gun=0 | name=S868 - JadeTempest
+ID=491199003 | gun=0 | name=S868 - Glacier
+ID=491199003 | gun=0 | name=S868 - Glacier
+ID=491199003 | gun=0 | name=S868 - Glacier
+ID=181100002 | gun=0 | name=M700 - Floral
+ID=3021 | gun=0 | name=Bow - Scribble
+ID=131100001 | gun=0 | name=Kala - Geometry
+ID=221100001 | gun=0 | name=Bow - Radiant
+ID=181100001 | gun=0 | name=M700 - Sakura
+ID=131100002 | gun=0 | name=Kala - Graffiti
+ID=181100003 | gun=0 | name=M700 - Hacker
+ID=131100003 | gun=0 | name=Kala - Leopard
+ID=221100002 | gun=0 | name=Bow - Viper
+ID=131100004 | gun=0 | name=Kala - Glacier
+ID=181100004 | gun=0 | name=M700 - Macabre Delight
+ID=221100003 | gun=0 | name=Bow - Misty Horizon
+ID=131100005 | gun=0 | name=Kala - Tiger
+ID=181100005 | gun=0 | name=M700 - Rage
+ID=131100006 | gun=0 | name=Kala - Tropical Forest
+ID=131100007 | gun=0 | name=Kala - Holiday Spirit
+ID=181100006 | gun=0 | name=M700 - Aquarium
+ID=221100005 | gun=0 | name=Bow - Aquarium
+ID=221100006 | gun=0 | name=Bow - Galaxy
+ID=131100008 | gun=0 | name=Kala - Moonlit City
+ID=221100001 | gun=0 | name=Bow - Radiant
+ID=221100001 | gun=0 | name=Bow - Radiant
+ID=181100007 | gun=0 | name=M700 - Dragon Scale
+ID=181100008 | gun=0 | name=M700 - Power Surge
+ID=181100008 | gun=0 | name=M700 - Power Surge
+ID=181100008 | gun=0 | name=M700 - Power Surge
+ID=181100008 | gun=0 | name=M700 - Power Surge
+ID=181100008 | gun=0 | name=M700 - Power Surge
+ID=131100004 | gun=0 | name=Kala - Glacier
+ID=131100004 | gun=0 | name=Kala - Glacier
+ID=221100007 | gun=0 | name=Bow - Dreamscape
+ID=131100009 | gun=0 | name=Kala - Night Raid
+ID=181100009 | gun=0 | name=M700 - Energy Core
+ID=131100010 | gun=0 | name=Kala - Lava
+ID=181100010 | gun=0 | name=M700 - Clouds
+ID=221100008 | gun=0 | name=Bow - Ghostfire
+ID=221100008 | gun=0 | name=Bow - Ghostfire
+ID=181100011 | gun=0 | name=M700 - Haunted
+ID=181100011 | gun=0 | name=M700 - Haunted
+ID=181100011 | gun=0 | name=M700 - Haunted
+ID=181100012 | gun=0 | name=M700 - Soundwave
+ID=181100012 | gun=0 | name=M700 - Soundwave
+ID=181100012 | gun=0 | name=M700 - Soundwave
+ID=131100011 | gun=0 | name=Kala - Blood Vengeance
+ID=131100011 | gun=0 | name=Kala - Blood Vengeance
+ID=131100011 | gun=0 | name=Kala - Blood Vengeance
+ID=131100012 | gun=0 | name=Kala - Celestial
+ID=131100012 | gun=0 | name=Kala - Celestial
+ID=131100012 | gun=0 | name=Kala - Celestial
+ID=181100013 | gun=0 | name=M700 - Venom
+ID=181100013 | gun=0 | name=M700 - Venom
+ID=181100013 | gun=0 | name=M700 - Venom
+ID=181100014 | gun=0 | name=M700 - Lava
+ID=181100014 | gun=0 | name=M700 - Lava
+ID=181100014 | gun=0 | name=M700 - Lava
+ID=131100013 | gun=0 | name=Kala - Lapis Lazuli
+ID=131100013 | gun=0 | name=Kala - Lapis Lazuli
+ID=131100013 | gun=0 | name=Kala - Lapis Lazuli
+ID=181100015 | gun=0 | name=M700 - Glory
+ID=181100016 | gun=0 | name=M700 - Boitatá
+ID=181100016 | gun=0 | name=M700 - Boitatá
+ID=181100016 | gun=0 | name=M700 - Boitatá
+ID=181100016 | gun=0 | name=M700 - Boitatá
+ID=181100016 | gun=0 | name=M700 - Boitatá
+ID=221100009 | gun=0 | name=Bow - Jungle
+ID=221100009 | gun=0 | name=Bow - Jungle
+ID=181100017 | gun=0 | name=M700 - Glacier
+ID=181100017 | gun=0 | name=M700 - Glacier
+ID=181100017 | gun=0 | name=M700 - Glacier
+ID=131100014 | gun=0 | name=Kala - Undercurrent
+ID=131100014 | gun=0 | name=Kala - Undercurrent
+ID=131100014 | gun=0 | name=Kala - Undercurrent
+ID=181100018 | gun=0 | name=M700 - Seraph
+ID=181100018 | gun=0 | name=M700 - Seraph
+ID=181100018 | gun=0 | name=M700 - Seraph
+ID=181100020 | gun=0 | name=M700 - Seraph
+ID=181100019 | gun=0 | name=M700 - Seraph
+ID=181100019 | gun=0 | name=M700 - Seraph
+ID=331100001 | gun=0 | name=Kar98k - Netherflame
+ID=331100001 | gun=0 | name=Kar98k - Netherflame
+ID=331100004 | gun=0 | name=Kar98k - Netherflame
+ID=331100003 | gun=0 | name=Kar98k - Netherflame
+ID=331100002 | gun=0 | name=Kar98k - Netherflame
+ID=331100002 | gun=0 | name=Kar98k - Netherflame
+ID=131199002 | gun=0 | name=Kala - Venom
+ID=131199002 | gun=0 | name=Kala - Venom
+ID=131199002 | gun=0 | name=Kala - Venom
+ID=131199003 | gun=0 | name=Kala - Glory
+ID=131199004 | gun=0 | name=Kala - Specterstrike
+ID=131199004 | gun=0 | name=Kala - Specterstrike
+ID=131199004 | gun=0 | name=Kala - Specterstrike
+ID=131199005 | gun=0 | name=Kala - Hellhound
+ID=131199005 | gun=0 | name=Kala - Hellhound
+ID=131199005 | gun=0 | name=Kala - Hellhound
+ID=131199006 | gun=0 | name=Kala - Ruins
+ID=131199006 | gun=0 | name=Kala - Ruins
+ID=131199006 | gun=0 | name=Kala - Ruins
+ID=1311990070 | gun=0 | name=Kala - Requiem
+ID=1311990071 | gun=0 | name=Kala - Requiem
+ID=1311990072 | gun=0 | name=Kala - Requiem
+ID=1311990073 | gun=0 | name=Kala - Requiem
+ID=1311990074 | gun=0 | name=Kala - Requiem
+ID=1311990075 | gun=0 | name=Kala - Requiem
+ID=131199008 | gun=0 | name=Kala - Starbreaker
+ID=131199008 | gun=0 | name=Kala - Starbreaker
+ID=131199008 | gun=0 | name=Kala - Starbreaker
+ID=131199008 | gun=0 | name=Kala - Starbreaker
+ID=131199008 | gun=0 | name=Kala - Starbreaker
+ID=131199009 | gun=0 | name=Kala - Pendulum of Fate
+ID=131199009 | gun=0 | name=Kala - Pendulum of Fate
+ID=131199009 | gun=0 | name=Kala - Pendulum of Fate
+ID=131199010 | gun=0 | name=Kala - Dreamy Ocean
+ID=131199012 | gun=0 | name=Kala - Whisper
+ID=131199012 | gun=0 | name=Kala - Whisper
+ID=1311990120 | gun=0 | name=Kala - Whisper
+ID=1311990121 | gun=0 | name=Kala - Whisper
+ID=1311990122 | gun=0 | name=Kala - Whisper
+ID=1311990122 | gun=0 | name=Kala - Whisper
+ID=131199013 | gun=0 | name=Kala - Crimson Verdict
+ID=131199013 | gun=0 | name=Kala - Crimson Verdict
+ID=131199013 | gun=0 | name=Kala - Crimson Verdict
+ID=131199013 | gun=0 | name=Kala - Crimson Verdict
+ID=131199013 | gun=0 | name=Kala - Crimson Verdict
+ID=131199014 | gun=0 | name=Kala - Final Strike
+ID=131199014 | gun=0 | name=Kala - Final Strike
+ID=131199014 | gun=0 | name=Kala - Final Strike
+ID=131199014 | gun=0 | name=Kala - Final Strike
+ID=131199014 | gun=0 | name=Kala - Final Strike
+ID=131199015 | gun=0 | name=Kala - Mako
+ID=131199015 | gun=0 | name=Kala - Mako
+ID=131199015 | gun=0 | name=Kala - Mako
+ID=131199015 | gun=0 | name=Kala - Mako
+ID=131199015 | gun=0 | name=Kala - Mako
+ID=131199016 | gun=0 | name=Kala - Warrior
+ID=131199016 | gun=0 | name=Kala - Warrior
+ID=131199016 | gun=0 | name=Kala - Warrior
+ID=131199016 | gun=0 | name=Kala - Warrior
+ID=131199016 | gun=0 | name=Kala - Warrior
+ID=181199001 | gun=0 | name=M700 - Blood Vengeance
+ID=181199001 | gun=0 | name=M700 - Blood Vengeance
+ID=181199001 | gun=0 | name=M700 - Blood Vengeance
+ID=181199002 | gun=0 | name=M700 - Polar Express
+ID=181199002 | gun=0 | name=M700 - Polar Express
+ID=181199002 | gun=0 | name=M700 - Polar Express
+ID=181199002 | gun=0 | name=M700 - Polar Express
+ID=181199002 | gun=0 | name=M700 - Polar Express
+ID=181199003 | gun=0 | name=M700 - Thunder Gun
+ID=181199003 | gun=0 | name=M700 - Thunder Gun
+ID=181199003 | gun=0 | name=M700 - Thunder Gun
+ID=181199003 | gun=0 | name=M700 - Thunder Gun
+ID=181199003 | gun=0 | name=M700 - Thunder Gun
+ID=181199004 | gun=0 | name=M700 - Undercurrent
+ID=181199004 | gun=0 | name=M700 - Undercurrent
+ID=181199004 | gun=0 | name=M700 - Undercurrent
+ID=181199005 | gun=0 | name=M700 - Ruins
+ID=181199005 | gun=0 | name=M700 - Ruins
+ID=181199005 | gun=0 | name=M700 - Ruins
+ID=181199006 | gun=0 | name=M700 - Sinner
+ID=181199006 | gun=0 | name=M700 - Sinner
+ID=181199006 | gun=0 | name=M700 - Sinner
+ID=181199006 | gun=0 | name=M700 - Sinner
+ID=181199006 | gun=0 | name=M700 - Sinner
+ID=181199007 | gun=0 | name=M700 - Specterstrike
+ID=181199007 | gun=0 | name=M700 - Specterstrike
+ID=181199007 | gun=0 | name=M700 - Specterstrike
+ID=181199009 | gun=0 | name=M700 - Ethereal Blue
+ID=181199009 | gun=0 | name=M700 - Ethereal Blue
+ID=181199009 | gun=0 | name=M700 - Ethereal Blue
+ID=181199010 | gun=0 | name=M700 - Celestial
+ID=181199010 | gun=0 | name=M700 - Celestial
+ID=181199010 | gun=0 | name=M700 - Celestial
+ID=181199011 | gun=0 | name=M700 - Iridian
+ID=181199011 | gun=0 | name=M700 - Iridian
+ID=181199011 | gun=0 | name=M700 - Iridian
+ID=181199011 | gun=0 | name=M700 - Iridian
+ID=181199011 | gun=0 | name=M700 - Iridian
+ID=181199012 | gun=0 | name=M700 - Elizabeth
+ID=1811990122 | gun=0 | name=M700 - Elizabeth
+ID=1811990123 | gun=0 | name=M700 - Elizabeth
+ID=1811990124 | gun=0 | name=M700 - Elizabeth
+ID=1811990125 | gun=0 | name=M700 - Elizabeth
+ID=181199013 | gun=0 | name=M700 - Ember
+ID=181199013 | gun=0 | name=M700 - Ember
+ID=181199013 | gun=0 | name=M700 - Ember
+ID=181199013 | gun=0 | name=M700 - Ember
+ID=181199013 | gun=0 | name=M700 - Ember
+ID=181199015 | gun=0 | name=M700 - Pendulum of Fate
+ID=181199015 | gun=0 | name=M700 - Pendulum of Fate
+ID=181199015 | gun=0 | name=M700 - Pendulum of Fate
+ID=181199016 | gun=0 | name=M700 - Warlock
+ID=1811990160 | gun=0 | name=M700 - Warlock
+ID=1811990161 | gun=0 | name=M700 - Warlock
+ID=1811990162 | gun=0 | name=M700 - Warlock
+ID=1811990163 | gun=0 | name=M700 - Warlock
+ID=1811990163 | gun=0 | name=M700 - Warlock
+ID=1811990163 | gun=0 | name=M700 - Warlock
+ID=181199017 | gun=0 | name=M700 - Bloodlock
+ID=1811990170 | gun=0 | name=M700 - Bloodlock
+ID=1811990171 | gun=0 | name=M700 - Bloodlock
+ID=1811990172 | gun=0 | name=M700 - Bloodlock
+ID=1811990173 | gun=0 | name=M700 - Bloodlock
+ID=1811990173 | gun=0 | name=M700 - Bloodlock
+ID=1811990173 | gun=0 | name=M700 - Bloodlock
+ID=181199018 | gun=0 | name=M700 - Copperhead
+ID=181199018 | gun=0 | name=M700 - Copperhead
+ID=181199018 | gun=0 | name=M700 - Copperhead
+ID=181199018 | gun=0 | name=M700 - Copperhead
+ID=181199018 | gun=0 | name=M700 - Copperhead
+ID=181199019 | gun=0 | name=M700 - Extinction
+ID=181199019 | gun=0 | name=M700 - Extinction
+ID=181199019 | gun=0 | name=M700 - Extinction
+ID=181199020 | gun=0 | name=M700 - Twilight
+ID=181199020 | gun=0 | name=M700 - Twilight
+ID=181199020 | gun=0 | name=M700 - Twilight
+ID=331199001 | gun=0 | name=Kar98k - Fox
+ID=331199001 | gun=0 | name=Kar98k - Fox
+ID=331199001 | gun=0 | name=Kar98k - Fox
+ID=331199002 | gun=0 | name=Kar98k - Sunrise
+ID=331199002 | gun=0 | name=Kar98k - Sunrise
+ID=331199002 | gun=0 | name=Kar98k - Sunrise
+ID=331199003 | gun=0 | name=Kar98k - Uncharted Winter
+ID=331199003 | gun=0 | name=Kar98k - Uncharted Winter
+ID=331199003 | gun=0 | name=Kar98k - Uncharted Winter
+ID=331199003 | gun=0 | name=Kar98k - Uncharted Winter
+ID=331199003 | gun=0 | name=Kar98k - Uncharted Winter
+ID=331199004 | gun=0 | name=Kar98k - White Wolf
+ID=331199005 | gun=0 | name=KAR98K - Hellhound
+ID=331199005 | gun=0 | name=KAR98K - Hellhound
+ID=331199005 | gun=0 | name=KAR98K - Hellhound
+ID=331199006 | gun=0 | name=Kar98k - Endbringer
+ID=331199006 | gun=0 | name=Kar98k - Endbringer
+ID=331199006 | gun=0 | name=Kar98k - Endbringer
+ID=331199007 | gun=0 | name=Kar98k - Blood Vengeance
+ID=331199007 | gun=0 | name=Kar98k - Blood Vengeance
+ID=331199007 | gun=0 | name=Kar98k - Blood Vengeance
+ID=331199008 | gun=0 | name=Kar98k - Ethereal Blue
+ID=331199008 | gun=0 | name=Kar98k - Ethereal Blue
+ID=331199008 | gun=0 | name=Kar98k - Ethereal Blue
+ID=331199009 | gun=0 | name=Kar98k - Glory
+ID=331199010 | gun=0 | name=Kar98k - Specterstrike
+ID=331199010 | gun=0 | name=Kar98k - Specterstrike
+ID=331199010 | gun=0 | name=Kar98k - Specterstrike
+ID=331199011 | gun=0 | name=KAR98K - Star Hunter
+ID=331199011 | gun=0 | name=KAR98K - Star Hunter
+ID=331199011 | gun=0 | name=KAR98K - Star Hunter
+ID=331199011 | gun=0 | name=KAR98K - Star Hunter
+ID=331199011 | gun=0 | name=KAR98K - Star Hunter
+ID=331199012 | gun=0 | name=Kar98k - Lava
+ID=331199012 | gun=0 | name=Kar98k - Lava
+ID=331199012 | gun=0 | name=Kar98k - Lava
+ID=331199013 | gun=0 | name=Kar98k - Venom
+ID=331199013 | gun=0 | name=Kar98k - Venom
+ID=331199013 | gun=0 | name=Kar98k - Venom
+ID=331199014 | gun=0 | name=Kar98k - NeonGraff
+ID=331199014 | gun=0 | name=Kar98k - NeonGraff
+ID=331199014 | gun=0 | name=Kar98k - NeonGraff
+ID=331199014 | gun=0 | name=Kar98k - NeonGraff
+ID=331199014 | gun=0 | name=Kar98k - NeonGraff
+ID=331199015 | gun=0 | name=Kar98k - Dreadbind
+ID=331199015 | gun=0 | name=Kar98k - Dreadbind
+ID=331199015 | gun=0 | name=Kar98k - Dreadbind
+ID=331199015 | gun=0 | name=Kar98k - Dreadbind
+ID=331199015 | gun=0 | name=Kar98k - Dreadbind
+ID=331199016 | gun=0 | name=Kar98k - Double Bow Harlit
+ID=331199016 | gun=0 | name=Kar98k - Double Bow Harlit
+ID=331199016 | gun=0 | name=Kar98k - Double Bow Harlit
+ID=331199016 | gun=0 | name=Kar98k - Double Bow Harlit
+ID=331199017 | gun=0 | name=Kar98k - Glacier
+ID=331199017 | gun=0 | name=Kar98k - Glacier
+ID=331199017 | gun=0 | name=Kar98k - Glacier
+ID=331199018 | gun=0 | name=Kar98k - Twilight
+ID=331199018 | gun=0 | name=Kar98k - Twilight
+ID=331199018 | gun=0 | name=Kar98k - Twilight
+ID=401199001 | gun=0 | name=SVD - Undercurrent
+ID=401199001 | gun=0 | name=SVD - Undercurrent
+ID=401199001 | gun=0 | name=SVD - Undercurrent
+ID=401199002 | gun=0 | name=SVD - Specterstrike
+ID=401199002 | gun=0 | name=SVD - Specterstrike
+ID=401199002 | gun=0 | name=SVD - Specterstrike
+ID=401199003 | gun=0 | name=SVD - Hellhound
+ID=401199003 | gun=0 | name=SVD - Hellhound
+ID=401199003 | gun=0 | name=SVD - Hellhound
+ID=401199004 | gun=0 | name=SVD - Twilight
+ID=401199004 | gun=0 | name=SVD - Twilight
+ID=401199004 | gun=0 | name=SVD - Twilight
+ID=401199005 | gun=0 | name=SVD - Pendulum of Fate
+ID=401199005 | gun=0 | name=SVD - Pendulum of Fate
+ID=401199005 | gun=0 | name=SVD - Pendulum of Fate
+ID=401199006 | gun=0 | name=SVD - Dreamy Ocean
+ID=401199007 | gun=0 | name=SVD - Blight's Embrace
+ID=401199007 | gun=0 | name=SVD - Blight's Embrace
+ID=401199007 | gun=0 | name=SVD - Blight's Embrace
+ID=401199008 | gun=0 | name=SVD - MistyTide
+ID=401199008 | gun=0 | name=SVD - MistyTide
+ID=401199008 | gun=0 | name=SVD - MistyTide
+ID=401199008 | gun=0 | name=SVD - MistyTide
+ID=401199008 | gun=0 | name=SVD - MistyTide
+ID=401199009 | gun=0 | name=SVD - Lionheart
+ID=401199009 | gun=0 | name=SVD - Lionheart
+ID=401199009 | gun=0 | name=SVD - Lionheart
+ID=401199009 | gun=0 | name=SVD - Lionheart
+ID=401199009 | gun=0 | name=SVD - Lionheart
+ID=401199012 | gun=0 | name=SVD - Glory
+ID=401199013 | gun=0 | name=SVD - Warrior
+ID=401199013 | gun=0 | name=SVD - Warrior
+ID=401199013 | gun=0 | name=SVD - Warrior
+ID=401199013 | gun=0 | name=SVD - Warrior
+ID=401199013 | gun=0 | name=SVD - Warrior
+ID=401199014 | gun=0 | name=SVD - Reaper
+ID=401199014 | gun=0 | name=SVD - Reaper
+ID=4011990140 | gun=0 | name=SVD - Reaper
+ID=4011990141 | gun=0 | name=SVD - Reaper
+ID=4011990142 | gun=0 | name=SVD - Reaper
+ID=4011990142 | gun=0 | name=SVD - Reaper
+ID=4011990143 | gun=0 | name=SVD - Reaper
+ID=451199001 | gun=0 | name=M82 - Tensa Zangetsu
+ID=451199001 | gun=0 | name=M82 - Tensa Zangetsu
+ID=4511990010 | gun=0 | name=M82 - Tensa Zangetsu
+ID=4511990011 | gun=0 | name=M82 - Tensa Zangetsu
+ID=4511990012 | gun=0 | name=M82 - Tensa Zangetsu
+ID=451199002 | gun=0 | name=M82 - Dreadbind
+ID=451199002 | gun=0 | name=M82 - Dreadbind
+ID=451199002 | gun=0 | name=M82 - Dreadbind
+ID=451199002 | gun=0 | name=M82 - Dreadbind
+ID=451199002 | gun=0 | name=M82 - Dreadbind
+ID=451199003 | gun=0 | name=M82 - Radioactive
+ID=451199003 | gun=0 | name=M82 - Radioactive
+ID=451199003 | gun=0 | name=M82 - Radioactive
+ID=451199004 | gun=0 | name=M82 - Pumpknight
+ID=451199004 | gun=0 | name=M82 - Pumpknight
+ID=4511990040 | gun=0 | name=M82 - Pumpknight
+ID=4511990041 | gun=0 | name=M82 - Pumpknight
+ID=4511990042 | gun=0 | name=M82 - Pumpknight
+ID=4511990042 | gun=0 | name=M82 - Pumpknight
+ID=451199005 | gun=0 | name=M82 - Pumpwisp
+ID=451199005 | gun=0 | name=M82 - Pumpwisp
+ID=4511990050 | gun=0 | name=M82 - Pumpwisp
+ID=4511990051 | gun=0 | name=M82 - Pumpwisp
+ID=4511990052 | gun=0 | name=M82 - Pumpwisp
+ID=4511990052 | gun=0 | name=M82 - Pumpwisp
+ID=451199006 | gun=0 | name=M82 - JadeTempest
+ID=451199006 | gun=0 | name=M82 - JadeTempest
+ID=451199006 | gun=0 | name=M82 - JadeTempest
+ID=451199006 | gun=0 | name=M82 - JadeTempest
+ID=451199006 | gun=0 | name=M82 - JadeTempest
+ID=451199007 | gun=0 | name=M82 - QuantumShell
+ID=451199007 | gun=0 | name=M82 - QuantumShell
+ID=451199007 | gun=0 | name=M82 - QuantumShell
+ID=451199007 | gun=0 | name=M82 - QuantumShell
+ID=451199007 | gun=0 | name=M82 - QuantumShell
+ID=451199008 | gun=0 | name=M82 - Sunrise
+ID=451199008 | gun=0 | name=M82 - Sunrise
+ID=451199008 | gun=0 | name=M82 - Sunrise
+ID=451199009 | gun=0 | name=M82 - Twilight
+ID=451199009 | gun=0 | name=M82 - Twilight
+ID=451199009 | gun=0 | name=M82 - Twilight
+ID=451199010 | gun=0 | name=M82 - Noxdra
+ID=451199010 | gun=0 | name=M82 - Noxdra
+ID=4511990100 | gun=0 | name=M82 - Noxdra
+ID=4511990101 | gun=0 | name=M82 - Noxdra
+ID=4511990102 | gun=0 | name=M82 - Noxdra
+ID=4511990102 | gun=0 | name=M82 - Noxdra
+ID=451199011 | gun=0 | name=M82 - The First Generation Vice-President
+ID=451199011 | gun=0 | name=M82 - The First Generation Vice-President
+ID=4511990110 | gun=0 | name=M82 - The First Generation Vice-President
+ID=4511990111 | gun=0 | name=M82 - The First Generation Vice-President
+ID=4511990112 | gun=0 | name=M82 - The First Generation Vice-President
+ID=451199013 | gun=0 | name=M82 - Endbringer
+ID=451199013 | gun=0 | name=M82 - Endbringer
+ID=451199013 | gun=0 | name=M82 - Endbringer
+ID=451199014 | gun=0 | name=M82 - Specterstrike
+ID=451199014 | gun=0 | name=M82 - Specterstrike
+ID=451199014 | gun=0 | name=M82 - Specterstrike
+ID=451199016 | gun=0 | name=M82 - Dark Matter
+ID=4511990160 | gun=0 | name=M82 - Dark Matter
+ID=4511990161 | gun=0 | name=M82 - Dark Matter
+ID=4511990162 | gun=0 | name=M82 - Dark Matter
+ID=4511990163 | gun=0 | name=M82 - Dark Matter
+ID=4511990163 | gun=0 | name=M82 - Dark Matter
+ID=4511990163 | gun=0 | name=M82 - Dark Matter
+ID=4511990163 | gun=0 | name=M82 - Dark Matter
+ID=451199017 | gun=0 | name=M82 - 毒液2占位
+ID=4511990170 | gun=0 | name=M82 - 毒液2占位
+ID=4511990171 | gun=0 | name=M82 - 毒液2占位
+ID=4511990172 | gun=0 | name=M82 - 毒液2占位
+ID=4511990173 | gun=0 | name=M82 - 毒液2占位
+ID=4511990173 | gun=0 | name=M82 - 毒液2占位
+ID=4511990173 | gun=0 | name=M82 - 毒液2占位
+ID=4511990173 | gun=0 | name=M82 - 毒液2占位
+ID=451199018 | gun=0 | name=M82 - 毒液3占位
+ID=4511990180 | gun=0 | name=M82 - 毒液3占位
+ID=4511990181 | gun=0 | name=M82 - 毒液3占位
+ID=4511990182 | gun=0 | name=M82 - 毒液3占位
+ID=4511990183 | gun=0 | name=M82 - 毒液3占位
+ID=4511990183 | gun=0 | name=M82 - 毒液3占位
+ID=4511990183 | gun=0 | name=M82 - 毒液3占位
+ID=4511990183 | gun=0 | name=M82 - 毒液3占位
+ID=451199019 | gun=0 | name=M82 - 毒液4占位
+ID=4511990190 | gun=0 | name=M82 - 毒液4占位
+ID=4511990191 | gun=0 | name=M82 - 毒液4占位
+ID=4511990192 | gun=0 | name=M82 - 毒液4占位
+ID=4511990193 | gun=0 | name=M82 - 毒液4占位
+ID=4511990193 | gun=0 | name=M82 - 毒液4占位
+ID=4511990193 | gun=0 | name=M82 - 毒液4占位
+ID=4511990193 | gun=0 | name=M82 - 毒液4占位
+ID=531199001 | gun=0 | name=SKS - Sunrise
+ID=531199001 | gun=0 | name=SKS - Sunrise
+ID=531199001 | gun=0 | name=SKS - Sunrise
+ID=531199002 | gun=0 | name=SKS - Mumen Rider
+ID=531199002 | gun=0 | name=SKS - Mumen Rider
+ID=531199002 | gun=0 | name=SKS - Mumen Rider
+ID=531199002 | gun=0 | name=SKS - Mumen Rider
+ID=531199003 | gun=0 | name=SKS - Elysium
+ID=531199003 | gun=0 | name=SKS - Elysium
+ID=531199003 | gun=0 | name=SKS - Elysium
+ID=531199003 | gun=0 | name=SKS - Elysium
+ID=531199003 | gun=0 | name=SKS - Elysium
+ID=531199004 | gun=0 | name=SKS - Hellbound
+ID=531199004 | gun=0 | name=SKS - Hellbound
+ID=531199004 | gun=0 | name=SKS - Hellbound
+ID=531199004 | gun=0 | name=SKS - Hellbound
+ID=531199004 | gun=0 | name=SKS - Hellbound
+ID=531199005 | gun=0 | name=SKS - Twilight
+ID=531199005 | gun=0 | name=SKS - Twilight
+ID=531199005 | gun=0 | name=SKS - Twilight
+ID=3022 | gun=0 | name=Glock - Scribble
+ID=41100003 | gun=0 | name=Glock - Radiant
+ID=151100001 | gun=0 | name=Desert Eagle - Cordon
+ID=41100002 | gun=0 | name=Glock - Shark Rush
+ID=151100002 | gun=0 | name=Desert Eagle - Hacker
+ID=151100004 | gun=0 | name=Desert Eagle - Hawk Wing
+ID=151100003 | gun=0 | name=Desert Eagle - Viper
+ID=41100004 | gun=0 | name=Glock - Emerald Shadow
+ID=151100005 | gun=0 | name=Desert Eagle - Lava
+ID=41100005 | gun=0 | name=Glock - Macabre Delight
+ID=41100006 | gun=0 | name=Glock - Misty Horizon
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=41100007 | gun=0 | name=Glock - Holiday Spirit
+ID=151100007 | gun=0 | name=Desert Eagle - Crimson
+ID=41100003 | gun=0 | name=Glock - Radiant
+ID=41100003 | gun=0 | name=Glock - Radiant
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100008 | gun=0 | name=Desert Eagle - Power Surge
+ID=41100008 | gun=0 | name=Glock - Deadly Neon
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=41100009 | gun=0 | name=Glock - Glacier
+ID=41100009 | gun=0 | name=Glock - Glacier
+ID=41100009 | gun=0 | name=Glock - Glacier
+ID=151100009 | gun=0 | name=Desert Eagle - Ghostfire
+ID=151100009 | gun=0 | name=Desert Eagle - Ghostfire
+ID=151100009 | gun=0 | name=Desert Eagle - Ghostfire
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=41100010 | gun=0 | name=Glock - Haunted
+ID=41100010 | gun=0 | name=Glock - Haunted
+ID=41100010 | gun=0 | name=Glock - Haunted
+ID=151100010 | gun=0 | name=Desert Eagle - Lava
+ID=151100010 | gun=0 | name=Desert Eagle - Lava
+ID=151100010 | gun=0 | name=Desert Eagle - Lava
+ID=41100011 | gun=0 | name=Glock - Celestial
+ID=41100011 | gun=0 | name=Glock - Celestial
+ID=41100011 | gun=0 | name=Glock - Celestial
+ID=151100011 | gun=0 | name=Desert Eagle - Sacred Arbiter
+ID=151100011 | gun=0 | name=Desert Eagle - Sacred Arbiter
+ID=151100011 | gun=0 | name=Desert Eagle - Sacred Arbiter
+ID=151100011 | gun=0 | name=Desert Eagle - Sacred Arbiter
+ID=151100011 | gun=0 | name=Desert Eagle - Sacred Arbiter
+ID=151100012 | gun=0 | name=Desert Eagle - Hellhound
+ID=151100012 | gun=0 | name=Desert Eagle - Hellhound
+ID=151100012 | gun=0 | name=Desert Eagle - Hellhound
+ID=151100013 | gun=0 | name=Desert Eagle - Glacier
+ID=151100013 | gun=0 | name=Desert Eagle - Glacier
+ID=151100013 | gun=0 | name=Desert Eagle - Glacier
+ID=41100012 | gun=0 | name=Glock - Lava
+ID=41100012 | gun=0 | name=Glock - Lava
+ID=41100012 | gun=0 | name=Glock - Lava
+ID=41100013 | gun=0 | name=Glock - Venom
+ID=41100013 | gun=0 | name=Glock - Venom
+ID=41100013 | gun=0 | name=Glock - Venom
+ID=41100014 | gun=0 | name=Glock - Glory
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=41100015 | gun=0 | name=Glock - Blood Vengeance
+ID=41100015 | gun=0 | name=Glock - Blood Vengeance
+ID=41100015 | gun=0 | name=Glock - Blood Vengeance
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151199001 | gun=0 | name=Desert Eagle - Venom
+ID=151199001 | gun=0 | name=Desert Eagle - Venom
+ID=151199001 | gun=0 | name=Desert Eagle - Venom
+ID=151199002 | gun=0 | name=Desert Eagle - Glory
+ID=151199003 | gun=0 | name=Desert Eagle - Undercurrent
+ID=151199003 | gun=0 | name=Desert Eagle - Undercurrent
+ID=151199003 | gun=0 | name=Desert Eagle - Undercurrent
+ID=151199004 | gun=0 | name=Desert Eagle - Blood Vengeance
+ID=151199004 | gun=0 | name=Desert Eagle - Blood Vengeance
+ID=151199004 | gun=0 | name=Desert Eagle - Blood Vengeance
+ID=151199005 | gun=0 | name=Desert Eagle - Celestial
+ID=151199005 | gun=0 | name=Desert Eagle - Celestial
+ID=151199005 | gun=0 | name=Desert Eagle - Celestial
+ID=151199006 | gun=0 | name=Desert Eagle - Infernal
+ID=151199006 | gun=0 | name=Desert Eagle - Infernal
+ID=151199006 | gun=0 | name=Desert Eagle - Infernal
+ID=151199010 | gun=0 | name=Desert Eagle - Abyss
+ID=151199010 | gun=0 | name=Desert Eagle - Abyss
+ID=151199010 | gun=0 | name=Desert Eagle - Abyss
+ID=151199011 | gun=0 | name=Desert Eagle - Fortune Lion
+ID=151199011 | gun=0 | name=Desert Eagle - Fortune Lion
+ID=151199011 | gun=0 | name=Desert Eagle - Fortune Lion
+ID=151199011 | gun=0 | name=Desert Eagle - Fortune Lion
+ID=151199011 | gun=0 | name=Desert Eagle - Fortune Lion
+ID=151199012 | gun=0 | name=Desert Eagle - Scorpius
+ID=151199012 | gun=0 | name=Desert Eagle - Scorpius
+ID=1511990120 | gun=0 | name=Desert Eagle - Scorpius
+ID=1511990121 | gun=0 | name=Desert Eagle - Scorpius
+ID=1511990122 | gun=0 | name=Desert Eagle - Scorpius
+ID=1511990122 | gun=0 | name=Desert Eagle - Scorpius
+ID=301199001 | gun=0 | name=Magnum - Venom
+ID=301199001 | gun=0 | name=Magnum - Venom
+ID=301199001 | gun=0 | name=Magnum - Venom
+ID=301199002 | gun=0 | name=Magnum - Singularity
+ID=301199002 | gun=0 | name=Magnum - Singularity
+ID=301199002 | gun=0 | name=Magnum - Singularity
+ID=301199003 | gun=0 | name=Magnum - Ethereal Blue
+ID=301199003 | gun=0 | name=Magnum - Ethereal Blue
+ID=301199003 | gun=0 | name=Magnum - Ethereal Blue
+ID=301199004 | gun=0 | name=Magnum - Pendulum of Fate
+ID=301199004 | gun=0 | name=Magnum - Pendulum of Fate
+ID=301199004 | gun=0 | name=Magnum - Pendulum of Fate
+ID=301199005 | gun=0 | name=Magnum - Undercurrent
+ID=301199005 | gun=0 | name=Magnum - Undercurrent
+ID=301199005 | gun=0 | name=Magnum - Undercurrent
+ID=301199006 | gun=0 | name=Magnum - Specterstrike
+ID=301199006 | gun=0 | name=Magnum - Specterstrike
+ID=301199006 | gun=0 | name=Magnum - Specterstrike
+ID=301199007 | gun=0 | name=Magnum - Abyss
+ID=301199007 | gun=0 | name=Magnum - Abyss
+ID=301199007 | gun=0 | name=Magnum - Abyss
+ID=301199008 | gun=0 | name=Magnum - Phantomrift
+ID=301199008 | gun=0 | name=Magnum - Phantomrift
+ID=301199008 | gun=0 | name=Magnum - Phantomrift
+ID=301199008 | gun=0 | name=Magnum - Phantomrift
+ID=301199008 | gun=0 | name=Magnum - Phantomrift
+ID=301199009 | gun=0 | name=Magnum - Glory
+ID=301199010 | gun=0 | name=Magnum - Sunrise
+ID=301199010 | gun=0 | name=Magnum - Sunrise
+ID=301199010 | gun=0 | name=Magnum - Sunrise
+ID=301199011 | gun=0 | name=Magnum - Ancient Charm
+ID=301199011 | gun=0 | name=Magnum - Ancient Charm
+ID=301199011 | gun=0 | name=Magnum - Ancient Charm
+ID=301199012 | gun=0 | name=Magnum - Mako
+ID=301199012 | gun=0 | name=Magnum - Mako
+ID=301199012 | gun=0 | name=Magnum - Mako
+ID=301199012 | gun=0 | name=Magnum - Mako
+ID=301199012 | gun=0 | name=Magnum - Mako
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=151100006 | gun=0 | name=Desert Eagle - Red Widow
+ID=3024 | gun=0 | name=RPG-7 - Scribble
+ID=211100001 | gun=0 | name=RPG-7 - Geometry
+ID=211100002 | gun=0 | name=RPG-7 - Leopard
+ID=211100003 | gun=0 | name=RPG-7 - Galaxy
+ID=211100004 | gun=0 | name=RPG-7 - Bolt
+ID=211100005 | gun=0 | name=RPG-7 - Frostbite
+ID=281100001 | gun=0 | name=Minigun - Quantum Hive
+ID=281100002 | gun=0 | name=Minigun - Thunderclash
+ID=281100002 | gun=0 | name=Minigun - Thunderclash
+ID=281100002 | gun=0 | name=Minigun - Thunderclash
+ID=281100003 | gun=0 | name=Minigun - Lava
+ID=281100003 | gun=0 | name=Minigun - Lava
+ID=281100003 | gun=0 | name=Minigun - Lava
+ID=281100004 | gun=0 | name=Minigun - Nuclear Fusion
+ID=281100004 | gun=0 | name=Minigun - Nuclear Fusion
+ID=281100004 | gun=0 | name=Minigun - Nuclear Fusion
+ID=281100005 | gun=0 | name=Minigun - Chasm
+ID=281100005 | gun=0 | name=Minigun - Chasm
+ID=281100005 | gun=0 | name=Minigun - Chasm
+[KNIFE]
+ID=101 | gun=0 | name=Dagger
+ID=11000002 | gun=0 | name=Dagger - Cordon
+ID=11000001 | gun=0 | name=Dagger - Silver Blade
+ID=11000003 | gun=0 | name=Dagger - Hacker
+ID=11000004 | gun=0 | name=Dagger - Snowflake
+ID=11000005 | gun=0 | name=Dagger - Tiger
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000007 | gun=0 | name=Dual Blades - Perdition
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000008 | gun=0 | name=Talon Knife - Scythe
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000009 | gun=0 | name=Dual Blades - Winter's Edge
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000010 | gun=0 | name=Dual Blades - Ultrahard Blade
+ID=11000011 | gun=0 | name=Talon Knife - Sanctum
+ID=11000012 | gun=0 | name=Shuriken - Azure Thunder
+ID=11000013 | gun=0 | name=Dual Blades - Frozen Rebirth
+ID=10000004 | gun=0 | name=Dagger - Gold Glitter
+ID=11000014 | gun=0 | name=Katar - Claw of Oblivion
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000015 | gun=0 | name=Chainblade - Chainflux
+ID=11000016 | gun=0 | name=Kukri - Nexora
+ID=11000017 | gun=0 | name=Blood Crystal Katar
+ID=11000018 | gun=0 | name=Katar - Judgment
+ID=51000006 | gun=0 | name=Butterfly Knife - Violet Jade
+ID=51000007 | gun=0 | name=Butterfly Knife
+ID=51000008 | gun=0 | name=Butterfly Knife - Stagnant Noise
+ID=11000021 | gun=0 | name=Katar - Selachian
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=11000006 | gun=0 | name=Dagger - Iridescent
+ID=103 | gun=0 | name=Axe
+ID=21000001 | gun=0 | name=Axe - Shark Rush
+ID=21000003 | gun=0 | name=Axe - Hawk Wing
+ID=21000004 | gun=0 | name=Axe - Glacier
+ID=21000005 | gun=0 | name=Greataxe - Snowstorm
+ID=21000006 | gun=0 | name=Crowbar
+ID=21000007 | gun=0 | name=Scythe - Harvester
+ID=31000008 | gun=0 | name=Claymore
+ID=21000008 | gun=0 | name=Scythe - Sandstorm
+ID=21000009 | gun=0 | name=The Spear of Longinus
+ID=21000010 | gun=0 | name=One-handed Axe - Crystal Breaker
+ID=21000011 | gun=0 | name=Scythe - Luna Slash
+ID=21000012 | gun=0 | name=Slippers
+ID=21000013 | gun=0 | name=The iron that strikes happy couples
+ID=132 | gun=0 | name=Katana
+ID=31000002 | gun=0 | name=Katana - Radiant
+ID=31000003 | gun=0 | name=Katana - Infernal War
+ID=31000001 | gun=0 | name=Katana - War Tide
+ID=31000004 | gun=0 | name=Katana - Ronin
+ID=31000005 | gun=0 | name=Lightblade - Dark Force
+ID=31000007 | gun=0 | name=Claymore - Judgment
+ID=31000006 | gun=0 | name=Blood Crystal Claymore
+ID=31000009 | gun=0 | name=Sword - Voidedge
+ID=31000010 | gun=0 | name=Lightblade - Limbo
+ID=31000011 | gun=0 | name=Katana - Phase Ripper
+ID=31000012 | gun=0 | name=Katana - Netherflare
+ID=31000013 | gun=0 | name=Zanpakuto - Tensa Zangetsu
+ID=31000014 | gun=0 | name=Zanpakuto - Zangetsu
+ID=31000015 | gun=0 | name=Zanpakuto - Sodenoshirayuki
+ID=31000016 | gun=0 | name=Zanpakuto - Sodenoshirayuki (Bankai)
+ID=31000017 | gun=0 | name=Zanpakuto - Hyorinmaru
+ID=31000018 | gun=0 | name=Tensa Zangetsu
+ID=31000019 | gun=0 | name=Katana - The Path of Rebirth
+ID=31000020 | gun=0 | name=Bald Strike
+ID=31000021 | gun=0 | name=Katana - Dark Matter
+ID=133 | gun=0 | name=Baseball Bat
+ID=41000001 | gun=0 | name=Baseball Bat - Emerald Shadow
+ID=41000002 | gun=0 | name=Baseball Bat - Rock and Roll Spirit
+ID=41000003 | gun=0 | name=Baseball Bat - Candy Cane
+ID=41000004 | gun=0 | name=Golf Club
+ID=134 | gun=0 | name=Butterfly Knife
+ID=51000001 | gun=0 | name=Butterfly Knife - Synthwave
+ID=51000003 | gun=0 | name=Butterfly Knife - Gold
+ID=51000004 | gun=0 | name=Butterfly Knife - Deathstar
+[CHAR]
+ID=3000000010 | hero=101 | name=ETHAN
+ID=3000000020 | hero=102 | name=JET
+ID=3000000030 | hero=103 | name=NOVA
+ID=3000000040 | hero=104 | name=VAL
+ID=3000000050 | hero=105 | name=HANK
+ID=3000000060 | hero=106 | name=SPIKE
+ID=3000000070 | hero=107 | name=E.M.T.
+ID=3000000080 | hero=108 | name=KRAKEN
+ID=3000000100 | hero=112 | name=BLAST
+ID=3000000110 | hero=110 | name=RAN
+ID=3000000120 | hero=111 | name=NACHO
+ID=3000000130 | hero=113 | name=ZERO
+ID=3000000140 | hero=114 | name=VOLT
+ID=3000000150 | hero=115 | name=EMMA
+ID=3000000160 | hero=116 | name=KAINDA
+ID=3000000170 | hero=117 | name=KATYA
+ID=3000000180 | hero=998 | name=Zombie Model
+ID=3000000190 | hero=119 | name=JACK
+ID=3000000220 | hero=122 | name=LUCIAN
+ID=3000000230 | hero=107 | name=E.M.T.
+ID=3000000260 | hero=998 | name=Blood Crystal Special Infected Zombie Model
+ID=3000000270 | hero=124 | name=ALONDRA
+ID=3000000310 | hero=125 | name=VOX
+ID=3000010000 | hero=101 | name=ETHAN - Cyberhunter
+ID=3000010010 | hero=113 | name=ZERO - Agent Zero
+ID=3000010020 | hero=110 | name=RAN - Rave
+ID=3000010030 | hero=111 | name=NACHO - EDM
+ID=3000010040 | hero=102 | name=JET - Cosmonaut
+ID=3000010050 | hero=104 | name=VAL - S.W.A.T
+ID=3000010060 | hero=115 | name=EMMA - Nyan
+ID=3000010070 | hero=115 | name=EMMA - Ebony
+ID=3000010080 | hero=114 | name=VOLT - Duskreaper
+ID=3000010090 | hero=114 | name=VOLT - Overlord
+ID=3000010100 | hero=101 | name=ETHAN - Codebreaker
+ID=3000010101 | hero=101 | name=ETHAN - Tsunami
+ID=3000010102 | hero=101 | name=ETHAN - GILDED
+ID=3000010103 | hero=101 | name=ETHAN - 8-Bit
+ID=3000010104 | hero=101 | name=ETHAN - Darkwalker
+ID=3000010105 | hero=101 | name=Enforcer (Red)
+ID=3000010106 | hero=101 | name=ETHAN - Attack on Titan
+ID=3000010107 | hero=101 | name=ETHAN - Scout Regiment - Eren
+ID=3000010108 | hero=101 | name=ETHAN - Alien Walker
+ID=3000010109 | hero=101 | name=ETHAN - Scout Regiment - Eren
+ID=3000010110 | hero=102 | name=JET - Flameborne
+ID=3000010111 | hero=101 | name=ETHAN - Alien Walker
+ID=3000010112 | hero=101 | name=ETHAN - Alien Walker
+ID=3000010113 | hero=101 | name=ETHAN - Scout Regiment - Eren
+ID=3000010114 | hero=101 | name=ETHAN - Ash
+ID=3000010115 | hero=101 | name=ETHAN - Elite
+ID=3000010501 | hero=105 | name=HANK - Beach Party
+ID=3000020000 | hero=112 | name=BLAST - LAVA
+ID=3000020001 | hero=112 | name=BLAST - 8-Bit
+ID=3000020002 | hero=112 | name=BLAST - OUTCAST
+ID=3000020003 | hero=112 | name=BLAST - Platinum
+ID=3000020004 | hero=112 | name=BLAST - Elite
+ID=3000020010 | hero=110 | name=RAN - Black & Gold
+ID=3000020011 | hero=110 | name=RAN - Elite
+ID=3000020012 | hero=110 | name=RAN - Maiden of Nightfall
+ID=3000020020 | hero=113 | name=ZERO - Kintsugi
+ID=3001010020 | hero=101 | name=ETHAN - Fashion Arcade
+ID=3001010021 | hero=101 | name=ETHAN  - EVA-01
+ID=3001010022 | hero=101 | name=ETHAN  - EVA-01
+ID=3001010024 | hero=101 | name=ETHAN - BIT STRIKE
+ID=3001010026 | hero=101 | name=ETHAN - Thug
+ID=3001010028 | hero=101 | name=Ethan - Byakuya Kuchiki
+ID=3001010029 | hero=101 | name=ETHAN - Pulse
+ID=3001010030 | hero=101 | name=ETHAN  - EVA-01
+ID=3001010032 | hero=101 | name=ETHAN - Raid Mask
+ID=3001010035 | hero=101 | name=ETHAN - Space Hacker
+ID=3001010037 | hero=101 | name=ETHAN - Enzo: Rising Star
+ID=3001010038 | hero=101 | name=ETHAN - Cyberhunter
+ID=3001010039 | hero=101 | name=Ethan - Mumen Rider
+ID=3001010040 | hero=101 | name=Ethan - Mumen Rider
+ID=3001010042 | hero=101 | name=ETHAN - Enzo: Rising Star
+ID=3001010401 | hero=101 | name=ETHAN - Eren: Born Free
+ID=3001010411 | hero=101 | name=ETHAN - Eren: Born Free
+ID=3001010421 | hero=101 | name=ETHAN - Eren: Born Free
+ID=3001010431 | hero=101 | name=ETHAN - PITCH STRIKE
+ID=3001010441 | hero=101 | name=ETHAN - Urbanist
+ID=3001020002 | hero=102 | name=JET - Beryl
+ID=3001020004 | hero=102 | name=JET - Alert
+ID=3001020005 | hero=102 | name=JET - Navy
+ID=3001020006 | hero=102 | name=JET - Scarlet
+ID=3001020007 | hero=102 | name=JET - Oni Samurai
+ID=3001020008 | hero=102 | name=JET - 8-Bit
+ID=3001020009 | hero=102 | name=JET - Frostbane
+ID=3001020011 | hero=102 | name=JET - Blackout Bomber
+ID=3001020012 | hero=102 | name=JET - Burnt Crimson
+ID=3001020013 | hero=102 | name=JET - Elite
+ID=3001020016 | hero=102 | name=JET - BIT STRIKE
+ID=3001020017 | hero=102 | name=JET - Depleted Uranium
+ID=3001020018 | hero=102 | name=JET - Comet
+ID=3001020019 | hero=102 | name=JET - Comet
+ID=3001020020 | hero=102 | name=JET - Comet
+ID=3001020022 | hero=102 | name=JET - Flameborne
+ID=3001020023 | hero=102 | name=JET - Pitch Storm
+ID=3001020241 | hero=102 | name=JET - PITCH STRIKE
+ID=3001020251 | hero=102 | name=JET - Psycho Clown
+ID=3001020261 | hero=102 | name=JET - Psycho Clown
+ID=3001030001 | hero=103 | name=NOVA - Bounty Hunter
+ID=3001030002 | hero=103 | name=NOVA - Dark Violet
+ID=3001030003 | hero=103 | name=NOVA - 8-Bit
+ID=3001030004 | hero=103 | name=NOVA - Scarlet Queen
+ID=3001030005 | hero=103 | name=NOVA - Azure Frost
+ID=3001030006 | hero=103 | name=NOVA - Prism
+ID=3001030007 | hero=103 | name=NOVA - Orange Yellow
+ID=3001030008 | hero=103 | name=Enforcer (Green)
+ID=3001030009 | hero=103 | name=NOVA - Explosive Dancer
+ID=3001030010 | hero=103 | name=NOVA - Elite
+ID=3001030011 | hero=103 | name=NOVA - Nightmare
+ID=3001030012 | hero=103 | name=NOVA - Nightmare
+ID=3001030013 | hero=103 | name=NOVA - Nightmare
+ID=3001030015 | hero=103 | name=NOVA - Red Array
+ID=3001030016 | hero=103 | name=NOVA - BIT STRIKE
+ID=3001030019 | hero=103 | name=NOVA - Rebel Vogue
+ID=3001030020 | hero=103 | name=NOVA - Red Crystal
+ID=3001030021 | hero=103 | name=NOVA - Thorn Rose
+ID=3001030023 | hero=103 | name=NOVA - Crimson Impact
+ID=3001030024 | hero=103 | name=NOVA - Scarlet Queen
+ID=3001030025 | hero=103 | name=NOVA - Thorn Rose
+ID=3001030281 | hero=103 | name=NOVA - PITCH STRIKE
+ID=3001030291 | hero=103 | name=NOVA - Missa's Shark Skin
+ID=3001030301 | hero=103 | name=NOVA - Missa's Shark Skin
+ID=3001030311 | hero=103 | name=NOVA - Shardcrown
+ID=3001030321 | hero=103 | name=NOVA - Shardcrown
+ID=3001030331 | hero=103 | name=NOVA - Shardcrown
+ID=3001030341 | hero=103 | name=NOVA - Shardcrown
+ID=3001030351 | hero=103 | name=NOVA - Shardcrown
+ID=3001030361 | hero=103 | name=NOVA - Shardcrown
+ID=3001030371 | hero=103 | name=NOVA - Bunny Remix
+ID=3001030381 | hero=103 | name=NOVA - Dark Aftermath
+ID=3001030391 | hero=103 | name=NOVA - Shardcrown
+ID=3001030401 | hero=103 | name=NOVA - Shardcrown
+ID=3001030411 | hero=103 | name=NOVA - Shardcrown
+ID=3001030421 | hero=103 | name=NOVA - Shardcrown
+ID=3001030431 | hero=103 | name=NOVA - Shardcrown
+ID=3001030441 | hero=103 | name=NOVA - Shardcrown
+ID=3001030451 | hero=103 | name=NOVA - Shardcrown
+ID=3001030461 | hero=103 | name=NOVA - Shardcrown
+ID=3001030471 | hero=103 | name=NOVA - Shardcrown
+ID=3001030481 | hero=103 | name=NOVA - Shardcrown
+ID=3001040001 | hero=104 | name=VAL - Ruby Blossom
+ID=3001040002 | hero=104 | name=VAL - 8-Bit
+ID=3001040003 | hero=104 | name=Death Game Player
+ID=3001040005 | hero=104 | name=VAL - Ruby
+ID=3001040007 | hero=104 | name=VAL - Dark Violet
+ID=3001040008 | hero=104 | name=VAL - Elite
+ID=3001040011 | hero=104 | name=VAL - BIT STRIKE
+ID=3001040013 | hero=104 | name=VAL - Sakura Pink
+ID=3001040171 | hero=104 | name=VAL - Cleopatra
+ID=3001040181 | hero=104 | name=VAL - Cleopatra
+ID=3001040191 | hero=104 | name=VAL - Cleopatra
+ID=3001040201 | hero=104 | name=VAL - PITCH STRIKE
+ID=3001040211 | hero=104 | name=VAL - Street Spotlight
+ID=3001050001 | hero=105 | name=HANK - Mist
+ID=3001050002 | hero=105 | name=HANK - Scarlet Glow
+ID=3001050003 | hero=105 | name=HANK - 8-Bit
+ID=3001050004 | hero=105 | name=HANK - Snowfield Hunter
+ID=3001050005 | hero=105 | name=HANK - Golden Killer
+ID=3001050006 | hero=105 | name=HANK - Platinum
+ID=3001050007 | hero=105 | name=HANK - Black Gold
+ID=3001050008 | hero=105 | name=HANK - Cowboy
+ID=3001050009 | hero=105 | name=HANK - Elite
+ID=3001050012 | hero=105 | name=HANK - BIT STRIKE
+ID=3001050014 | hero=105 | name=HANK - Sakura Purple
+ID=3001050015 | hero=105 | name=HANK - Thug Boss
+ID=3001050018 | hero=105 | name=HANK - Tricky Smile
+ID=3001050020 | hero=105 | name=HANK - Corsair
+ID=3001050021 | hero=105 | name=HANK - Dune Warrior
+ID=3001050022 | hero=105 | name=HANK - Doom
+ID=3001050023 | hero=105 | name=HANK - Doom
+ID=3001050024 | hero=105 | name=HANK - Doom
+ID=3001050026 | hero=105 | name=HANK - Golden Killer
+ID=3001050251 | hero=105 | name=HANK - PITCH STRIKE
+ID=3001050261 | hero=105 | name=HANK - JuegaGerman
+ID=3001050271 | hero=105 | name=HANK - JuegaGerman
+ID=3001050281 | hero=105 | name=HANK - Mr. Iguana
+ID=3001050291 | hero=105 | name=HANK - Mr. Iguana
+ID=3001060001 | hero=106 | name=SPIKE - 8-Bit
+ID=3001060002 | hero=106 | name=SPIKE - Elite
+ID=3001060004 | hero=106 | name=SPIKE - BIT STRIKE
+ID=3001060006 | hero=106 | name=SPIKE - Pirate
+ID=3001060007 | hero=106 | name=SPIKE - Twilight Baron
+ID=3001060008 | hero=106 | name=SPIKE - Ken Ryuguji
+ID=3001060009 | hero=106 | name=SPIKE - Splash
+ID=3001060010 | hero=106 | name=SPIKE - Toshiro Hitsugaya
+ID=3001060013 | hero=106 | name=SPIKE - Twilight Baron
+ID=3001060121 | hero=106 | name=SPIKE - PITCH STRIKE
+ID=3001060411 | hero=106 | name=SPIKE - Bloody Wolf
+ID=3001070001 | hero=107 | name=E.M.T. - 8-Bit
+ID=3001070002 | hero=107 | name=E.M.T. - Elite
+ID=3001070003 | hero=107 | name=E.M.T. - Rei Skin
+ID=3001070004 | hero=107 | name=E.M.T. - Frost Fighter
+ID=3001070005 | hero=107 | name=E.M.T. - Rei Skin
+ID=3001070006 | hero=107 | name=E.M.T. - BIT STRIKE
+ID=3001070009 | hero=107 | name=E.M.T. - Ghost Lady
+ID=3001070421 | hero=107 | name=E.M.T. - PITCH STRIKE
+ID=3001070441 | hero=107 | name=E.M.T. - White Phantom
+ID=3001070471 | hero=107 | name=E.M.T. - Neon Bunny
+ID=3001080001 | hero=108 | name=KRAKEN - 8-Bit
+ID=3001080003 | hero=108 | name=KRAKEN - Alloy Mecha
+ID=3001080004 | hero=108 | name=KRAKEN - Elite
+ID=3001080006 | hero=108 | name=KRAKEN - BIT STRIKE
+ID=3001080007 | hero=108 | name=KRAKEN - 8-Bit Enforcer
+ID=3001080010 | hero=108 | name=KRAKEN - Void Cloak
+ID=3001080011 | hero=108 | name=KRAKEN - Void Cloak
+ID=3001080012 | hero=108 | name=KRAKEN - Void Cloak
+ID=3001080014 | hero=108 | name=KRAKEN - Purple Lightning
+ID=3001080015 | hero=108 | name=KRAKEN - Crimson Impact
+ID=3001080016 | hero=108 | name=KRAKEN - Enzo: Trend Frontline
+ID=3001080017 | hero=108 | name=KRAKEN - 8-Bit Enforcer
+ID=3001080171 | hero=108 | name=KRAKEN - PITCH STRIKE
+ID=3001100001 | hero=110 | name=RAN - Rosy
+ID=3001100002 | hero=110 | name=RAN - Wintry
+ID=3001100003 | hero=110 | name=RAN - Swift
+ID=3001100004 | hero=110 | name=RAN - 8-Bit
+ID=3001100005 | hero=110 | name=RAN - CRANEBRUSH
+ID=3001100006 | hero=110 | name=RAN - Scout Regiment - Mikasa
+ID=3001100007 | hero=110 | name=RAN - Scout Regiment - Mikasa
+ID=3001100008 | hero=110 | name=RAN - Autumn Yellow
+ID=3001100009 | hero=110 | name=RAN - Frostblaze
+ID=3001100010 | hero=110 | name=RAN - Scout Regiment - Mikasa
+ID=3001100016 | hero=110 | name=RAN - BIT STRIKE
+ID=3001100018 | hero=110 | name=RAN - Rukia Kuchiki
+ID=3001100019 | hero=110 | name=RAN - Crimson Heart
+ID=3001100021 | hero=110 | name=RAN - Deer Spirit
+ID=3001100023 | hero=110 | name=RAN - Duskborne
+ID=3001100025 | hero=110 | name=RAN - Rukia Kuchiki
+ID=3001100026 | hero=110 | name=RAN - Fuzzytale
+ID=3001100027 | hero=110 | name=RAN - Rave
+ID=3001100028 | hero=110 | name=RAN - Deer Spirit
+ID=3001100271 | hero=110 | name=RAN - Mikasa:Angel
+ID=3001100281 | hero=110 | name=RAN - PITCH STRIKE
+ID=3001100291 | hero=110 | name=RAN - Mikasa:Angel
+ID=3001110001 | hero=111 | name=NACHO - Elegant
+ID=3001110002 | hero=111 | name=NACHO - Leaf Green
+ID=3001110003 | hero=111 | name=NACHO - Fiery Red
+ID=3001110004 | hero=111 | name=NACHO - Ocean Blue
+ID=3001110005 | hero=111 | name=NACHO - 8-Bit
+ID=3001110006 | hero=111 | name=NACHO - Tio Blood
+ID=3001110007 | hero=111 | name=Enforcer (Purple)
+ID=3001110008 | hero=111 | name=NACHO - Burnt Crimson
+ID=3001110009 | hero=111 | name=NACHO - Elite
+ID=3001110012 | hero=111 | name=NACHO - BIT STRIKE
+ID=3001110251 | hero=111 | name=NACHO - PITCH STRIKE
+ID=3001110271 | hero=111 | name=NACHO - Trendsetter
+ID=3001120008 | hero=112 | name=BLAST - BIT STRIKE
+ID=3001120010 | hero=112 | name=BLAST - CHAINZ
+ID=3001120131 | hero=112 | name=BLAST - PITCH STRIKE
+ID=3001120171 | hero=112 | name=Blast - Street Pitch
+ID=3001130001 | hero=113 | name=ZERO - Dripped Out
+ID=3001130002 | hero=113 | name=ZERO - Scarlet
+ID=3001130003 | hero=113 | name=ZERO - Autumn
+ID=3001130004 | hero=113 | name=ZERO - Oni Samurai
+ID=3001130005 | hero=113 | name=ZERO - 8-Bit
+ID=3001130006 | hero=113 | name=ZERO - Bloodstained
+ID=3001130007 | hero=113 | name=ZERO - Scout Regiment - Levi
+ID=3001130008 | hero=113 | name=ZERO - Scout Regiment - Levi
+ID=3001130009 | hero=113 | name=ZERO - Scout Regiment - Levi
+ID=3001130010 | hero=113 | name=ZERO - Thunder
+ID=3001130011 | hero=113 | name=ZERO - Violet Mist
+ID=3001130012 | hero=113 | name=ZERO - Elite
+ID=3001130013 | hero=113 | name=ZERO - Nullifier
+ID=3001130014 | hero=113 | name=ZERO - Burnt Crimson
+ID=3001130020 | hero=113 | name=ZERO - Odashadow
+ID=3001130021 | hero=113 | name=ZERO - Odashadow
+ID=3001130022 | hero=113 | name=ZERO - Odashadow
+ID=3001130024 | hero=113 | name=ZERO - Ichigo Kurosaki
+ID=3001130026 | hero=113 | name=ZERO - Haze Blaze
+ID=3001130027 | hero=113 | name=ZERO - Ichigo Kurosaki
+ID=3001130028 | hero=113 | name=ZERO - Nullblade
+ID=3001130029 | hero=113 | name=ZERO - Golden Master
+ID=3001130030 | hero=113 | name=ZERO - Agent Zero
+ID=3001130031 | hero=113 | name=ZERO - Nullifier
+ID=3001130032 | hero=113 | name=ZERO - Tailwind
+ID=3001130331 | hero=113 | name=ZERO - Levi: Battle-Hardened
+ID=3001130341 | hero=113 | name=ZERO - PITCH STRIKE
+ID=3001130351 | hero=113 | name=ZERO - Levi: Battle-Hardened
+ID=3001130361 | hero=113 | name=ZERO - Dark Matter
+ID=3001130371 | hero=113 | name=ZERO - Dark Matter
+ID=3001130381 | hero=113 | name=ZERO - Dark Matter
+ID=3001140001 | hero=114 | name=VOLT - Business Suit
+ID=3001140002 | hero=114 | name=VOLT - Navy
+ID=3001140003 | hero=114 | name=VOLT - Scarlet Count
+ID=3001140004 | hero=114 | name=VOLT - 8-Bit
+ID=3001140005 | hero=114 | name=VOLT - Tycoon
+ID=3001140006 | hero=114 | name=VOLT - Platinum
+ID=3001140008 | hero=114 | name=VOLT - Armored Titan
+ID=3001140010 | hero=114 | name=VOLT - DeathClaw
+ID=3001140011 | hero=114 | name=VOLT - Elite
+ID=3001140012 | hero=114 | name=VOLT - DeathClaw
+ID=3001140013 | hero=114 | name=VOLT - DeathClaw
+ID=3001140015 | hero=114 | name=VOLT - Burnt Crimson
+ID=3001140017 | hero=114 | name=VOLT - BIT STRIKE
+ID=3001140019 | hero=114 | name=VOLT - Thug
+ID=3001140030 | hero=114 | name=VOLT - Halloween Nightmare
+ID=3001140032 | hero=114 | name=VOLT - Ash Lord
+ID=3001140033 | hero=114 | name=VOLT - Izana Kurokawa
+ID=3001140034 | hero=114 | name=VOLT - Izana Kurokawa
+ID=3001140035 | hero=114 | name=VOLT - Mantra
+ID=3001140036 | hero=114 | name=VOLT - Mantra
+ID=3001140037 | hero=114 | name=VOLT - Mantra
+ID=3001140039 | hero=114 | name=VOLT - Overlord
+ID=3001140040 | hero=114 | name=VOLT - Izana Kurokawa
+ID=3001140041 | hero=114 | name=VOLT - Pitch Vanguard
+ID=3001140311 | hero=114 | name=VOLT - PITCH STRIKE
+ID=3001150001 | hero=115 | name=EMMA - Scarlet
+ID=3001150002 | hero=115 | name=EMMA - Leopard
+ID=3001150003 | hero=115 | name=EMMA - Hexa
+ID=3001150004 | hero=115 | name=EMMA - 8-Bit
+ID=3001150005 | hero=115 | name=EMMA - Snowstorm
+ID=3001150006 | hero=115 | name=EMMA - Ghost
+ID=3001150007 | hero=115 | name=Enforcer (Yellow)
+ID=3001150008 | hero=115 | name=EMMA - Platinum
+ID=3001150009 | hero=115 | name=EMMA - ENERGY BLOOM
+ID=3001150010 | hero=115 | name=EMMA - BEAR PAJAMAS
+ID=3001150011 | hero=115 | name=EMMA - Elite
+ID=3001150015 | hero=115 | name=EMMA - BIT STRIKE
+ID=3001150017 | hero=115 | name=EMMA - Thug
+ID=3001150019 | hero=115 | name=EMMA - Pulse
+ID=3001150020 | hero=115 | name=EMMA - Crimson Curse
+ID=3001150032 | hero=115 | name=EMMA - Elizabeth
+ID=3001150033 | hero=115 | name=EMMA - Royal
+ID=3001150034 | hero=115 | name=EMMA - Elizabeth (Goddess)
+ID=3001150035 | hero=115 | name=EMMA - Shy Face
+ID=3001150036 | hero=115 | name=EMMA - Royal
+ID=3001150038 | hero=115 | name=EMMA - Royal
+ID=3001150039 | hero=115 | name=EMMA - Starship
+ID=3001150041 | hero=115 | name=EMMA - Luxie
+ID=3001150042 | hero=115 | name=EMMA - Luxie
+ID=3001150043 | hero=115 | name=EMMA - Luxie
+ID=3001150045 | hero=115 | name=EMMA - Elizabeth (Goddess)
+ID=3001150046 | hero=115 | name=EMMA - Elizabeth (Goddess)
+ID=3001150047 | hero=115 | name=EMMA - Elizabeth
+ID=3001150050 | hero=115 | name=EMMA - Hexa
+ID=3001150051 | hero=115 | name=EMMA - ENERGY BLOOM
+ID=3001150052 | hero=115 | name=EMMA - BEAR PAJAMAS
+ID=3001150053 | hero=115 | name=EMMA - Pitch Sweetie
+ID=3001150054 | hero=115 | name=EMMA - PITCH STRIKE
+ID=3001150401 | hero=115 | name=EMMA - Azure Wish
+ID=3001160001 | hero=116 | name=KAINDA - Ranger
+ID=3001160002 | hero=116 | name=KAINDA - Amber
+ID=3001160003 | hero=116 | name=KAINDA - 8-Bit
+ID=3001160004 | hero=116 | name=KAINDA - Icy Edge
+ID=3001160005 | hero=116 | name=KAINDA - Elite
+ID=3001160007 | hero=116 | name=KAINDA - Yellow Array
+ID=3001160008 | hero=116 | name=KAINDA - BIT STRIKE
+ID=3001160011 | hero=116 | name=KAINDA - Apex Runner
+ID=3001160012 | hero=116 | name=KAINDA - Neon Edge
+ID=3001160151 | hero=116 | name=KAINDA - PITCH STRIKE
+ID=3001170001 | hero=117 | name=KATYA - Asuka
+ID=3001170002 | hero=117 | name=KATYA - Geisha Gear
+ID=3001170003 | hero=117 | name=KATYA - EVA-02
+ID=3001170004 | hero=117 | name=KATYA - Elite
+ID=3001170005 | hero=117 | name=KATYA - VEXX
+ID=3001170006 | hero=117 | name=KATYA - Crimson Heart
+ID=3001170007 | hero=117 | name=KATYA - Asuka
+ID=3001170009 | hero=117 | name=KATYA - Grafflux
+ID=3001170012 | hero=117 | name=KATYA - Glint
+ID=3001170013 | hero=117 | name=KATYA - Glint
+ID=3001170014 | hero=117 | name=KATYA - Glint
+ID=3001170016 | hero=117 | name=KATYA - VEXX
+ID=3001170017 | hero=117 | name=KATYA - PITCH STRIKE
+ID=3001170161 | hero=117 | name=KATYA - Female Titan
+ID=3001170171 | hero=117 | name=KATYA - Female Titan
+ID=3001170181 | hero=117 | name=KATYA - Getaway
+ID=3001170191 | hero=117 | name=KATYA - Sakura Neko
+ID=3001190001 | hero=119 | name=JACK - Elite
+ID=3001190002 | hero=119 | name=JACK - BIT STRIKE
+ID=3001190004 | hero=119 | name=JACK - Desert Guardian
+ID=3001190006 | hero=119 | name=JACK - King of Gold
+ID=3001190008 | hero=119 | name=JACK - Pirate
+ID=3001190009 | hero=119 | name=JACK - Starship
+ID=3001190010 | hero=119 | name=JACK - Takemichi Hanagaki
+ID=3001190011 | hero=119 | name=Jack - The Strongest Hero
+ID=3001190012 | hero=119 | name=Jack - The Strongest Hero
+ID=3001190121 | hero=119 | name=JACK - PITCH STRIKE
+ID=3001190131 | hero=119 | name=JACK - Fernanfloo
+ID=3001190141 | hero=119 | name=JACK - Fernanfloo
+ID=3001190151 | hero=119 | name=JACK - Top Banana
+ID=3001220001 | hero=122 | name=LUCIAN - Elite
+ID=3001220002 | hero=113 | name=ZERO - BIT STRIKE
+ID=3001220003 | hero=122 | name=LUCIAN - BIT STRIKE
+ID=3001220004 | hero=122 | name=LUCIAN - Depleted Uranium
+ID=3001220006 | hero=122 | name=LUCIAN - The Unshackled
+ID=3001220007 | hero=122 | name=LUCIAN - Winter Star
+ID=3001220008 | hero=122 | name=LUCIAN - Red Crystal
+ID=3001220010 | hero=122 | name=LUCIAN - Meliodas
+ID=3001220011 | hero=122 | name=LUCIAN - Meliodas (Demon)
+ID=3001220012 | hero=122 | name=LUCIAN- 占位-梅利奥达斯-无剑版（入场用）
+ID=3001220013 | hero=122 | name=LUCIAN - Keisuke Baji
+ID=3001220014 | hero=122 | name=LUCIAN - Meliodas (Demon)
+ID=3001220015 | hero=122 | name=LUCIAN - Meliodas (Demon)
+ID=3001220016 | hero=122 | name=LUCIAN - Meliodas
+ID=3001220019 | hero=122 | name=LUCIAN - Freeride
+ID=3001220181 | hero=122 | name=LUCIAN - PITCH STRIKE
+ID=3001220191 | hero=122 | name=LUCIAN - Renegade
+ID=3001240012 | hero=124 | name=ALONDRA - Jumper: Arc
+ID=3001240013 | hero=124 | name=ALONDRA - Jumper: Arc
+ID=3001240014 | hero=124 | name=ALONDRA - Jumper: Arc
+ID=3001240051 | hero=124 | name=ALONDRA - PITCH STRIKE
+ID=3001240061 | hero=124 | name=ALONDRA - 8-Bit
+ID=3001240071 | hero=124 | name=ALONDRA - BIT STRIKE
+ID=3001250011 | hero=125 | name=VOX - Elite
+ID=3001250061 | hero=125 | name=VOX - Shadow Remix
+ID=3001260010 | hero=124 | name=ALONDRA - Elite
+ID=3001260011 | hero=124 | name=ALONDRA - Neon Edge
+ID=3100000010 | hero=101 | name=ETHAN - Pumpkin Head
+ID=3100000020 | hero=102 | name=JET - Pumpkin Head
+ID=3100000030 | hero=103 | name=NOVA - Pumpkin Head
+ID=3100000040 | hero=104 | name=VAL - Pumpkin Head
+ID=3100000050 | hero=105 | name=HANK - Pumpkin Head
+ID=3100000060 | hero=106 | name=SPIKE - Pumpkin Head
+ID=3100000070 | hero=107 | name=E.M.T. - Pumpkin Head
+ID=3100000080 | hero=108 | name=KRAKEN - Pumpkin Head
+ID=3100000100 | hero=112 | name=BLAST - Pumpkin Head
+ID=3100000110 | hero=110 | name=RAN - Pumpkin Head
+ID=3100000120 | hero=111 | name=NACHO - Pumpkin Head
+ID=3100000130 | hero=113 | name=ZERO - Pumpkin Head
+ID=3100000140 | hero=114 | name=VOLT - Pumpkin Head
+ID=3100000150 | hero=115 | name=EMMA - Pumpkin Head
+ID=3100000160 | hero=116 | name=KAINDA - Pumpkin Head
+ID=3100000210 | hero=101 | name=ETHAN Cowboy Hat
+ID=3100000220 | hero=102 | name=JET Cowboy Hat
+ID=3100000230 | hero=103 | name=NOVA Cowboy Hat
+ID=3100000240 | hero=104 | name=VAL Cowboy Hat
+ID=3100000250 | hero=105 | name=HANK Cowboy Hat
+ID=3100000260 | hero=106 | name=SPIKE Cowboy Hat
+ID=3100000270 | hero=107 | name=E.M.T. Cowboy Hat
+ID=3100000280 | hero=108 | name=KRAKEN Cowboy Hat
+ID=3100000290 | hero=112 | name=BLAST Cowboy Hat
+ID=3100000300 | hero=110 | name=RAN Cowboy Hat
+ID=3100000310 | hero=111 | name=NACHO Cowboy Hat
+ID=3100000320 | hero=113 | name=ZERO Cowboy Hat
+ID=3100000330 | hero=114 | name=VOLT Cowboy Hat
+ID=3100000340 | hero=115 | name=EMMA Cowboy Hat
+ID=3100000350 | hero=116 | name=KAINDA Cowboy Hat
+ID=3100000360 | hero=119 | name=JACK - Cowboy Hat
+ID=3110000040 | hero=104 | name=VAL - Thug
+ID=3110000100 | hero=112 | name=BLAST - Thug
+ID=3110000110 | hero=110 | name=RAN - Thug
+ID=3110000120 | hero=111 | name=NACHO - Thug
+ID=3110000130 | hero=113 | name=ZERO - Thug
+ID=3110000160 | hero=116 | name=KAINDA - Thug
+ID=3110000220 | hero=122 | name=LUCIAN - Thug
+ID=3110000225 | hero=102 | name=JET - Day of the Dead Skin
+ID=3110000226 | hero=115 | name=EMMA - Day of the Dead Skin
+ID=3110000228 | hero=116 | name=KAINDA - Day of the Dead Skin
+ID=3110000229 | hero=104 | name=VAL - Day of the Dead Skin
+ID=3110000230 | hero=117 | name=KATYA - Day of the Dead Skin
+ID=3110000233 | hero=119 | name=JACK - Day of the Dead Skin
+ID=3110000236 | hero=122 | name=LUCIAN - Day of the Dead Skin
+ID=3110000239 | hero=110 | name=RAN - Day of the Dead Skin
+ID=3110000240 | hero=111 | name=NACHO - Day of the Dead Skin
+ID=3110000261 | hero=111 | name=NACHO - Manjiro Sano: Bloody Halloween
+ID=3110000262 | hero=111 | name=NACHO - Manjiro Sano: Bloody Halloween
+ID=3110000263 | hero=111 | name=NACHO - Enzo: Coronation
+ID=3110000264 | hero=111 | name=NACHO - EDM
+ID=3110000265 | hero=111 | name=NACHO - Manjiro Sano: Bloody Halloween
+ID=3110000266 | hero=111 | name=Nacho - Genos: Limit Break
+ID=3110000267 | hero=111 | name=Nacho - Genos: Limit Break
+ID=3110000269 | hero=111 | name=NACHO - Enzo: Coronation
+ID=3110000270 | hero=111 | name=NACHO - Enzo: Coronation
+ID=3110000272 | hero=111 | name=Nacho - Genos: Limit Break
+ID=3110000350 | hero=104 | name=VAL - Holiday
+ID=3110000352 | hero=104 | name=VAL - Urban Guardian
+ID=30011600010 | hero=116 | name=KAINDA - Fallout Gear

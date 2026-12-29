@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "module": "gclient.framework.entities.camera",
+  "class": "Camera",
+  "fps_id": 0,
+  "tps_id": 9,
+  "methods": {
+    "ApplyCamera": "7d9e3e7b36eaf304154654320c901dc7c7ee6a629f4bc0c120d9cdad6188400d",
+    "RestoreCamera": "dec45ded90011246abc0e5693f2b8be8a8db49449b1b8aef314a6e7e7aba77d2",
+    "SetAimCamera": "2c61196595a9eac19aabeaf7c94a9f8d1e8879577104b31faa480e0c6aab0d72",
+    "SetTpsModelVisible": "1b0b234182554550c96b5574f9451619616192d2fb4c0c6c38b8d97456ad1320"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "restaurar": false,
+  "selecao": {
+    "888888": 31000018
+  },
+  "atualizados": 0,
+  "falhas_refresh": [],
+  "equipamentos_resolvidos": {
+    "888888": 31000018
+  }
+}

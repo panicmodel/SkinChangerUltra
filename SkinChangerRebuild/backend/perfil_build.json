@@ -1,0 +1,21 @@
+{
+  "build_steam": "nao confirmada",
+  "sha256": "1fd716f9e4c82e62d7bf3c1f5de02084dd8ad5a0d171ceaf1d6a3df488d38383",
+  "status": "validado em processo: assinaturas conferidas; coletor retornou tabelas obrigatorias",
+  "funcoes": {
+    "ensure": {
+      "rva": "0x2b93a30",
+      "bytes": "48895c2410574883ec20488d0d274c8706e83ad40c00488bd84885c0754a488b"
+    },
+    "run": {
+      "rva": "0x2b55440",
+      "bytes": "48895c24084889742410574883ec40488bf1488bda488d0d5c625402e8cfbf01"
+    },
+    "release": {
+      "rva": "0x2b93b00",
+      "bytes": "48895c2410574883ec208bf9488d0d554b8706e868d30c00488bd84885c00f84"
+    }
+  },
+  "pe_timestamp": "0x6b214e44",
+  "size_of_image": "0x9693000"
+}

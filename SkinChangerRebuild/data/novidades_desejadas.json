@@ -1,0 +1,43 @@
+{
+  "weapon": {
+    "M4A1": ["Dominator"],
+    "Origin-12": ["Flame Fox"],
+    "KAG-6": ["Endbringer"],
+    "SCAR": ["Encore"],
+    "AR97": ["Blood Vengeance"],
+    "FAL": ["Molten Core"],
+    "FN2000": ["Graffiti Art"],
+    "Galil": ["Neon Shard", "Starbreaker"],
+    "QBZ95": ["Flame Fox"],
+    "RPK": ["Neon Shard", "Astral Resonance"],
+    "HK416": ["VOX Engine", "Rebel Pioneer", "Crimson Storm"],
+    "G36": ["Aureate"],
+    "UMP45": ["Scorpius"],
+    "Bizon": ["Turbulence"],
+    "Thompson": ["Flame Fox"],
+    "Scorpion": ["Blazing Beats"],
+    "M1887": ["Neon Shard", "Turbulence"],
+    "S868": ["Mind Calculation"],
+    "Kala": ["Endbringer"],
+    "M700": ["Halo"],
+    "Kar98k": ["Pendulum of Fate"],
+    "SVD": ["Molten Core"],
+    "SKS": ["Crimson Storm"],
+    "Magnum": ["Starbreaker"]
+  },
+  "melee": {
+    "Butterfly Knife": ["Sunset Vice"],
+    "Hammer": ["Bassline"],
+    "Katana": ["RGBlade: Overlord"],
+    "Chainsword": ["Thunder Lash"]
+  },
+  "hero": {
+    "JET": ["Masked Bandit"],
+    "NOVA": ["Graffiti Artist"],
+    "ZERO": ["Neon Drifter"],
+    "EMMA": ["Candy Cloud"],
+    "KATYA": ["Flutter"],
+    "JACK": ["DJ Snake"],
+    "VOX": ["Headliner"]
+  }
+}

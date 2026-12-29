@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "atualizados": 1,
+  "recriados": 1,
+  "falhas": [],
+  "artefato": "RAZE",
+  "template_id": 91000004,
+  "tema": "Default",
+  "nivel": 3,
+  "variante": 7,
+  "attrs": {
+    "1": 14269,
+    "2": 24270,
+    "3": 34268,
+    "4": 45274
+  },
+  "cor": "Branco",
+  "conjunto_resolvido": 12
+}

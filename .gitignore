@@ -1,0 +1,42 @@
+# Saidas de build / binarios compilados (nao sao fonte do projeto)
+SkinChangerRebuild/build/
+SkinChangerRebuild/cliente/
+SkinChangerRebuild/cliente-keyauth/
+SkinChangerRebuild/cliente-sem-licenca/
+SkinChangerRebuild/backend/imgui_menu/bridge_runtime/
+
+# Materiais extraidos/originais de terceiros (jogo) - nao sao codigo do projeto
+Referencias/
+RecursosExtraidos/
+_unpacked/
+
+# Dados de runtime coletados / backups grandes gerados automaticamente
+SkinChangerRebuild/backend/sessions/
+SkinChangerRebuild/backend/catalog_backups/
+
+# Estado do editor/ferramentas
+SkinChangerRebuild/.vs/
+SkinChangerRebuild/.olivia/
+__pycache__/
+*.pyc
+
+# Artefatos intermediarios de build C++
+*.obj
+*.iobj
+*.ipdb
+*.pdb
+*.ilk
+*.exp
+*.res
+*.tlog
+*.log
+*.idb
+*.pch
+*.recipe
+*.bsc
+
+# Estado local / configs de runtime do cheat
+menu_key.cfg
+favorites.cfg
+host.log
+*.vcxproj.user

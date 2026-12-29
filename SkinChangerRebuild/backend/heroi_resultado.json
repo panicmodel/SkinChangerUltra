@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "restaurar": false,
+  "hero_selecao": [
+    115,
+    3001150036
+  ],
+  "lobby_atualizado": 0,
+  "partida_atualizada": 0,
+  "falhas": [],
+  "diagnostico": [],
+  "visual_livre": true,
+  "visual_preservado": true,
+  "hooks": 4,
+  "persistencia_ativa": true
+}

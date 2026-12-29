@@ -1,0 +1,19 @@
+{
+  "build_steam": "26695849",
+  "sha256": "24c1ba6e75e0028b74e3a34ebc2808b90ed014713dda874b5adc719b83ceead1",
+  "status": "assinaturas unicas no arquivo; validacao em jogo pendente",
+  "funcoes": {
+    "ensure": {
+      "rva": "0x2ae8450",
+      "bytes": "48895c2410574883ec20488d0d07827806e8cad30c00488bd84885c0754a488b"
+    },
+    "run": {
+      "rva": "0x2aaa120",
+      "bytes": "48895c24084889742410574883ec40488bf1488bda488d0dbc2b5002e8efbe01"
+    },
+    "release": {
+      "rva": "0x2ae8520",
+      "bytes": "48895c2410574883ec208bf9488d0d35817806e8f8d20c00488bd84885c00f84"
+    }
+  }
+}

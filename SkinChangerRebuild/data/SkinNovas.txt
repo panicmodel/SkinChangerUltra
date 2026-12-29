@@ -1,0 +1,301 @@
+============================================================
+ SKINS NOVAS - BloodStrike
+ Gerado: 2026-10-20 10:05:15
+ Base: SkinsArmaFaca.txt (1391 ids arma + 470 ids char)
+       + personagens_lista.txt
+
+ [A] SKINS NOVAS       39  (nome e id desconhecidos)
+ [B] VARIANTES NOVAS    0  (nome ja na lista, id fora dela)
+ [C] HERO_SKIN_ID SEM ITEM  110  (radar de skin nao lancada)
+============================================================
+
+############################################################
+# A) SKINS NOVAS  -  35 arma/faca + 4 personagem
+############################################################
+
+--- COLE NA SkinsArmaFaca.txt ---
+ID=271199022 | gun=27 | name=AR97 - Astral Ode
+ID=501199004 | gun=50 | name=Bizon - Mind Calculation
+ID=21000015 | gun=0 | name=Chainsaw - Buzzkill
+ID=151199009 | gun=15 | name=Desert Eagle - Molten Core
+ID=381199026 | gun=38 | name=Galil - Haunted Saw
+ID=3811990260 | gun=38 | name=Galil - Haunted Saw
+ID=3811990261 | gun=38 | name=Galil - Haunted Saw
+ID=3811990262 | gun=38 | name=Galil - Haunted Saw
+ID=381199027 | gun=38 | name=Galil - Menace
+ID=3811990270 | gun=38 | name=Galil - Menace
+ID=3811990271 | gun=38 | name=Galil - Menace
+ID=3811990272 | gun=38 | name=Galil - Menace
+ID=331199021 | gun=33 | name=Kar98k - Foxfire
+ID=3311990210 | gun=33 | name=Kar98k - Foxfire
+ID=3311990211 | gun=33 | name=Kar98k - Foxfire
+ID=3311990212 | gun=33 | name=Kar98k - Foxfire
+ID=3311990213 | gun=33 | name=Kar98k - Foxfire
+ID=331199020 | gun=33 | name=Kar98k - Shuriken
+ID=3311990200 | gun=33 | name=Kar98k - Shuriken
+ID=3311990201 | gun=33 | name=Kar98k - Shuriken
+ID=3311990202 | gun=33 | name=Kar98k - Shuriken
+ID=3311990203 | gun=33 | name=Kar98k - Shuriken
+ID=451199015 | gun=45 | name=M82 - Hellhound
+ID=481199009 | gun=48 | name=MP7 - Netherflame
+ID=4811990090 | gun=48 | name=MP7 - Netherflame
+ID=4811990091 | gun=48 | name=MP7 - Netherflame
+ID=4811990092 | gun=48 | name=MP7 - Netherflame
+ID=61199014 | gun=6 | name=Origin-12 - Endbringer
+ID=491199005 | gun=49 | name=S868 - Crimson Verdict
+ID=541199004 | gun=54 | name=Scorpion - Explorer
+ID=441199018 | gun=44 | name=Spear - Blossom
+ID=4411990180 | gun=44 | name=Spear - Blossom
+ID=4411990181 | gun=44 | name=Spear - Blossom
+ID=4411990182 | gun=44 | name=Spear - Blossom
+ID=161199011 | gun=16 | name=URB - Molten Core
+
+--- COLE NA personagens_lista.txt ---
+3001150411,115,EMMA - Veiled Beauty
+3001080191,108,KRAKEN - Vanish
+3001080181,108,KRAKEN - Vanish
+3001080201,108,KRAKEN - Vanish
+
+############################################################
+# B) VARIANTES NOVAS  -  0 arma/faca + 0 personagem
+############################################################
+
+============================================================
+ DETALHE
+============================================================
+
+[A) SKINS NOVAS] (39)
+
+  EMMA - Veiled Beauty  (1 id)
+      hero=115   hero_skin_id=41    model=511500412   data=-           -> cskin 115 41
+         item_ids: 3001150411
+
+  KRAKEN - Vanish  (3 ids)
+      hero=108   hero_skin_id=19    model=510800182   data=-           -> cskin 108 19
+         item_ids: 3001080191
+      hero=108   hero_skin_id=18    model=510800182   data=-           -> cskin 108 18
+         item_ids: 3001080181
+      hero=108   hero_skin_id=20    model=510800185   data=-           -> cskin 108 20
+         item_ids: 3001080201
+
+  AR97 - Astral Ode  (1 id)
+      tpl=271199022    var=5  data=-           item_ids: 5100270220, 5100270222, 5100270223, 5100270224, 5100270225
+
+  Bizon - Mind Calculation  (1 id)
+      tpl=501199004    var=5  data=-           item_ids: 5200500040, 5200500042, 5200500043, 5200500044, 5200500045
+
+  Chainsaw - Buzzkill  (1 id)
+      tpl=21000015     var=1  data=-           item_ids: 2020000280
+
+  Desert Eagle - Molten Core  (1 id)
+      tpl=151199009    var=5  data=-           item_ids: 5500150090, 5500150092, 5500150093, 5500150094, 5500150095
+
+  Galil - Haunted Saw  (4 ids)
+      tpl=381199026    var=2  data=-           item_ids: 5100380260, 5100380262
+      tpl=3811990260   var=1  data=-           item_ids: 5100380263
+      tpl=3811990261   var=1  data=-           item_ids: 5100380264
+      tpl=3811990262   var=2  data=-           item_ids: 5100380265, 5100380266
+
+  Galil - Menace  (4 ids)
+      tpl=381199027    var=2  data=-           item_ids: 5100380270, 5100380272
+      tpl=3811990270   var=1  data=-           item_ids: 5100380273
+      tpl=3811990271   var=1  data=-           item_ids: 5100380274
+      tpl=3811990272   var=2  data=-           item_ids: 5100380275, 5100380276
+
+  Kar98k - Foxfire  (5 ids)
+      tpl=331199021    var=1  data=-           item_ids: 5400330210
+      tpl=3311990210   var=1  data=-           item_ids: 5400330212
+      tpl=3311990211   var=1  data=-           item_ids: 5400330213
+      tpl=3311990212   var=1  data=-           item_ids: 5400330214
+      tpl=3311990213   var=3  data=-           item_ids: 5400330215, 5400330216, 5400330217
+
+  Kar98k - Shuriken  (5 ids)
+      tpl=331199020    var=1  data=-           item_ids: 5400330200
+      tpl=3311990200   var=1  data=-           item_ids: 5400330202
+      tpl=3311990201   var=1  data=-           item_ids: 5400330203
+      tpl=3311990202   var=1  data=-           item_ids: 5400330204
+      tpl=3311990203   var=3  data=-           item_ids: 5400330205, 5400330206, 5400330207
+
+  M82 - Hellhound  (1 id)
+      tpl=451199015    var=3  data=-           item_ids: 5400450150, 5400450152, 5400450153
+
+  MP7 - Netherflame  (4 ids)
+      tpl=481199009    var=2  data=-           item_ids: 5200480090, 5200480092
+      tpl=4811990090   var=1  data=-           item_ids: 5200480093
+      tpl=4811990091   var=1  data=-           item_ids: 5200480094
+      tpl=4811990092   var=2  data=-           item_ids: 5200480095, 5200480096
+
+  Origin-12 - Endbringer  (1 id)
+      tpl=61199014     var=3  data=-           item_ids: 530060140, 530060142, 530060143
+
+  S868 - Crimson Verdict  (1 id)
+      tpl=491199005    var=5  data=-           item_ids: 5300490050, 5300490052, 5300490053, 5300490054, 5300490055
+
+  Scorpion - Explorer  (1 id)
+      tpl=541199004    var=3  data=-           item_ids: 5200540040, 5200540042, 5200540043
+
+  Spear - Blossom  (4 ids)
+      tpl=441199018    var=2  data=-           item_ids: 5100440180, 5100440182
+      tpl=4411990180   var=1  data=-           item_ids: 5100440183
+      tpl=4411990181   var=1  data=-           item_ids: 5100440184
+      tpl=4411990182   var=1  data=-           item_ids: 5100440185
+
+  URB - Molten Core  (1 id)
+      tpl=161199011    var=5  data=-           item_ids: 5200160110, 5200160112, 5200160113, 5200160114, 5200160115
+
+[B) VARIANTES NOVAS] (0)
+
+############################################################
+# C) HERO_SKIN_ID SEM ITEM DE LOJA  -  110 ids em 17 personagens
+#
+# Ids dentro da faixa de cada personagem que NENHUM item de
+# loja referencia: nao lancada, removida ou regional.
+# E um radar, nao uma lista - o buraco nao garante que exista
+# modelo carregavel. Testar com o comando indicado.
+############################################################
+
+  ETHAN      (hero 101)   tem 38 skins, faixa 0..44
+      cskin 101 17
+      cskin 101 18
+      cskin 101 23
+      cskin 101 25
+      cskin 101 28
+      cskin 101 31
+      cskin 101 38
+
+  JET        (hero 102)   tem 25 skins, faixa 0..26
+      cskin 102 3
+      cskin 102 11
+
+  NOVA       (hero 103)   tem 44 skins, faixa 0..48
+      cskin 103 17
+      cskin 103 20
+      cskin 103 22
+      cskin 103 26
+      cskin 103 27
+
+  VAL        (hero 104)   tem 20 skins, faixa 0..21
+      cskin 104 5
+      cskin 104 7
+
+  HANK       (hero 105)   tem 27 skins, faixa 0..29
+      cskin 105 13
+      cskin 105 16
+      cskin 105 17
+
+  SPIKE      (hero 106)   tem 13 skins, faixa 0..41
+      cskin 106 6
+      cskin 106 13
+      cskin 106 14
+      cskin 106 15
+      cskin 106 16
+      cskin 106 17
+      cskin 106 18
+      cskin 106 19
+      cskin 106 20
+      cskin 106 21
+      cskin 106 22
+      cskin 106 23
+      cskin 106 24
+      cskin 106 25
+      cskin 106 26
+      cskin 106 27
+      cskin 106 28
+      cskin 106 29
+      cskin 106 30
+      cskin 106 31
+      cskin 106 32
+      cskin 106 33
+      cskin 106 34
+      cskin 106 35
+      cskin 106 36
+      cskin 106 37
+      cskin 106 38
+      cskin 106 39
+      cskin 106 40
+
+  E.M.T.     (hero 107)   tem 12 skins, faixa 0..47
+      cskin 107 7
+      cskin 107 10
+      cskin 107 11
+      cskin 107 12
+      cskin 107 13
+      cskin 107 14
+      cskin 107 15
+      cskin 107 16
+      cskin 107 17
+      cskin 107 18
+      cskin 107 19
+      cskin 107 20
+      cskin 107 21
+      cskin 107 22
+      cskin 107 23
+      cskin 107 24
+      cskin 107 25
+      cskin 107 26
+      cskin 107 27
+      cskin 107 28
+      cskin 107 29
+      cskin 107 30
+      cskin 107 31
+      cskin 107 32
+      cskin 107 33
+      cskin 107 34
+      cskin 107 35
+      cskin 107 36
+      cskin 107 37
+      cskin 107 38
+      cskin 107 39
+      cskin 107 40
+      cskin 107 41
+      cskin 107 43
+      cskin 107 45
+      cskin 107 46
+
+  KRAKEN     (hero 108)   tem 18 skins, faixa 0..20
+      cskin 108 2
+      cskin 108 8
+      cskin 108 9
+
+  NACHO      (hero 111)   tem 27 skins, faixa 0..27
+      cskin 111 14
+
+  BLAST      (hero 112)   tem 12 skins, faixa 0..17
+      cskin 112 3
+      cskin 112 9
+      cskin 112 12
+      cskin 112 14
+      cskin 112 15
+      cskin 112 16
+
+  ZERO       (hero 113)   tem 37 skins, faixa 0..38
+      cskin 113 17
+      cskin 113 25
+
+  VOLT       (hero 114)   tem 29 skins, faixa 0..31
+      cskin 114 9
+      cskin 114 18
+      cskin 114 20
+
+  EMMA       (hero 115)   tem 40 skins, faixa 0..41
+      cskin 115 16
+      cskin 115 21
+
+  KAINDA     (hero 116)   tem 15 skins, faixa 0..15
+      cskin 116 9
+
+  KATYA      (hero 117)   tem 18 skins, faixa 1..19
+      cskin 117 15
+
+  LUCIAN     (hero 122)   tem 18 skins, faixa 0..19
+      cskin 122 6
+      cskin 122 9
+
+  VOX        (hero 125)   tem 2 skins, faixa 0..6
+      cskin 125 1
+      cskin 125 2
+      cskin 125 3
+      cskin 125 4
+      cskin 125 5
+
+============================================================
